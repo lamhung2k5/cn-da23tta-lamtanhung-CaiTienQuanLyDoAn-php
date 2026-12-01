@@ -20,10 +20,11 @@ class DeTaiQuanTamModel extends BaseModel {
     public function savedCount($studentId) { return (int)$this->count(['sinh_vien_id'=>$studentId]); }
 
     public function registrationContext($studentId) {
-        $context = ['topics'=>[], 'types'=>[]];
+        $context = ['topics'=>[], 'types'=>[], 'pending_types'=>[]];
         foreach ($this->query('SELECT dk.de_tai_id,dk.trang_thai,dt.he_dao_tao FROM dang_ky_de_tai dk JOIN de_tai dt ON dt.id=dk.de_tai_id WHERE dk.sinh_vien_id=?', [$studentId]) as $row) {
             $context['topics'][(int)$row['de_tai_id']] = $row['trang_thai'];
             if ($row['trang_thai'] === STATUS_DA_DUYET) { $context['types'][$row['he_dao_tao']] = true; }
+            if ($row['trang_thai'] === STATUS_CHO_DUYET) { $context['pending_types'][$row['he_dao_tao']] = (int)$row['de_tai_id']; }
         }
         return $context;
     }
@@ -34,7 +35,7 @@ class DeTaiQuanTamModel extends BaseModel {
             CASE WHEN dt.trang_thai='da_duyet' THEN dt.he_dao_tao ELSE qt.he_dao_tao_da_luu END AS he_dao_tao,dt.trang_thai AS trang_thai_de_tai,
             CASE WHEN dt.trang_thai='da_duyet' THEN nd.ho_ten ELSE NULL END AS ten_giang_vien,
             dt.so_luong_sv,gv.gioi_han_sv_csn,gv.gioi_han_sv_cn,
-            (dt.so_luong_sv-(SELECT COUNT(*) FROM dang_ky_de_tai dk WHERE dk.de_tai_id=dt.id AND dk.trang_thai='da_duyet')) AS con_lai,
+            (LEAST(1,dt.so_luong_sv)-(SELECT COUNT(*) FROM dang_ky_de_tai dk WHERE dk.de_tai_id=dt.id AND dk.trang_thai='da_duyet')) AS con_lai,
             (SELECT COUNT(DISTINCT dk.sinh_vien_id) FROM dang_ky_de_tai dk JOIN de_tai x ON x.id=dk.de_tai_id
              WHERE x.giang_vien_id=dt.giang_vien_id AND x.he_dao_tao=dt.he_dao_tao AND dk.trang_thai='da_duyet') AS so_sv_gv
             FROM de_tai_quan_tam qt LEFT JOIN de_tai dt ON dt.id=qt.de_tai_id

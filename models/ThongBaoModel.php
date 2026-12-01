@@ -140,17 +140,17 @@ class ThongBaoModel extends BaseModel {
     /**
      * Gửi thông báo khi sinh viên đăng ký đề tài
      */
-    public function thongBaoSinhVienDangKy($giangVienId, $tenSinhVien, $tenDeTai) {
+    public function thongBaoSinhVienDangKy($giangVienId, $tenSinhVien, $tenDeTai, $pending = false) {
         $sql = "SELECT nguoi_dung_id FROM giang_vien WHERE id = :id";
         $gv = $this->queryOne($sql, ['id' => $giangVienId]);
 
         if ($gv) {
             return $this->taoThongBao(
                 $gv['nguoi_dung_id'],
-                'Có sinh viên đăng ký đề tài',
-                "Sinh viên {$tenSinhVien} đã đăng ký đề tài \"{$tenDeTai}\" của bạn.",
+                $pending ? 'Có yêu cầu đăng ký cần duyệt' : 'Có sinh viên đăng ký đề tài',
+                $pending ? "Sinh viên {$tenSinhVien} gửi yêu cầu đăng ký đề tài \"{$tenDeTai}\". Vui lòng xét duyệt." : "Sinh viên {$tenSinhVien} đã đăng ký đề tài \"{$tenDeTai}\" của bạn.",
                 'info',
-                'giang_vien/duyet_sinh_vien.php'
+                $pending ? 'giang_vien/duyet_sinh_vien.php' : 'giang_vien/danh_sach_sinh_vien.php'
             );
         }
         return false;

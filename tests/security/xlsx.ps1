@@ -4,7 +4,7 @@ $cut=$source.IndexOf("try {`n    `$out=")
 if($cut -lt 0){$cut=$source.IndexOf("try {`r`n    `$out=")}
 if($cut -lt 0){throw 'Import helper definitions not found'}
 Invoke-Expression $source.Substring(0,$cut)
-& E:/xampp/php/php.exe -d extension=zip tests/security/make-xlsx.php
+& docker exec qldt-restore-security php tests/security/make-xlsx.php
 if($LASTEXITCODE -ne 0){throw 'XLSX fixture generation failed'}
 try {
     $out=@(Login 'ld1@example.test');$ld=$out[-1]

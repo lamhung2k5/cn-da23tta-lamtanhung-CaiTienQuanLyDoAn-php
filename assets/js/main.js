@@ -146,7 +146,7 @@
         
         try {
             const response = await fetch(url, options);
-            const result = await response.json();
+            const result = await readJsonResponse(response);
             return result;
         } catch (error) {
             console.error('AJAX Error:', error);

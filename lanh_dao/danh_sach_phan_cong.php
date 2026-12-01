@@ -794,7 +794,7 @@ function saveGiangVienCham(dangKyId, giangVienId, sinhVienTen, tenGV) {
         },
         body: `action=phan_cong&dang_ky_id=${dangKyId}&giang_vien_id=${giangVienId}`
     })
-    .then(response => response.json())
+    .then(response => readJsonResponse(response))
     .then(data => {
         if (!data.success) {
             alert('Lỗi: ' + (data.message || 'Không thể cập nhật'));

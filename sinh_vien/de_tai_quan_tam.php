@@ -65,9 +65,9 @@ include ROOT_PATH . 'includes/header.php';
                             <form method="POST" action="dang_ky_de_tai.php" class="d-inline-block">
                                 <?= csrf_field() ?><input type="hidden" name="id" value="<?= (int)$topic['de_tai_id'] ?>">
                                 <input type="hidden" name="return_to" value="followed"><input type="hidden" name="filter" value="<?= e($type ?? '') ?>">
-                                <button class="btn btn-primary btn-sm" type="submit" data-register-topic="<?= (int)$topic['de_tai_id'] ?>">Đăng ký</button>
+                                <button class="btn btn-primary btn-sm" type="submit" data-register-topic="<?= (int)$topic['de_tai_id'] ?>"><?= e($state['action_label'] ?? 'Đăng ký') ?></button>
                             </form>
-                        <?php elseif ($state['state'] === 'registered' || $state['state'] === 'existing'): ?>
+                        <?php elseif (in_array($state['state'], ['registered','pending','pending_other'], true)): ?>
                             <a class="btn btn-outline-success btn-sm" href="de_tai_cua_toi.php">Đề tài của tôi</a>
                         <?php else: ?>
                             <button class="btn btn-secondary btn-sm" disabled title="<?= e($state['reason'] ?? $state['label']) ?>">Đăng ký</button>

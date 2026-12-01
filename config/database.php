@@ -24,7 +24,7 @@ if ($isInfinityFree) {
     // ⚠️ HOSTING INFINITYFREE - Cấu hình production
     // =============================================
     define('DB_HOST', 'sql309.infinityfree.com');
-    define('DB_PORT', '3306');
+    define('DB_PORT', getenv('LOCAL_DB_PORT') ?: (getenv('DB_PORT') ?: '3306'));
     define('DB_NAME', 'if0_42542969_qldt_database');
     define('DB_USER', 'if0_42542969');
     define('DB_PASS', getenv('PRODUCTION_DB_PASS') ?: '');
@@ -33,11 +33,11 @@ if ($isInfinityFree) {
     // =============================================
     // 💻 LOCALHOST - XAMPP / Local development
     // =============================================
-    define('DB_HOST', '127.0.0.1'); // 127.0.0.1 ép TCP, tránh lỗi UNIX socket
-    define('DB_PORT', '3306');
-    define('DB_NAME', getenv('LOCAL_DB_NAME') ?: 'qldt_database');
-    define('DB_USER', 'root');      // user mặc định XAMPP
-    define('DB_PASS', '');           // mật khẩu mặc định XAMPP (rỗng)
+    define('DB_HOST', getenv('LOCAL_DB_HOST') ?: (getenv('DB_HOST') ?: '127.0.0.1')); // 127.0.0.1 ép TCP, tránh lỗi UNIX socket
+    define('DB_PORT', getenv('LOCAL_DB_PORT') ?: (getenv('DB_PORT') ?: '3306'));
+    define('DB_NAME', getenv('LOCAL_DB_NAME') ?: (getenv('DB_NAME') ?: 'qldt_database'));
+    define('DB_USER', getenv('LOCAL_DB_USER') ?: (getenv('DB_USER') ?: 'root'));      // user mặc định XAMPP
+    define('DB_PASS', getenv('LOCAL_DB_PASS') !== false ? getenv('LOCAL_DB_PASS') : (getenv('DB_PASSWORD') ?: ''));           // mật khẩu mặc định XAMPP (rỗng)
     define('DB_CHARSET', 'utf8mb4');
 }
 

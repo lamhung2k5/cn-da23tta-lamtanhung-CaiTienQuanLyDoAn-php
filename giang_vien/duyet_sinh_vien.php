@@ -11,7 +11,7 @@ if (!isLoggedIn() || ($_SESSION['vai_tro'] !== ROLE_GIANG_VIEN && $_SESSION['vai
 }
 
 $user = getCurrentUser();
-$pageTitle = 'Duyệt đề tài - Giảng viên';
+$pageTitle = 'Duyệt yêu cầu đăng ký - Giảng viên';
 
 $giangVienModel = new GiangVienModel();
 $dangKyModel = new DangKyDeTaiModel();
@@ -30,6 +30,7 @@ $loaiDeTai = isset($_GET['loai']) ? trim($_GET['loai']) : 'co_so_nganh';
 if (!in_array($loaiDeTai, ['co_so_nganh', 'chuyen_nganh'])) {
     $loaiDeTai = 'co_so_nganh';
 }
+$reviewModeLabel = RegistrationPolicy::MODES[RegistrationPolicy::mode($loaiDeTai)];
 
 // Lấy danh sách sinh viên đã có đề tài được duyệt theo từng loại
 $sql = "SELECT DISTINCT dk.sinh_vien_id, dt.he_dao_tao
@@ -253,9 +254,9 @@ include_once __DIR__ . '/../includes/header.php';
                 <a class="nav-link" href="danh_sach_de_tai.php">
                     <i class="bi bi-journal-text"></i> Danh sách đề tài
                 </a>
-                <a class="nav-link active" href="duyet_sinh_vien.php">
+                <?php if (RegistrationPolicy::needsReview()): ?><a class="nav-link active" href="duyet_sinh_vien.php">
                     <i class="bi bi-person-add"></i> Duyệt sinh viên
-                </a>
+                </a><?php endif; ?>
                 <a class="nav-link" href="danh_sach_sinh_vien.php">
                     <i class="bi bi-people"></i> Sinh viên của tôi
                 </a>
@@ -271,6 +272,7 @@ include_once __DIR__ . '/../includes/header.php';
 
         <!-- Main content -->
         <div class="col-md-10 p-4">
+            <div class="alert alert-info">Cơ chế <?= e(getHeDaoTaoLabel($loaiDeTai)) ?>: <strong><?= e($reviewModeLabel) ?></strong>. Duyệt một sinh viên sẽ tự từ chối các yêu cầu còn chờ cho cùng đề tài. Có thể xử lý yêu cầu sau khi hết thời gian gửi đăng ký.</div>
             <!-- Welcome Card -->
             <div class="card mb-4 fade-in-up border-dark" style="border-width: 2px !important;">
                 <div class="card-body">
@@ -356,9 +358,9 @@ include_once __DIR__ . '/../includes/header.php';
                                         <button type="submit" class="btn btn-primary btn-sm">
                                             <i class="bi bi-search"></i> Tìm kiếm
                                         </button>
-                                        <a href="duyet_sinh_vien.php?xem=<?= e($xemChiTiet) ?>" class="btn btn-danger btn-sm">
+                                        <?php if (RegistrationPolicy::needsReview()): ?><a href="duyet_sinh_vien.php?xem=<?= e($xemChiTiet) ?>" class="btn btn-danger btn-sm">
                                             <i class="bi bi-arrow-clockwise"></i> Làm mới
-                                        </a>
+                                        </a><?php endif; ?>
                                     </div>
                                 </div>
                             </div>
@@ -369,7 +371,7 @@ include_once __DIR__ . '/../includes/header.php';
                             <div class="alert alert-info mb-3">
                                 Tìm thấy <strong><?= count($sinhVienCuaDeTai) ?></strong> kết quả từ <strong><?= count($deTaiChoDuyet[$xemChiTiet]['sinh_vien']) ?></strong> sinh viên
                                 <?php if (count($sinhVienCuaDeTai) === 0): ?>
-                                    <br><small>Thử điều chỉnh điều kiện tìm kiếm hoặc <a href="duyet_sinh_vien.php?xem=<?= e($xemChiTiet) ?>">xóa bộ lọc</a></small>
+                                    <br><small>Thử điều chỉnh điều kiện tìm kiếm hoặc <?php if (RegistrationPolicy::needsReview()): ?><a href="duyet_sinh_vien.php?xem=<?= e($xemChiTiet) ?>">xóa bộ lọc</a><?php endif; ?></small>
                                 <?php endif; ?>
                             </div>
                         <?php endif; ?>
@@ -465,9 +467,9 @@ include_once __DIR__ . '/../includes/header.php';
                 
                 <!-- Nút Quay lại -->
                 <div class="mt-3 d-flex justify-content-start">
-                    <a href="duyet_sinh_vien.php?loai=<?= e($loaiDeTai) ?>" class="btn btn-sm text-white" style="background-color: #0d6efd;">
+                    <?php if (RegistrationPolicy::needsReview()): ?><a href="duyet_sinh_vien.php?loai=<?= e($loaiDeTai) ?>" class="btn btn-sm text-white" style="background-color: #0d6efd;">
                         <i class="bi bi-chevron-double-left"></i> Quay lại
-                    </a>
+                    </a><?php endif; ?>
                 </div>
                 
             <?php else: ?>

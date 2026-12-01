@@ -12,6 +12,8 @@ Tài khoản mới mặc định ẩn. Lãnh đạo duyệt việc công khai. C
 
 ## Giao diện và cách dùng demo
 
+Cập nhật 22/11/2026: bỏ footer thông tin riêng ở màn hình Giới thiệu giảng viên bên Lãnh đạo; vẫn tải script và thẻ đóng trang từ include chung. Các trang khác giữ nguyên.
+
 1. Đăng nhập bằng tài khoản Lãnh đạo demo đã cấp.
 2. Chọn **Quản lý nội dung → Giới thiệu giảng viên**, hoặc đi từ nút trên trang Quản lý tài khoản.
 3. Chọn **Chỉnh sửa** hồ sơ đã có. Sửa chức vụ, học hàm/học vị, số nội bộ, khoa, chuyên môn, điện thoại; bật **Hiển thị trên trang giới thiệu**, rồi Lưu thông tin.

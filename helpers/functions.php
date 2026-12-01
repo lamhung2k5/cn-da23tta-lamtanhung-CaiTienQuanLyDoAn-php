@@ -48,6 +48,10 @@ function hasRole($role) {
  */
 function requireLogin() {
     if (!isLoggedIn()) {
+        if (function_exists('securityWantsJson') && securityWantsJson()) { securityDeny(401, 'Phiên đăng nhập đã hết hạn hoặc bạn chưa đăng nhập. Vui lòng đăng nhập lại.'); }
+        if (function_exists('securityHtmlNavigation') && securityHtmlNavigation() && ($_SERVER['REQUEST_METHOD'] ?? '') === 'POST') {
+            securityFormRedirect('auth/login.php', 'Phiên đăng nhập đã hết hạn hoặc bạn chưa đăng nhập. Vui lòng đăng nhập lại.', true);
+        }
         $_SESSION['error'] = 'Vui lòng đăng nhập để tiếp tục';
         redirect('auth/login.php');
     }
@@ -59,6 +63,7 @@ function requireLogin() {
 function requireRole($role) {
     requireLogin();
     if (!hasRole($role)) {
+        if (function_exists('securityWantsJson') && securityWantsJson()) { securityDeny(403); }
         redirect('index.php');
     }
 }
@@ -296,6 +301,7 @@ function createSecureSession($userData) {
     $_SESSION['profile_id'] = $userData['profile_id'] ?? null;
     $_SESSION['login_time'] = time();
     $_SESSION['auth_fingerprint'] = $userData['auth_fingerprint'];
+    $_SESSION['bat_buoc_doi_mat_khau'] = !empty($userData['bat_buoc_doi_mat_khau']);
     
     // Tạo CSRF token mới
     $_SESSION['csrf_token'] = bin2hex(random_bytes(32));

@@ -46,9 +46,9 @@ try {
     }
     await login('sv2@example.test','BaselineDemo!2026');
     await navigate('sinh_vien/chi_tiet_de_tai.php?id=2');
-    const registered=await evaluate(`(()=>{const anchor=document.querySelector('a[href*="dang_ky_de_tai.php?id=2"]');if(!anchor)return false;anchor.click();return true;})()`);
+    const registered=await evaluate(`(()=>{const button=document.querySelector('[data-register-topic="2"]');const form=button?.closest('form');if(!form || form.method!=='post' || !form.querySelector('[name=csrf_token]'))return false;button.click();return true;})()`);
     await delay(1500);
-    check('Student registration link submits POST',registered && requests.some(item=>item.url.endsWith('/sinh_vien/dang_ky_de_tai.php')&&item.method==='POST'));
+    check('Student registration form submits POST',registered && requests.some(item=>item.url.endsWith('/sinh_vien/dang_ky_de_tai.php')&&item.method==='POST'));
     check('Registration returns to own topics',(await evaluate('location.pathname')).endsWith('/sinh_vien/de_tai_cua_toi.php'));
     await evaluate(`document.querySelector('a[href$="auth/logout.php"]').click()`);
     await delay(800);

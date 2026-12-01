@@ -27,13 +27,6 @@ if (isset($_POST['action']) && $_POST['action'] === 'duyet' && isset($_POST['id'
     $result = $dangKyModel->duyetSinhVien($dangKyId, $user['id']);
     
     if ($result['success'] && !empty($result['changed'])) {
-        // Lấy thông tin để gửi thông báo
-        $dangKy = $dangKyModel->findById($dangKyId);
-        $deTai = $deTaiModel->findById($dangKy['de_tai_id']);
-        
-        // Gửi thông báo cho sinh viên
-        $thongBaoModel->thongBaoSinhVienDuocDuyet($dangKy['sinh_vien_id'], $deTai['tieu_de']);
-        
         setFlashMessage('success', 'Duyệt sinh viên thành công');
     } else {
         setFlashMessage('error', $result['message']);
@@ -70,13 +63,6 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && $_POST['action'] === 'tu_choi') {
     $result = $dangKyModel->tuChoiSinhVien($dangKyId, $lyDo);
     
     if ($result['success'] && !empty($result['changed'])) {
-        // Lấy thông tin để gửi thông báo
-        $dangKy = $dangKyModel->findById($dangKyId);
-        $deTai = $deTaiModel->findById($dangKy['de_tai_id']);
-        
-        // Gửi thông báo cho sinh viên
-        $thongBaoModel->thongBaoSinhVienBiTuChoi($dangKy['sinh_vien_id'], $deTai['tieu_de'], $lyDo);
-        
         setFlashMessage('success', 'Từ chối sinh viên thành công');
     } else {
         setFlashMessage('error', $result['message']);

@@ -1,4 +1,4 @@
-param([switch]$ReuseTestDatabase,[switch]$Browser)
+﻿param([switch]$ReuseTestDatabase,[switch]$Browser)
 $ErrorActionPreference='Stop'
 $root=Split-Path (Split-Path $PSScriptRoot -Parent) -Parent
 Set-Location -LiteralPath $root

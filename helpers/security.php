@@ -46,12 +46,98 @@ function invalidateAccountSessions($id) {
     }
 }
 
-function securityDeny($status = 403, $message = 'Bạn không có quyền thực hiện yêu cầu này.') {
+function securityRequestPath() {
+    $path = str_replace('\\', '/', $_SERVER['SCRIPT_FILENAME'] ?? '');
+    $root = str_replace('\\', '/', ROOT_PATH);
+    return strpos($path, $root) === 0 ? substr($path, strlen($root)) : '';
+}
+
+function securityWantsJson() {
+    return strcasecmp($_SERVER['HTTP_X_REQUESTED_WITH'] ?? '', 'XMLHttpRequest') === 0
+        || stripos($_SERVER['HTTP_ACCEPT'] ?? '', 'application/json') !== false
+        || in_array(securityRequestPath(), ['lanh_dao/xu_ly_phan_cong.php','lanh_dao/xu_ly_phan_cong_cham.php','sinh_vien/xoa_dang_ky.php'], true);
+}
+
+function securityHtmlNavigation() {
+    return !securityWantsJson() && stripos($_SERVER['HTTP_ACCEPT'] ?? '', 'text/html') !== false;
+}
+
+function securityFormReturnPage() {
+    // Application-owned destinations only. Never trust Referer, return_to or next URLs.
+    $pages = [
+        'auth/login.php'=>'auth/login.php', 'change_password.php'=>'change_password.php', 'edit-profile.php'=>'edit-profile.php',
+        'auth/import_sinh_vien.php'=>'auth/import_sinh_vien.php', 'auth/import_giang_vien.php'=>'auth/import_giang_vien.php',
+        'thong_bao.php'=>'thong_bao.php',
+        'lanh_dao/xu_ly_tai_khoan.php'=>'lanh_dao/quan_ly_nguoi_dung.php',
+        'lanh_dao/xu_ly_tao_nguoi_dung.php'=>'lanh_dao/quan_ly_nguoi_dung.php',
+        'lanh_dao/cau_hinh_menu.php'=>'lanh_dao/cau_hinh_menu.php',
+        'lanh_dao/quan_ly_thong_bao.php'=>'lanh_dao/quan_ly_thong_bao.php',
+        'lanh_dao/quan_ly_noi_dung_do_an.php'=>'lanh_dao/quan_ly_noi_dung_do_an.php',
+        'lanh_dao/xu_ly_cai_dat.php'=>'lanh_dao/cai_dat_thong_so.php',
+        'lanh_dao/xu_ly_cai_dat_dang_ky.php'=>'lanh_dao/cai_dat_thong_so.php',
+        'lanh_dao/xu_ly_co_che_dang_ky.php'=>'lanh_dao/cai_dat_thong_so.php',
+        'lanh_dao/xu_ly_ho_tro_mat_khau.php'=>'lanh_dao/cai_dat_thong_so.php',
+        'lanh_dao/xu_ly_gioi_thieu_giang_vien.php'=>'lanh_dao/gioi_thieu_giang_vien.php',
+        'lanh_dao/xu_ly_duyet.php'=>'lanh_dao/duyet_de_tai.php',
+        'sinh_vien/dang_ky_de_tai.php'=>'sinh_vien/danh_sach_de_tai.php',
+        'sinh_vien/xu_ly_quan_tam.php'=>'sinh_vien/de_tai_quan_tam.php', 'sinh_vien/rut_yeu_cau.php'=>'sinh_vien/de_tai_cua_toi.php',
+        'giang_vien/tao_de_tai.php'=>'giang_vien/tao_de_tai.php', 'giang_vien/sua_de_tai.php'=>'giang_vien/danh_sach_de_tai.php',
+        'giang_vien/gui_duyet.php'=>'giang_vien/danh_sach_de_tai.php', 'giang_vien/xoa_de_tai.php'=>'giang_vien/danh_sach_de_tai.php',
+        'giang_vien/xu_ly_duyet.php'=>'giang_vien/duyet_sinh_vien.php', 'giang_vien/xu_ly_duyet_hang_loat.php'=>'giang_vien/duyet_sinh_vien.php',
+        'giang_vien/xu_ly_xoa_dang_ky.php'=>'giang_vien/duyet_sinh_vien.php', 'giang_vien/xoa_dang_ky_gv.php'=>'giang_vien/duyet_sinh_vien.php',
+    ];
+    return $pages[securityRequestPath()] ?? null;
+}
+
+function securityFormRedirect($page, $message, $freshSession = false) {
+    if ($freshSession) {
+        if (session_status() === PHP_SESSION_ACTIVE) { destroySecureSession(); }
+        session_id(''); session_start(); session_regenerate_id(true);
+    }
+    setFlashMessage('error', $message);
+    header('Location: ' . BASE_URL . $page, true, 303);
+    exit;
+}
+
+function securityDeny($status = 403, $message = 'Bạn không có quyền thực hiện yêu cầu này.', $code = null) {
+    $code = $code ?? ($status === 401 ? 'authentication_required' : 'request_rejected');
+    if (securityWantsJson()) {
+        $data = ['success'=>false, 'message'=>$message, 'code'=>$code];
+        if ($status === 401) { $data['redirect'] = BASE_URL . 'auth/login.php'; }
+        if ($code === 'password_change_required') { $data['redirect'] = BASE_URL . 'change_password.php'; }
+        header('Cache-Control: no-store');
+        jsonResponse($data, $status);
+    }
+    if (securityHtmlNavigation()) {
+        $returnPage = securityFormReturnPage();
+        if ($status === 401) { securityFormRedirect('auth/login.php', $message, true); }
+        if ($code === 'password_change_required') { securityFormRedirect('change_password.php', $message); }
+        if (($_SERVER['REQUEST_METHOD'] ?? '') === 'POST' && in_array($status, [400,403,409,422], true) && $returnPage) {
+            securityFormRedirect($returnPage, $message);
+        }
+        http_response_code($status);
+        header('Content-Type: text/html; charset=utf-8'); header('Cache-Control: no-store');
+        echo '<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Không thể hoàn tất yêu cầu</title><body style="font-family:Arial,sans-serif;background:#f5f7fa;padding:24px"><main style="max-width:640px;margin:40px auto;padding:24px;background:white;border-radius:12px"><h1 style="font-size:24px">Không thể hoàn tất yêu cầu</h1><p>' . e($message) . '</p><p>Mã phản hồi: ' . (int)$status . '</p><a href="' . e(BASE_URL . ($returnPage ?? 'index.php')) . '">Quay lại</a> · <a href="' . e(BASE_URL . 'auth/login.php') . '">Đăng nhập</a></main></body></html>';
+        exit;
+    }
     http_response_code($status);
     header('Content-Type: text/plain; charset=utf-8');
     header('Cache-Control: no-store');
     echo $message;
     exit;
+}
+
+// Normal account-management form navigation gets a page and flash message.
+// Fetch/API requests keep the existing error statuses instead of receiving HTML redirects.
+function isAccountManagementHtmlPost() {
+    $path = str_replace('\\', '/', $_SERVER['SCRIPT_FILENAME'] ?? '');
+    return ($_SERVER['REQUEST_METHOD'] ?? '') === 'POST'
+        && $path === str_replace('\\', '/', ROOT_PATH . 'lanh_dao/xu_ly_tai_khoan.php')
+        && securityHtmlNavigation();
+}
+
+function accountManagementFormError($message, $login = false) {
+    securityFormRedirect($login ? 'auth/login.php' : 'lanh_dao/quan_ly_nguoi_dung.php', $message, $login);
 }
 
 function requirePost() {
@@ -136,7 +222,7 @@ function authenticateSchoolAccount($email, $password) {
 function validateSchoolSession() {
     if (!isLoggedIn()) { return; }
     $db = Database::getInstance()->getConnection();
-    $stmt = $db->prepare('SELECT nd.id, nd.email, nd.ho_ten, nd.mat_khau, nd.trang_thai, nd.vai_tro_id, vt.ma_vai_tro FROM nguoi_dung nd JOIN vai_tro vt ON vt.id=nd.vai_tro_id WHERE nd.id=?');
+    $stmt = $db->prepare('SELECT nd.id, nd.email, nd.ho_ten, nd.mat_khau, nd.bat_buoc_doi_mat_khau, nd.trang_thai, nd.vai_tro_id, vt.ma_vai_tro FROM nguoi_dung nd JOIN vai_tro vt ON vt.id=nd.vai_tro_id WHERE nd.id=?');
     $stmt->execute([$_SESSION['user_id']]);
     $user = $stmt->fetch();
     $fingerprint = $user ? accountSessionFingerprint($user) : '';
@@ -144,10 +230,12 @@ function validateSchoolSession() {
         !hash_equals($_SESSION['auth_fingerprint'], $fingerprint) ||
         time() - ($_SESSION['login_time'] ?? 0) > SESSION_TIMEOUT) {
         destroySecureSession();
-        if (($_SERVER['REQUEST_METHOD'] ?? 'GET') === 'POST') { securityDeny(401, 'Phiên đăng nhập không còn hợp lệ.'); }
+        if (securityHtmlNavigation()) { securityFormRedirect('auth/login.php', 'Phiên đăng nhập đã hết hạn hoặc không còn hợp lệ. Vui lòng đăng nhập lại để tiếp tục.', true); }
+        if (securityWantsJson() || ($_SERVER['REQUEST_METHOD'] ?? 'GET') === 'POST') { securityDeny(401, 'Phiên đăng nhập không còn hợp lệ. Vui lòng đăng nhập lại.'); }
         redirect('auth/login.php');
     }
     $_SESSION['email'] = $user['email'];
+    $_SESSION['bat_buoc_doi_mat_khau'] = (bool)$user['bat_buoc_doi_mat_khau'];
     $_SESSION['ho_ten'] = $user['ho_ten'];
     $_SESSION['vai_tro'] = $user['ma_vai_tro'];
     $_SESSION['vai_tro_id'] = $user['vai_tro_id'];
@@ -189,8 +277,15 @@ function initializeSecurity() {
     if (IS_HTTPS && !DEVELOPMENT_MODE) { header('Strict-Transport-Security: max-age=31536000'); }
     if (isLoggedIn()) { header('Cache-Control: no-store'); }
     validateSchoolSession();
+    if (isAccountManagementHtmlPost() && !isLoggedIn()) {
+        accountManagementFormError('Phiên đăng nhập đã hết hạn. Vui lòng đăng nhập lại trước khi cập nhật tài khoản.', true);
+    }
     $path = str_replace('\\', '/', $_SERVER['SCRIPT_FILENAME'] ?? '');
     $root = str_replace('\\', '/', ROOT_PATH);
+    if (!empty($_SESSION['bat_buoc_doi_mat_khau']) && !in_array(substr($path, strlen($root)), ['change_password.php','auth/logout.php'], true)) {
+        if (securityWantsJson() || ($_SERVER['REQUEST_METHOD'] ?? 'GET') !== 'GET') { securityDeny(403, 'Bạn cần đổi mật khẩu được cấp lại trước khi thực hiện thao tác này.', 'password_change_required'); }
+        redirect('change_password.php');
+    }
     if (strpos($path, $root . 'lanh_dao/') === 0) { requireRole(ROLE_LANH_DAO); }
     if (strpos($path, $root . 'sinh_vien/') === 0) { requireRole(ROLE_SINH_VIEN); }
     if (strpos($path, $root . 'giang_vien/') === 0) {
@@ -199,6 +294,8 @@ function initializeSecurity() {
     }
     if (($_SERVER['REQUEST_METHOD'] ?? 'GET') === 'POST') {
         $token = $_POST['csrf_token'] ?? ($_SERVER['HTTP_X_CSRF_TOKEN'] ?? null);
-        if (!validateCSRF($token)) { securityDeny(403, 'Token bảo mật không hợp lệ. Vui lòng tải lại trang.'); }
+        if (!validateCSRF($token)) {
+            securityDeny(403, 'Biểu mẫu không còn hợp lệ. Vui lòng tải lại trang, kiểm tra thông tin và nhập lại mật khẩu nếu có.', 'csrf_invalid');
+        }
     }
 }

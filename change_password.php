@@ -14,6 +14,7 @@ $userInfo = $nguoiDungModel->getUserFullInfo($user['id']);
 
 $error = '';
 $success = '';
+$mustChangePassword = !empty($_SESSION['bat_buoc_doi_mat_khau']);
 
 // Xử lý đổi mật khẩu
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
@@ -21,16 +22,19 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $newPassword = $_POST['new_password'] ?? '';
     $confirmPassword = $_POST['confirm_password'] ?? '';
     
-    if (empty($oldPassword) || empty($newPassword) || empty($confirmPassword)) {
+    if (!is_string($oldPassword) || !is_string($newPassword) || !is_string($confirmPassword) || $oldPassword === '' || $newPassword === '' || $confirmPassword === '') {
         $error = 'Vui lòng nhập đầy đủ thông tin';
-    } elseif (strlen($newPassword) < PASSWORD_MIN_LENGTH) {
-        $error = 'Mật khẩu mới phải có ít nhất ' . PASSWORD_MIN_LENGTH . ' ký tự';
+    } elseif (strlen($newPassword) < PASSWORD_MIN_LENGTH || strlen($newPassword) > 72) {
+        $error = 'Mật khẩu mới phải có 8–72 byte.';
     } elseif ($newPassword !== $confirmPassword) {
         $error = 'Mật khẩu xác nhận không khớp';
     } else {
         $result = $nguoiDungModel->changePassword($user['id'], $oldPassword, $newPassword);
         if ($result['success']) {
-            $success = $result['message'];
+            $_SESSION = [];
+            session_regenerate_id(true);
+            setFlashMessage('success', $result['message']);
+            redirect('auth/login.php');
         } else {
             $error = $result['message'];
         }
@@ -42,15 +46,14 @@ include 'includes/header.php';
 
 <style>
 body {
-    overflow: hidden;
+    overflow: auto;
 }
 
 .change-password-container {
     max-width: 1200px;
     margin: 0 auto;
     padding: 110px 1rem 2rem 1rem;
-    height: calc(100vh - 80px);
-    overflow: hidden;
+    min-height: calc(100vh - 80px);
 }
 
 .change-password-card {
@@ -311,7 +314,15 @@ body {
 }
 </style>
 
-<div class="container-fluid">
+<?php if ($mustChangePassword): ?>
+<style>
+.password-change-required .sidebar { display: none; }
+.password-change-required > .row > .col-md-10 { width: 100%; }
+.password-change-required .change-password-container { max-width: 700px; padding: 1rem 0; min-height: auto; }
+.password-change-required .change-password-card { padding: 1.25rem; }
+</style>
+<?php endif; ?>
+<div class="container-fluid <?= $mustChangePassword ? 'password-change-required' : '' ?>">
     <div class="row">
         <!-- Sidebar -->
         <div class="col-md-2 sidebar">
@@ -405,6 +416,7 @@ body {
                     <h4 class="mb-4" style="font-weight: 700; color: #000;">
                         Đổi mật khẩu
                     </h4>
+                    <?php if ($mustChangePassword): ?><div class="alert alert-warning alert-permanent">Bạn đang dùng mật khẩu được cấp lại. Hãy nhập mật khẩu đó vào ô mật khẩu hiện tại và đặt mật khẩu riêng để tiếp tục sử dụng hệ thống. Mật khẩu mới phải khác mật khẩu được cấp.</div><?php endif; ?>
                     
                     <?php if ($error): ?>
                         <div class="alert alert-danger alert-dismissible fade show">
@@ -424,10 +436,10 @@ body {
                         <div style="max-width: 600px; margin: auto;">
                             
                             <div class="mb-4">
-                                <label class="form-label-simple">Mật khẩu cũ</label>
+                                <label class="form-label-simple" for="old_password">Mật khẩu hiện tại <?= $mustChangePassword ? '(được cấp lại)' : '' ?></label>
                                 <div class="password-input-wrapper">
                                     <input type="password" name="old_password" id="old_password"
-                                           class="form-control-simple" required>
+                                           class="form-control-simple" autocomplete="current-password" required>
                                     <button type="button" class="password-toggle" onclick="togglePassword('old_password')">
                                         <i class="bi bi-eye" id="old_password_icon"></i>
                                     </button>
@@ -439,7 +451,7 @@ body {
                                 <div class="password-input-wrapper">
                                     <input type="password" name="new_password" id="new_password"
                                            class="form-control-simple" 
-                                           minlength="<?= PASSWORD_MIN_LENGTH ?>" required>
+                                           minlength="<?= PASSWORD_MIN_LENGTH ?>" maxlength="72" autocomplete="new-password" required>
                                     <button type="button" class="password-toggle" onclick="togglePassword('new_password')">
                                         <i class="bi bi-eye" id="new_password_icon"></i>
                                     </button>
@@ -450,7 +462,7 @@ body {
                                 <label class="form-label-simple">Xác nhận lại mật khẩu</label>
                                 <div class="password-input-wrapper">
                                     <input type="password" name="confirm_password" id="confirm_password"
-                                           class="form-control-simple" required>
+                                           class="form-control-simple" maxlength="72" autocomplete="new-password" required>
                                     <button type="button" class="password-toggle" onclick="togglePassword('confirm_password')">
                                         <i class="bi bi-eye" id="confirm_password_icon"></i>
                                     </button>
@@ -461,12 +473,13 @@ body {
                                 <button type="submit" class="btn-agree">
                                     Đồng ý
                                 </button>
-                                <a href="profile.php?mode=<?= e($currentRole) ?>" class="btn-cancel">
+                                <?php if (!$mustChangePassword): ?><a href="profile.php?mode=<?= e($currentRole) ?>" class="btn-cancel">
                                     Hủy bỏ
-                                </a>
+                                </a><?php endif; ?>
                             </div>
                         </div>
                     </form>
+                    <?php if ($mustChangePassword): ?><form method="POST" action="<?= e(BASE_URL) ?>auth/logout.php" class="mt-3 text-center"><?= csrf_field() ?><button class="btn btn-outline-secondary" type="submit">Đăng xuất</button></form><?php endif; ?>
                     </div>
                 </div>
             </div>

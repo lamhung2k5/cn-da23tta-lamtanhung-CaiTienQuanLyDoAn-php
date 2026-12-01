@@ -37,5 +37,25 @@ $savedLimit = (new DeTaiQuanTamModel())->limit();
             <p class="small text-muted">Thời gian theo Việt Nam (Asia/Ho_Chi_Minh). Server kiểm tra lại lịch và điều kiện tại thời điểm sinh viên bấm Đăng ký.</p>
             <button class="btn btn-primary" type="submit">Lưu cài đặt đăng ký</button>
         </form>
+        <hr class="my-4">
+        <h4>Cơ chế đăng ký đề tài</h4>
+        <p>Mỗi đề tài xác nhận một sinh viên. Chờ duyệt không giữ chỗ; nhiều sinh viên có thể gửi yêu cầu cho cùng đề tài, mỗi sinh viên chỉ có một yêu cầu chờ trong mỗi hệ.</p>
+        <form method="POST" action="xu_ly_co_che_dang_ky.php" id="registration-mode-form">
+            <?= csrf_field() ?>
+            <div class="row g-3">
+                <?php foreach (RegistrationPolicy::KEYS as $type=>$key): $mode = RegistrationPolicy::mode($type); ?>
+                    <div class="col-md-6">
+                        <label class="form-label" for="<?= e($key) ?>"><?= e(getHeDaoTaoLabel($type)) ?></label>
+                        <input type="hidden" name="cu_<?= e($key) ?>" value="<?= e($mode) ?>">
+                        <select class="form-select" name="<?= e($key) ?>" id="<?= e($key) ?>">
+                            <?php foreach (RegistrationPolicy::MODES as $value=>$label): ?><option value="<?= e($value) ?>" <?= $mode === $value ? 'selected' : '' ?>><?= e($label) ?></option><?php endforeach; ?>
+                        </select>
+                    </div>
+                <?php endforeach; ?>
+            </div>
+            <p class="text-muted mt-3">Chỉ đổi cơ chế khi hệ tương ứng đang đóng đăng ký và không còn yêu cầu chờ xử lý. Hãy tạm đóng/lưu lịch trước, xử lý các yêu cầu còn chờ, sau đó đổi cơ chế. Đổi cơ chế không tự duyệt hoặc hủy dữ liệu cũ.</p>
+            <div class="form-check mb-3"><input class="form-check-input" type="checkbox" name="xac_nhan" id="confirm-registration-mode" value="1" required><label class="form-check-label" for="confirm-registration-mode">Tôi xác nhận chuyển cơ chế theo điều kiện trên.</label></div>
+            <button class="btn btn-primary">Lưu cơ chế đăng ký</button>
+        </form>
     </div>
 </div>

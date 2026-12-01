@@ -14,7 +14,7 @@ if (!$topic) {
     $result = (new DangKyDeTaiModel())->dangKyDeTai($student['id'], $topicId);
 }
 if ($result['success']) {
-    try { (new ThongBaoModel())->thongBaoSinhVienDangKy($topic['giang_vien_id'], $user['ho_ten'], $topic['tieu_de']); }
+    try { (new ThongBaoModel())->thongBaoSinhVienDangKy($topic['giang_vien_id'], $user['ho_ten'], $topic['tieu_de'], !empty($result['pending'])); }
     catch (Throwable $error) { safeError($error); } // A notification failure must not undo a confirmed registration.
     setFlashMessage('success', $result['message']);
     redirect('sinh_vien/de_tai_cua_toi.php');

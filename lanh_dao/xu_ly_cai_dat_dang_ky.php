@@ -28,6 +28,7 @@ try {
         }
     }
     $db->beginTransaction();
+    RegistrationPolicy::lock($db);
     $settings = new CaiDatModel();
     // The limit is written first, matching the add-to-followed transaction's lock order.
     foreach ($values as $key=>$value) { $settings->setValue($key, $value); }

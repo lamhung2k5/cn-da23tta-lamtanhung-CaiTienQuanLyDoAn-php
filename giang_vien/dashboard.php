@@ -106,9 +106,9 @@ include_once __DIR__ . '/../includes/header.php';
                 <a class="nav-link" href="danh_sach_de_tai.php">
                     <i class="bi bi-journal-text"></i> Danh sách đề tài
                 </a>
-                <a class="nav-link" href="duyet_sinh_vien.php">
+                <?php if (RegistrationPolicy::needsReview()): ?><a class="nav-link" href="duyet_sinh_vien.php">
                     <i class="bi bi-person-add"></i> Duyệt sinh viên
-                </a>
+                </a><?php endif; ?>
                 <a class="nav-link" href="danh_sach_sinh_vien.php">
                     <i class="bi bi-people"></i> Sinh viên của tôi
                 </a>
@@ -226,9 +226,9 @@ include_once __DIR__ . '/../includes/header.php';
                                     <?php endforeach; ?>
                                 </div>
                                 <div class="text-end mt-3">
-                                    <a href="duyet_sinh_vien.php?loai=co_so_nganh" class="btn btn-primary btn-sm">
+                                    <?php if (RegistrationPolicy::needsReview()): ?><a href="duyet_sinh_vien.php?loai=co_so_nganh" class="btn btn-primary btn-sm">
                                         Xem tất cả danh sách
-                                    </a>
+                                    </a><?php endif; ?>
                                 </div>
                             <?php endif; ?>
                         </div>
@@ -313,9 +313,9 @@ include_once __DIR__ . '/../includes/header.php';
                                     <?php endforeach; ?>
                                 </div>
                                 <div class="text-end mt-3">
-                                    <a href="duyet_sinh_vien.php?loai=chuyen_nganh" class="btn btn-primary btn-sm">
+                                    <?php if (RegistrationPolicy::needsReview()): ?><a href="duyet_sinh_vien.php?loai=chuyen_nganh" class="btn btn-primary btn-sm">
                                         Xem tất cả danh sách
-                                    </a>
+                                    </a><?php endif; ?>
                                 </div>
                             <?php endif; ?>
                         </div>
@@ -343,10 +343,10 @@ include_once __DIR__ . '/../includes/header.php';
                             </a>
                         </div>
                         <div class="col-md-3">
-                            <a href="duyet_sinh_vien.php" class="btn btn-outline-dark text-dark w-100 py-3" style="border: 2px solid #000; background-color: white;">
+                            <?php if (RegistrationPolicy::needsReview()): ?><a href="duyet_sinh_vien.php" class="btn btn-outline-dark text-dark w-100 py-3" style="border: 2px solid #000; background-color: white;">
                                 <i class="bi bi-people text-warning fs-4 d-block mb-2"></i>
                                 Duyệt sinh viên
-                            </a>
+                            </a><?php endif; ?>
                         </div>
                         <div class="col-md-3">
                             <a href="danh_sach_sinh_vien.php" class="btn btn-outline-dark text-dark w-100 py-3" style="border: 2px solid #000; background-color: white;">

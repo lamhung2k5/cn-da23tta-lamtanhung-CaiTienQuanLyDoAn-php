@@ -12,16 +12,17 @@ class DeTaiQuanTamService {
         if (!$available || !$topicId) { return $result; }
         $registration = $context['topics'][$topicId] ?? null;
         if ($registration === STATUS_DA_DUYET) { return array_merge($result, ['state'=>'registered','label'=>'Đã đăng ký','description'=>'','reason'=>'Bạn đã đăng ký đề tài này.']); }
+        if ($registration === STATUS_CHO_DUYET) { return array_merge($result, ['state'=>'pending','label'=>'Đang chờ Giảng viên duyệt','description'=>'Chưa giữ chỗ hoặc xác nhận đề tài. Bạn có thể rút yêu cầu trong Đề tài của tôi.']); }
         if ((int)$topic['con_lai'] <= 0) { return array_merge($result, ['state'=>'full','label'=>'Đã có sinh viên đăng ký','description'=>'']); }
         if (!empty($context['types'][$topic['he_dao_tao']])) {
             return array_merge($result, ['state'=>'ineligible','label'=>'Bạn đã có đề tài cùng hệ','description'=>'',
                 'reason'=>'Bạn đã có đề tài ' . getHeDaoTaoLabel($topic['he_dao_tao']) . ' được duyệt, không thể đăng ký đề tài này']);
         }
-        if ($registration !== null) { return array_merge($result, ['state'=>'existing','label'=>'Đã có đăng ký','description'=>'Xem trạng thái và xử lý trong Đề tài của tôi trước khi đăng ký lại.']); }
+        if (!empty($context['pending_types'][$topic['he_dao_tao']])) { return array_merge($result, ['state'=>'pending_other','label'=>'Đang chờ duyệt đề tài cùng hệ','description'=>'Hãy rút hoặc chờ xử lý yêu cầu hiện tại trước khi gửi yêu cầu khác.']); }
         $limitKey = $topic['he_dao_tao'] === 'co_so_nganh' ? 'gioi_han_sv_csn' : 'gioi_han_sv_cn';
         if (isset($topic['so_sv_gv'], $topic[$limitKey]) && (int)$topic['so_sv_gv'] >= (int)$topic[$limitKey]) {
             return array_merge($result, ['state'=>'lecturer_full','label'=>'Giảng viên đã đủ số lượng','description'=>'Chọn đề tài của giảng viên khác.']);
         }
-        return $window->status($topic['he_dao_tao']);
+        return $window->status($topic['he_dao_tao']) + ['action_label'=>RegistrationPolicy::mode($topic['he_dao_tao']) === 'manual' ? 'Gửi yêu cầu đăng ký' : 'Đăng ký ngay'];
     }
 }

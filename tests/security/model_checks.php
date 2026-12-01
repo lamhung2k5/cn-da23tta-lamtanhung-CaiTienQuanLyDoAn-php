@@ -25,7 +25,7 @@ $record('Unsafe URL scheme is neutralized', safeHref('javascript:alert(1)') === 
 $singleton = Database::getInstance();
 $connection = $singleton->getConnection();
 $oldId = (int)$connection->query('SELECT CONNECTION_ID()')->fetchColumn();
-$killer = new PDO('mysql:host=127.0.0.1;port=3306;dbname=qldt_security_test', 'root', '', [PDO::ATTR_ERRMODE=>PDO::ERRMODE_EXCEPTION]);
+$killer = new PDO('mysql:host=test-db;port=3306;dbname=qldt_security_test', 'root', '', [PDO::ATTR_ERRMODE=>PDO::ERRMODE_EXCEPTION]);
 $killer->exec('KILL CONNECTION ' . $oldId);
 $newId = (int)$singleton->getConnection()->query('SELECT CONNECTION_ID()')->fetchColumn();
 $record('Database singleton reconnects after lost connection', $oldId !== $newId);

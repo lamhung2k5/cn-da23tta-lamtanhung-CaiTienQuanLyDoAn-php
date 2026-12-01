@@ -541,3 +541,4 @@ include_once __DIR__ . '/../includes/header.php';
         }
     });
 </script>
+<?php include __DIR__ . '/includes/create_account_restore.php'; ?>

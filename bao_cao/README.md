@@ -15,6 +15,8 @@ Mỗi báo cáo gồm: mục tiêu, quy tắc đã chốt, thay đổi/file liê
 
 ## Báo cáo dùng chung
 
+- [Hướng dẫn tự kiểm thử thủ công](kiem_thu/huong_dan_tu_kiem_thu.md): dữ liệu chuẩn bị, thao tác, kết quả mong đợi và mẫu báo lỗi để người dùng tự test.
+
 - `ke_hoach/`: phạm vi, thứ tự và tiêu chí nghiệm thu.
 - `tien_do/`: thay đổi thực tế và các việc còn lại.
 - `kiem_thu/`: ca kiểm tra, bằng chứng và kết quả.

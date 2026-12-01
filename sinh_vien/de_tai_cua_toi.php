@@ -15,36 +15,6 @@ $sinhVien = $sinhVienModel->getByNguoiDungId($user['id']);
 // Lấy đề tài đã đăng ký
 $deTaiDaDangKy = $sinhVienModel->getDeTaiDaDangKy($sinhVien['id']);
 
-// Kiểm tra và tự động từ chối các đề tài chờ duyệt nếu sinh viên đã có đề tài được duyệt cùng loại
-$dangKyModel = new DangKyDeTaiModel();
-$deTaiModel = new DeTaiModel();
-
-foreach ($deTaiDaDangKy as $dt) {
-    if ($dt['trang_thai'] === 'da_duyet') {
-        // Sinh viên có đề tài được duyệt, tự động từ chối các đề tài chờ duyệt cùng loại
-        $sql = "UPDATE dang_ky_de_tai dk
-                JOIN de_tai dt ON dk.de_tai_id = dt.id
-                SET dk.trang_thai = :trang_thai_tu_choi,
-                    dk.ly_do_tu_choi = :ly_do
-                WHERE dk.sinh_vien_id = :sinh_vien_id
-                AND dk.trang_thai = :trang_thai_cho_duyet
-                AND dt.he_dao_tao = :he_dao_tao";
-        
-        $db = Database::getInstance()->getConnection();
-        $stmt = $db->prepare($sql);
-        $stmt->execute([
-            'trang_thai_tu_choi' => STATUS_TU_CHOI,
-            'ly_do' => 'Sinh viên đã có đề tài ' . getHeDaoTaoLabel($dt['he_dao_tao']) . ' được duyệt',
-            'sinh_vien_id' => $sinhVien['id'],
-            'trang_thai_cho_duyet' => STATUS_CHO_DUYET,
-            'he_dao_tao' => $dt['he_dao_tao']
-        ]);
-    }
-}
-
-// Lấy lại danh sách sau khi cập nhật
-$deTaiDaDangKy = $sinhVienModel->getDeTaiDaDangKy($sinhVien['id']);
-
 // Include header
 include_once __DIR__ . '/../includes/header.php';
 ?>
@@ -69,6 +39,7 @@ include_once __DIR__ . '/../includes/header.php';
 
         <!-- Main content -->
         <div class="col-md-10 p-4">
+            <?php foreach (['success','error'] as $flashType): $flashText = getFlashMessage($flashType); if ($flashText): ?><div class="alert alert-<?= $flashType === 'success' ? 'success' : 'danger' ?>"><?= e($flashText) ?></div><?php endif; endforeach; ?>
             <h2 class="mb-4">Đề tài của tôi</h2>
             <div class="card-body">
                     <?php if (empty($deTaiDaDangKy)): ?>
@@ -142,6 +113,9 @@ include_once __DIR__ . '/../includes/header.php';
                                         
                                         <div class="flex-grow-1">
                                             <h6 class="text-warning mb-2 fw-bold">CHỜ DUYỆT</h6>
+                                            <form method="POST" action="rut_yeu_cau.php" class="mb-2" onsubmit="return confirm('Rút yêu cầu đang chờ duyệt này?')">
+                                                <?= csrf_field() ?><input type="hidden" name="dang_ky_id" value="<?= (int)$dt['id'] ?>"><button class="btn btn-outline-danger btn-sm">Rút yêu cầu</button>
+                                            </form>
                                             <div class="border border-dark rounded p-2 bg-white">
                                                 <p class="mb-0 text-dark fw-bold">Đăng ký của bạn đang chờ giảng viên xem xét và phê duyệt.</p>
                                             </div>
@@ -155,7 +129,7 @@ include_once __DIR__ . '/../includes/header.php';
                                         <div class="flex-grow-1">
                                             <h6 class="text-success mb-2 fw-bold">ĐÃ ĐƯỢC DUYỆT</h6>
                                             <div class="border border-dark rounded p-2 bg-white">
-                                                <p class="mb-0 text-dark fw-bold">Chúc mừng! Đăng ký của bạn đã được giảng viên phê duyệt.</p>
+                                                <p class="mb-0 text-dark fw-bold">Đề tài đã được xác nhận cho bạn.</p>
                                             </div>
                                         </div>
                                     </div>

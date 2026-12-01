@@ -2,7 +2,7 @@
 if (PHP_SAPI !== 'cli') { http_response_code(404); exit; }
 putenv('LOCAL_DB_NAME=qldt_announcement_test');
 $root = dirname(__DIR__, 2);
-$db = new PDO('mysql:host=127.0.0.1;port=3306;charset=utf8mb4', 'root', '', [PDO::ATTR_ERRMODE=>PDO::ERRMODE_EXCEPTION]);
+$db = new PDO('mysql:host=test-db;port=3306;charset=utf8mb4', 'root', '', [PDO::ATTR_ERRMODE=>PDO::ERRMODE_EXCEPTION]);
 if ($db->query("SELECT COUNT(*) FROM information_schema.SCHEMATA WHERE SCHEMA_NAME='qldt_announcement_test'")->fetchColumn()) { throw new RuntimeException('Test DB exists; refusing overwrite.'); }
 $db->exec('CREATE DATABASE qldt_announcement_test CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci');
 $db->exec('USE qldt_announcement_test');

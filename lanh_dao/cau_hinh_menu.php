@@ -13,8 +13,10 @@ $pageTitle = 'Cấu hình Menu & Links';
 $configFile = __DIR__ . '/../config/links_config.json';
 
 // Xử lý cập nhật
-$message = '';
-$messageType = '';
+$menuError = getFlashMessage('error');
+$menuSuccess = getFlashMessage('success');
+$message = $menuError ?: ($menuSuccess ?: '');
+$messageType = $menuError ? 'danger' : 'success';
 
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $links = [
@@ -23,17 +25,25 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         'bieu_mau_giang_vien' => $_POST['bieu_mau_giang_vien'] ?? ''
     ];
 
+    $invalidLinks = false;
     foreach ($links as $key => $value) {
         if (!is_string($value) || ($value !== '' && (!filter_var($value, FILTER_VALIDATE_URL) || !in_array(strtolower(parse_url($value, PHP_URL_SCHEME) ?? ''), ['http','https'], true)))) {
-            securityDeny(400, 'Liên kết phải là URL HTTP hoặc HTTPS hợp lệ.');
+            $invalidLinks = true;
         }
     }
-    if (file_put_contents($configFile, json_encode($links, JSON_PRETTY_PRINT | JSON_UNESCAPED_UNICODE))) {
-        $message = 'Cập nhật cấu hình thành công';
-        $messageType = 'success';
+    if ($invalidLinks) {
+        if (securityWantsJson()) { securityDeny(400, 'Liên kết phải là URL HTTP hoặc HTTPS hợp lệ.'); }
+        if (!securityHtmlNavigation()) { securityDeny(400, 'Liên kết phải là URL HTTP hoặc HTTPS hợp lệ.'); }
+        $message = 'Liên kết phải là URL HTTP hoặc HTTPS hợp lệ. Cấu hình chưa được lưu.';
+        $messageType = 'danger';
+    } elseif (@file_put_contents($configFile, json_encode($links, JSON_PRETTY_PRINT | JSON_UNESCAPED_UNICODE), LOCK_EX) !== false) {
+        if (securityWantsJson()) { jsonSuccess('Cập nhật cấu hình thành công'); }
+        setFlashMessage('success', 'Cập nhật cấu hình thành công');
+        header('Location: ' . BASE_URL . 'lanh_dao/cau_hinh_menu.php', true, 303); exit;
     } else {
         $message = 'Lỗi khi lưu cấu hình!';
         $messageType = 'danger';
+        if (securityWantsJson()) { jsonError($message, 500); }
     }
 }
 
@@ -42,6 +52,7 @@ $currentLinks = [];
 if (file_exists($configFile)) {
     $currentLinks = json_decode(file_get_contents($configFile), true) ?? [];
 }
+if (isset($links) && !empty($invalidLinks)) { $currentLinks = array_merge($currentLinks, array_filter($links, 'is_string')); }
 
 // Gán giá trị mặc định nếu chưa có
 $ketQuaThi = $currentLinks['ket_qua_thi'] ?? '';

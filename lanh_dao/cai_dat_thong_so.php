@@ -177,6 +177,7 @@ include_once __DIR__ . '/../includes/header.php';
             <?php endif; ?>
 
             <!-- Card chứa Tabs và Content -->
+            <?php include __DIR__ . '/includes/password_support_settings.php'; ?>
             <div class="card shadow-sm border-0">
                 <!-- Tabs Navigation -->
                 <div class="card-header bg-white border-bottom">
@@ -534,34 +535,35 @@ include_once __DIR__ . '/../includes/header.php';
             }
 
             // Hàm auto-save kế hoạch
+            let planSaveRevision = 0;
+            const planSaveStatus = document.createElement('p');
+            planSaveStatus.id = 'plan-save-status'; planSaveStatus.setAttribute('role', 'status');
+            inputSoKeHoach.closest('form').append(planSaveStatus);
+            function planStatus(message, failed = false) {
+                planSaveStatus.textContent = message;
+                planSaveStatus.className = failed ? 'text-danger mt-2' : 'text-success mt-2';
+            }
             function autoSaveKeHoach() {
                 clearTimeout(saveKeHoachTimeout);
-
-                saveKeHoachTimeout = setTimeout(() => {
-                    const soKeHoach = inputSoKeHoach.value.trim();
-                    const ngayKeHoach = inputNgayKeHoach.value;
-
-                    // Chỉ lưu khi cả 2 đều có giá trị HOẶC cả 2 đều trống (để xóa)
-                    if ((soKeHoach && ngayKeHoach) || (!soKeHoach && !ngayKeHoach)) {
-                        // Gửi AJAX request
-                        const formData = new FormData();
-                        formData.append('action', 'update_ke_hoach');
-                        formData.append('so_ke_hoach', soKeHoach);
-                        formData.append('ngay_ke_hoach', ngayKeHoach);
-
-                        fetch('xu_ly_cai_dat.php', {
-                            method: 'POST',
-                            body: formData
-                        })
-                            .then(response => response.text())
-                            .then(data => {
-                                console.log('Đã lưu kế hoạch tự động');
-                            })
-                            .catch(error => {
-                                console.error('Lỗi khi lưu:', error);
-                            });
+                const revision = ++planSaveRevision;
+                planStatus('Chưa lưu thay đổi.');
+                saveKeHoachTimeout = setTimeout(async () => {
+                    const number = inputSoKeHoach.value.trim();
+                    const date = inputNgayKeHoach.value;
+                    if ((!number) !== (!date)) { planStatus('Chưa lưu: vui lòng nhập đủ số và ngày kế hoạch.', true); return; }
+                    planStatus('Đang lưu...');
+                    const body = new FormData();
+                    body.append('action', 'update_ke_hoach'); body.append('so_ke_hoach', number); body.append('ngay_ke_hoach', date);
+                    try {
+                        const response = await fetch('xu_ly_cai_dat.php', {method:'POST', body});
+                        const data = await readJsonResponse(response);
+                        if (revision !== planSaveRevision) return;
+                        if (!response.ok || !data.success) { planStatus(data.message || 'Chưa lưu được thay đổi.', true); return; }
+                        planStatus('Đã lưu kế hoạch.');
+                    } catch {
+                        if (revision === planSaveRevision) planStatus('Chưa lưu được thay đổi. Kiểm tra kết nối và thử lại.', true);
                     }
-                }, 1000); // Đợi 1 giây sau khi dừng nhập
+                }, 1000);
             }
 
             // Kiểm tra và hiển thị preview khi load trang nếu đã có dữ liệu
@@ -636,7 +638,7 @@ include_once __DIR__ . '/../includes/header.php';
                     },
                     body: formData
                 })
-                    .then(response => response.json())
+                    .then(response => readJsonResponse(response))
                     .then(data => {
                         if (data.success) {
                             // Hiển thị trạng thái đã lưu

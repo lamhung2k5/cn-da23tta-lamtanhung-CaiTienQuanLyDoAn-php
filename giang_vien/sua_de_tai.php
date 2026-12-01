@@ -132,9 +132,9 @@ include_once __DIR__ . '/../includes/header.php';
                 <a class="nav-link active" href="danh_sach_de_tai.php">
                     <i class="bi bi-journal-text"></i> Danh sách đề tài
                 </a>
-                <a class="nav-link" href="duyet_sinh_vien.php">
+                <?php if (RegistrationPolicy::needsReview()): ?><a class="nav-link" href="duyet_sinh_vien.php">
                     <i class="bi bi-person-add"></i> Duyệt sinh viên
-                </a>
+                </a><?php endif; ?>
                 <a class="nav-link" href="danh_sach_sinh_vien.php">
                     <i class="bi bi-people"></i> Sinh viên của tôi
                 </a>

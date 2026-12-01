@@ -10,11 +10,16 @@ requirePost();
 $redirectUrl = 'lanh_dao/quan_ly_nguoi_dung.php';
 
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
+    if (securityHtmlNavigation()) {
+        $draft = array_intersect_key($_POST, array_flip(['vai_tro','email','ho_ten','ma_sinh_vien','ma_giang_vien','ma_lanh_dao','lop','khoa_hoc','chuyen_nganh','khoa','chuyen_mon','so_dien_thoai','chuc_vu']));
+        $_SESSION['create_account_draft'] = array_filter($draft, static function ($value) { return is_string($value) && strlen($value) <= 1000; });
+    }
     $vaiTro = sanitize($_POST['vai_tro'] ?? '');
     $email = sanitize($_POST['email'] ?? '');
     $hoTen = sanitize($_POST['ho_ten'] ?? '');
     $matKhau = $_POST['mat_khau'] ?? '';
     $xacNhanMatKhau = $_POST['xac_nhan_mat_khau'] ?? '';
+    if (!is_string($vaiTro) || !is_string($email) || !is_string($hoTen) || !is_string($matKhau) || !is_string($xacNhanMatKhau)) { securityDeny(400, 'Dữ liệu tài khoản không hợp lệ.'); }
 
     if (!in_array($vaiTro, [ROLE_SINH_VIEN, ROLE_GIANG_VIEN, ROLE_LANH_DAO], true)) { securityDeny(400, 'Vai trò không hợp lệ.'); }
     if (strlen($matKhau) > 72) { securityDeny(400, 'Mật khẩu tối đa 72 byte.'); }

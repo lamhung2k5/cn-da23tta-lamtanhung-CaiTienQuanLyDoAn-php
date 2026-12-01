@@ -222,7 +222,7 @@ include_once __DIR__ . '/../includes/header.php';
                 },
                 body: 'dang_ky_id=' + dangKyId
             })
-                .then(response => response.json())
+                .then(response => readJsonResponse(response))
                 .then(data => {
                     if (data.success) {
                         alert('Xóa đăng ký thành công');

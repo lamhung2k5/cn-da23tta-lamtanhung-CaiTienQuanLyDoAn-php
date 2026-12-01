@@ -247,7 +247,7 @@ document.addEventListener('click', function(e) {
                 },
                 body: `dang_ky_id=${dangKyId}&giang_vien_cham_id=0`
             })
-            .then(response => response.json())
+            .then(response => readJsonResponse(response))
             .then(data => {
                 if (data.success) {
                     // Cập nhật cell
@@ -284,7 +284,7 @@ function phanCongGiangVien(dangKyId, giangVienId, giangVienTen, autoNext = false
         },
         body: `dang_ky_id=${dangKyId}&giang_vien_cham_id=${giangVienId}`
     })
-    .then(response => response.json())
+    .then(response => readJsonResponse(response))
     .then(data => {
         if (data.success) {
             // Cập nhật cell trong bảng

@@ -1,3 +1,9 @@
+# Hai cơ chế đăng ký — migration 005
+
+Chạy CLI `E:/xampp/php/php.exe database/apply_005.php` trên CSDL đích sau các migration trước. Thêm cột lưu cơ chế trên bản đăng ký và hai khóa cơ chế theo hệ; mặc định direct, giữ các bản đã duyệt, phân loại yêu cầu chờ cũ là manual mà không đổi trạng thái. Không ghi đè cấu hình khi chạy lại. Đợt này chỉ áp dụng demo. Xem [báo cáo và cách dùng thử](../bao_cao/lanhdao/01_hai_co_che_dang_ky.md).
+# Hỗ trợ mật khẩu — migration 004
+
+Chạy CLI `E:/xampp/php/php.exe database/apply_004.php` sau khi xác nhận CSDL đích, trước khi dùng mã mới trên CSDL đó. MariaDB thêm `nguoi_dung.bat_buoc_doi_mat_khau`, mặc định 0; không đổi mật khẩu hoặc ép tài khoản hiện có đổi ngay. Đợt này chỉ áp dụng trên `qldt_demo`, chưa áp dụng CSDL thật. Schema cài mới đã có trường này. Các kênh hỗ trợ lưu ở bảng `cai_dat` qua màn hình Lãnh đạo, không cần sửa code. Xem [báo cáo](../bao_cao/sinhvien/04_ho_tro_quen_mat_khau.md).
 # Database baseline — bước 0
 
 Ngày chụp: 20/11/2026. Nguồn: MariaDB 10.4.32 trên localhost.

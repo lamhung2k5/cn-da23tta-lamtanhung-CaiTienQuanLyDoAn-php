@@ -45,4 +45,7 @@ INSERT IGNORE INTO cai_dat (key_name, value, mo_ta) VALUES
 ('dang_ky_cn_bat_dau', '2026-09-24 07:00:00', 'Mở đăng ký Chuyên ngành'),
 ('dang_ky_cn_ket_thuc', '2026-12-25 23:59:59', 'Đóng đăng ký Chuyên ngành');
 
+INSERT IGNORE INTO cai_dat (key_name,value,mo_ta) VALUES
+('dang_ky_csn_co_che','direct','Cơ chế đăng ký Cơ sở ngành'),
+('dang_ky_cn_co_che','direct','Cơ chế đăng ký Chuyên ngành');
 COMMIT;

@@ -221,12 +221,12 @@ class DeTaiModel extends BaseModel {
                        gv.ma_giang_vien, gv.gioi_han_sv_csn, gv.gioi_han_sv_cn,
                        (SELECT COUNT(DISTINCT r.sinh_vien_id) FROM dang_ky_de_tai r JOIN de_tai x ON x.id=r.de_tai_id WHERE x.giang_vien_id=dt.giang_vien_id AND x.he_dao_tao=dt.he_dao_tao AND r.trang_thai='da_duyet') AS so_sv_gv,
                        nd.ho_ten as ten_giang_vien,
-                       (dt.so_luong_sv - (SELECT COUNT(*) FROM dang_ky_de_tai r WHERE r.de_tai_id=dt.id AND r.trang_thai='da_duyet')) as con_lai
+                       (LEAST(1,dt.so_luong_sv) - (SELECT COUNT(*) FROM dang_ky_de_tai r WHERE r.de_tai_id=dt.id AND r.trang_thai='da_duyet')) as con_lai
                 FROM de_tai dt
                 JOIN giang_vien gv ON dt.giang_vien_id = gv.id
                 JOIN nguoi_dung nd ON gv.nguoi_dung_id = nd.id
                 WHERE dt.trang_thai = 'da_duyet'
-                AND (SELECT COUNT(*) FROM dang_ky_de_tai r WHERE r.de_tai_id=dt.id AND r.trang_thai='da_duyet') < dt.so_luong_sv";
+                AND (SELECT COUNT(*) FROM dang_ky_de_tai r WHERE r.de_tai_id=dt.id AND r.trang_thai='da_duyet') < LEAST(1,dt.so_luong_sv)";
         
         $params = [];
         

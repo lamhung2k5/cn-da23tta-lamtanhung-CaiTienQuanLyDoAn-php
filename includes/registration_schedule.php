@@ -9,6 +9,7 @@ $registrationSchedule = new DangKyThoiGian();
     <?php foreach (['co_so_nganh'=>'Cơ sở ngành','chuyen_nganh'=>'Chuyên ngành'] as $type=>$label): $scheduleState = $registrationSchedule->status($type); ?>
         <div class="col-md-6"><div class="border rounded p-3 h-100">
             <h4 class="h6"><?= e($label) ?></h4><p class="fw-semibold"><?= e($scheduleState['label']) ?></p>
+            <p>Cơ chế: <?= e(RegistrationPolicy::MODES[RegistrationPolicy::mode($type)]) ?></p>
             <?php if (isset($scheduleState['starts_at'], $scheduleState['ends_at'])): ?>
                 <p class="mb-1">Mở: <?= e(date('H:i:s d/m/Y', DangKyThoiGian::timestamp($scheduleState['starts_at']))) ?></p>
                 <p class="mb-0">Đóng: <?= e(date('H:i:s d/m/Y', DangKyThoiGian::timestamp($scheduleState['ends_at']))) ?></p>

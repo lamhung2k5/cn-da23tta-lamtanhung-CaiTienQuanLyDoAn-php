@@ -33,7 +33,7 @@ $sql = "SELECT dt.*,
                (SELECT COUNT(DISTINCT r.sinh_vien_id) FROM dang_ky_de_tai r JOIN de_tai x ON x.id=r.de_tai_id WHERE x.giang_vien_id=dt.giang_vien_id AND x.he_dao_tao=dt.he_dao_tao AND r.trang_thai='da_duyet') AS so_sv_gv,
                nd.ho_ten as ten_giang_vien,
                nd.email as email_giang_vien,
-               (dt.so_luong_sv - (SELECT COUNT(*) FROM dang_ky_de_tai r WHERE r.de_tai_id=dt.id AND r.trang_thai='da_duyet')) as con_lai
+               (LEAST(1,dt.so_luong_sv) - (SELECT COUNT(*) FROM dang_ky_de_tai r WHERE r.de_tai_id=dt.id AND r.trang_thai='da_duyet')) as con_lai
         FROM de_tai dt
         JOIN giang_vien gv ON dt.giang_vien_id = gv.id
         JOIN nguoi_dung nd ON gv.nguoi_dung_id = nd.id
@@ -421,13 +421,13 @@ include_once __DIR__ . '/../includes/header.php';
 ?>
     <div class="mb-3"><?php include __DIR__ . '/includes/quan_tam_button.php'; ?></div>
 <?php endif; ?>
-                            <?php if ($dangKy): ?>
+                            <?php if ($dangKy && $dangKy['trang_thai'] !== STATUS_TU_CHOI): ?>
                                 <!-- Đã đăng ký -->
                                 <div class="status-alert success">
                                     <div class="d-flex align-items-start">
                                         <i class="bi bi-bookmark-check-fill text-success me-3" style="font-size: 2rem;"></i>
                                         <div class="flex-grow-1">
-                                            <h5 class="mb-2">Bạn đã đăng ký đề tài này</h5>
+                                            <h5 class="mb-2"><?= $dangKy['trang_thai'] === STATUS_CHO_DUYET ? 'Đang chờ Giảng viên duyệt' : 'Bạn đã đăng ký đề tài này' ?></h5>
                                             <div class="mb-2">
                                                 <strong>Trạng thái:</strong> <?= getStatusBadge($dangKy['trang_thai']) ?>
                                             </div>
@@ -480,11 +480,11 @@ include_once __DIR__ . '/../includes/header.php';
                                     </div>
                                 <?php elseif ($deTai['con_lai'] > 0): ?>
                                     <div class="text-end">
-                                        <a href="dang_ky_de_tai.php?id=<?= e($deTai['id']) ?>"
-                                           class="btn-register"
-                                           onclick="return confirm('Bạn có chắc muốn đăng ký đề tài này?')">
-                                            <i class="bi bi-bookmark-plus-fill"></i> Đăng ký đề tài này
-                                        </a>
+                                        <?php
+                                        $registrationTopicId = (int)$deTai['id'];
+                                        $registrationReturn = 'detail';
+                                        include __DIR__ . '/includes/dang_ky_button.php';
+                                        ?>
                                     </div>
                                 <?php else: ?>
                                     <div class="status-alert danger">

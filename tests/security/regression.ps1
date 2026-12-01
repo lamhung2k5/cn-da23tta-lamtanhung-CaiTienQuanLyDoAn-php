@@ -1,4 +1,5 @@
-﻿$ErrorActionPreference = 'Stop'
+﻿. ./tests/docker/helpers.ps1
+$ErrorActionPreference = 'Stop'
 $base = 'http://localhost:8088/WebsiteQuanLyDeTai/'
 $tokens = @{}
 $results = [Collections.Generic.List[object]]::new()
@@ -6,11 +7,7 @@ function Record($name, $ok, $detail) {
     $results.Add([pscustomobject]@{ Check=$name; Passed=[bool]$ok; Detail=$detail })
     "$name : $ok : $detail"
 }
-function Sql($query) {
-    $value = & E:/xampp/mysql/bin/mysql.exe --default-character-set=utf8mb4 -h 127.0.0.1 -u root --batch --skip-column-names qldt_security_test -e $query
-    if ($LASTEXITCODE -ne 0) { throw "Test database query failed." }
-    return ($value -join "`n")
-}
+function Sql($query) { Invoke-QldtTestSql 'qldt_security_test' $query }
 function Request($path, $session, $body=$null) {
     $mutation = $path -match '^(giang_vien/(gui_duyet|xu_ly_duyet|xoa_de_tai)|lanh_dao/xu_ly_duyet|sinh_vien/dang_ky_de_tai|auth/logout)\.php'
     if ($mutation -and $null -eq $body) { $body=@{} }

@@ -63,6 +63,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                     $_SESSION['csrf_token'] = bin2hex(random_bytes(32));
 
                     // Chuyển hướng theo vai trò
+                    if (!empty($result['user']['bat_buoc_doi_mat_khau'])) { redirect('change_password.php'); }
                     switch ($result['user']['vai_tro']) {
                         case ROLE_GIANG_VIEN:
                             redirect('giang_vien/dashboard.php');
@@ -671,7 +672,7 @@ switch ($context) {
                     <div class="input-group">
                         <div class="d-flex justify-content-between align-items-center">
                             <label class="form-label">Mật khẩu</label>
-                           <!-- <a href="forgot_password.php" class="forgot-password-inline">Quên mật khẩu</a>-->
+                            <a href="ho_tro_mat_khau.php" class="forgot-password-inline">Quên mật khẩu?</a>
                         </div>
                         <input type="password" name="password" class="form-control" placeholder="" id="passwordField"
                             required>

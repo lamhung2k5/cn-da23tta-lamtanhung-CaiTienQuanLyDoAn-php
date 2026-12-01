@@ -44,7 +44,8 @@ class NguoiDungModel extends BaseModel {
             'id' => $user['id'], 'email' => $user['email'], 'ho_ten' => $user['ho_ten'],
             'vai_tro' => $role['ma_vai_tro'], 'vai_tro_id' => $user['vai_tro_id'],
             'ten_vai_tro' => $role['ten_vai_tro'], 'profile_id' => $profile['id'],
-            'auth_fingerprint' => accountSessionFingerprint($user)
+            'auth_fingerprint' => accountSessionFingerprint($user),
+            'bat_buoc_doi_mat_khau' => (bool)$user['bat_buoc_doi_mat_khau']
         ]];
     }
     
@@ -72,26 +73,26 @@ class NguoiDungModel extends BaseModel {
      * Đổi mật khẩu
      */
     public function changePassword($userId, $oldPassword, $newPassword) {
-        if ((int)$userId !== (int)($_SESSION['user_id'] ?? 0) || !is_string($newPassword) || strlen($newPassword)<PASSWORD_MIN_LENGTH || strlen($newPassword)>72) {
+        if ((int)$userId !== (int)($_SESSION['user_id'] ?? 0) || !is_string($oldPassword) || !is_string($newPassword) || strlen($newPassword)<PASSWORD_MIN_LENGTH || strlen($newPassword)>72 || strpos($newPassword, "\0") !== false) {
             return ['success' => false, 'message' => 'Mật khẩu mới phải có 8–72 byte.'];
         }
-        $user = $this->findById($userId);
-        
-        if (!$user) {
-            return ['success' => false, 'message' => 'Người dùng không tồn tại'];
+        try {
+            $this->db->beginTransaction();
+            $user = $this->queryOne('SELECT * FROM nguoi_dung WHERE id=? FOR UPDATE', [$userId]);
+            if (!$user || $user['trang_thai'] !== 'active' || !isset($_SESSION['auth_fingerprint']) || !hash_equals($_SESSION['auth_fingerprint'], accountSessionFingerprint($user))) {
+                throw new DomainException('Phiên đăng nhập không còn hợp lệ. Vui lòng đăng nhập lại.');
+            }
+            if (!verifyPassword($oldPassword, $user['mat_khau'])) { throw new DomainException('Mật khẩu hiện tại không đúng.'); }
+            if (verifyPassword($newPassword, $user['mat_khau'])) { throw new DomainException('Mật khẩu mới phải khác mật khẩu hiện tại.'); }
+            $this->update($userId, ['mat_khau'=>hashPassword($newPassword), 'bat_buoc_doi_mat_khau'=>0, 'reset_token'=>null, 'reset_token_expiry'=>null]);
+            invalidateAccountSessions($userId);
+            auditSecurity('account.password_changed', (int)$userId);
+            $this->db->commit();
+            return ['success'=>true, 'message'=>'Đã đổi mật khẩu. Vui lòng đăng nhập lại bằng mật khẩu mới.'];
+        } catch (Throwable $error) {
+            if ($this->db->inTransaction()) { $this->db->rollBack(); }
+            return ['success'=>false, 'message'=>$error instanceof DomainException ? $error->getMessage() : safeError($error)];
         }
-
-        // Kiểm tra mật khẩu cũ bằng password_verify() hoặc fallback
-        $oldMatch = verifyPassword($oldPassword, $user['mat_khau']);
-        
-        if (!$oldMatch) {
-            return ['success' => false, 'message' => 'Mật khẩu cũ không đúng'];
-        }
-        
-        $newHash = password_hash($newPassword, PASSWORD_BCRYPT);
-        $this->update($userId, ['mat_khau' => $newHash]);
-        
-        return ['success' => true, 'message' => 'Đổi mật khẩu thành công'];
     }
     
     /**

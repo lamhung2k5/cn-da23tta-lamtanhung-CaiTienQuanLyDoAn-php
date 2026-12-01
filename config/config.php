@@ -44,7 +44,7 @@ $_isInfinityFreeEnv = (
 // InfinityFree: file nằm ở gốc domain (htdocs/) → basepath = /
 // Localhost XAMPP: file nằm trong subfolder → basepath = /WebsiteQuanLyDeTai/
 define('IS_INFINITYFREE', $_isInfinityFreeEnv);
-define('BASE_URL', $protocol . $host . ($_isInfinityFreeEnv ? '/' : '/WebsiteQuanLyDeTai/'));
+define('BASE_URL', $protocol . $host . (getenv('APP_BASE_PATH') !== false ? '/' . trim(getenv('APP_BASE_PATH'), '/') . (trim(getenv('APP_BASE_PATH'), '/') === '' ? '' : '/') : ($_isInfinityFreeEnv ? '/' : '/WebsiteQuanLyDeTai/')));
 
 // Paths
 define('ROOT_PATH', dirname(__DIR__) . '/');

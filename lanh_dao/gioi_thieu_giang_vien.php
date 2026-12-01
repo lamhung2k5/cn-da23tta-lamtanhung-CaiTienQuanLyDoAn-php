@@ -70,4 +70,7 @@ include __DIR__ . '/../includes/header.php';
         </table></div>
     </main>
 </div></div>
-<?php include __DIR__ . '/../includes/footer.php'; ?>
+<?php
+$hideFooter = true;
+include __DIR__ . '/../includes/footer.php';
+?>

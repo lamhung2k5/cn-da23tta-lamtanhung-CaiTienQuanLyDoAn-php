@@ -1,9 +1,10 @@
-﻿$ErrorActionPreference='Stop'
+﻿. ./tests/docker/helpers.ps1
+$ErrorActionPreference='Stop'
 $base='http://127.0.0.1:8089/WebsiteQuanLyDeTai/'
 $tokens=@{}
 $results=[Collections.Generic.List[object]]::new()
 function Record($name,$ok,$detail=''){$results.Add([pscustomobject]@{Check=$name;Passed=[bool]$ok;Detail=$detail});"$name : $ok : $detail"}
-function Sql($query){$value=& E:/xampp/mysql/bin/mysql.exe -h 127.0.0.1 -u root --default-character-set=utf8mb4 --batch --skip-column-names qldt_follow_test -e $query;if($LASTEXITCODE -ne 0){throw 'Followed SQL failed'};return ($value -join "`n")}
+function Sql($query) { Invoke-QldtTestSql 'qldt_follow_test' $query }
 function Session{New-Object Microsoft.PowerShell.Commands.WebRequestSession}
 function Request($path,$session,$body=$null,$raw=$false){
  $args=@{Uri=($base+$path);UseBasicParsing=$true;WebSession=$session;TimeoutSec=15}

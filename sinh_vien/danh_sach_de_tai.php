@@ -271,6 +271,7 @@ include_once __DIR__ . '/../includes/header.php';
                         <div class="col-md-8">
                             <h3 class="mb-2 text-dark">Danh sách đề tài <strong><?= getHeDaoTaoLabel($loaiDeTai) ?></strong></h3>
                             <p class="mb-0 text-muted">Tìm kiếm và đăng ký đề tài phù hợp với bạn.</p>
+                            <p class="small text-muted mt-2 mb-0">Cơ chế: <strong><?= e(RegistrationPolicy::MODES[RegistrationPolicy::mode($loaiDeTai)]) ?></strong>. <?= RegistrationPolicy::mode($loaiDeTai) === 'manual' ? 'Mỗi hệ chỉ có một yêu cầu đang chờ. Gửi yêu cầu không giữ chỗ đề tài.' : 'Đăng ký hợp lệ được xác nhận ngay.' ?></p>
                         </div>
                     </div>
                     
