@@ -53,9 +53,9 @@ define('UPLOAD_PATH', ROOT_PATH . 'uploads/');
 // Email Configuration (for OTP)
 define('SMTP_HOST', 'smtp.gmail.com');
 define('SMTP_PORT', 587);
-define('SMTP_USER', 'maihongloi2003@gmail.com');
+define('SMTP_USER', getenv('SMTP_USER') ?: 'your-email@example.com');
 define('SMTP_PASS', getenv('SMTP_PASS') ?: '');  // App Password 16 ký tự (bỏ dấu cách)
-define('SMTP_FROM', 'maihongloi2003@gmail.com');  // Dùng cùng email với SMTP_USER
+define('SMTP_FROM', getenv('SMTP_FROM') ?: SMTP_USER);  // Dùng cùng email với SMTP_USER
 define('SMTP_FROM_NAME', 'Hệ thống QLĐT - TVU');
 
 // OTP Settings

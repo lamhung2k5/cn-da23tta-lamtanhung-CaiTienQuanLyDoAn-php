@@ -42,7 +42,7 @@ PHP (tổ chức MVC trong `scr/app/`), MariaDB, HTML/CSS/JavaScript thuần v�
 docker compose -f docker/docker-compose.yml up -d --build
 ```
 
-Mở <http://localhost:8080>. Chi tiết, cách cài bằng XAMPP và xử lý lỗi: [setup/HUONG_DAN_CAI_DAT.md](setup/HUONG_DAN_CAI_DAT.md).
+Mở <http://localhost:8080>. Chi tiết và cách cài bằng XAMPP: [setup/HUONG_DAN_CAI_DAT.md](setup/HUONG_DAN_CAI_DAT.md).
 
 ## Tài khoản dùng thử
 
