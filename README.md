@@ -6,11 +6,11 @@ Hệ thống web hỗ trợ đăng ký, duyệt, hướng dẫn và theo dõi đ
 
 | Mục | Nội dung |
 |---|---|
-| Tên đề tài | [Điền tên đề tài chính thức] |
-| Sinh viên thực hiện | [Họ tên] |
-| Mã số sinh viên | [MSSV] |
-| Lớp | [Lớp] |
-| Giảng viên hướng dẫn | [Học hàm, học vị, họ tên] |
+| Tên đề tài | Đánh giá và cải tiến hệ thống quản lý đề tài thực tập đồ án cơ sở ngành/chuyên ngành tại Khoa Công nghệ Thông tin, Đại học Trà Vinh |
+| Sinh viên thực hiện | Lâm Tấn Hưng |
+| Mã số sinh viên | 110123015 |
+| Lớp | DA23TTA |
+| Giảng viên hướng dẫn | TS. Thạch Kọng Saoane |
 | Email liên hệ | [Email] |
 | Điện thoại | [Số điện thoại] |
 

@@ -10,3 +10,12 @@
 | Node.js (đóng gói giao diện) | 24 | https://nodejs.org/ |
 
 Bộ giao diện được đóng gói lại bằng `node tools/build-tvu-assets.mjs` (chạy trong `scr/`). Chỉ cần khi sửa CSS/JavaScript nguồn.
+
+## Công cụ kiểm thử bảo mật
+
+| Công cụ | Phiên bản | Trang tải |
+|---|---|---|
+| OWASP ZAP (DAST) | 2.17.1 | https://www.zaproxy.org/download/ |
+| Semgrep OSS (SAST) | — | https://semgrep.dev/docs/getting-started/ |
+
+Bộ cài ZAP không lưu trong repo vì vượt giới hạn 100 MB mỗi file của GitHub.
