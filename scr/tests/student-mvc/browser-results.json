@@ -1,0 +1,2624 @@
+{
+  "passed": true,
+  "checks": 258,
+  "results": [
+    {
+      "passed": true,
+      "label": "No horizontal overflow 1920/light/dashboard",
+      "data": {
+        "heading": "Tổng quan",
+        "cards": 1,
+        "templates": 1,
+        "overflow": false,
+        "headers": 1,
+        "account": true,
+        "iframes": 0,
+        "mock": false,
+        "clocks": [
+          {
+            "width": 248,
+            "digits": 4,
+            "foot": true
+          },
+          {
+            "width": 248,
+            "digits": 4,
+            "foot": true
+          }
+        ],
+        "forms": true,
+        "mobileFilter": false,
+        "profileBackground": "rgba(0, 0, 0, 0)"
+      }
+    },
+    {
+      "passed": true,
+      "label": "One real authenticated Header, no mock/iframe 1920/light/dashboard"
+    },
+    {
+      "passed": true,
+      "label": "Shared Countdown real schedules 1920/light/dashboard",
+      "data": [
+        {
+          "width": 248,
+          "digits": 4,
+          "foot": true
+        },
+        {
+          "width": 248,
+          "digits": 4,
+          "foot": true
+        }
+      ]
+    },
+    {
+      "passed": true,
+      "label": "CSRF singleton in all real POST forms 1920/light/dashboard"
+    },
+    {
+      "passed": true,
+      "label": "Profile Footer has no Landing color bleed 1920/light/dashboard",
+      "data": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "passed": true,
+      "label": "Drawer below actual Navbar, root lock, no Header shift 1920/light/dashboard",
+      "data": {
+        "top": 89,
+        "header": 89,
+        "width": 1905,
+        "panelWidth": 720,
+        "host": 1920,
+        "open": true,
+        "inert": true,
+        "rootLocked": true,
+        "content": true,
+        "overflow": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Drawer closes with scroll/filter/focus restoration 1920/light/dashboard"
+    },
+    {
+      "passed": true,
+      "label": "No horizontal overflow 1920/light/danh_sach_de_tai",
+      "data": {
+        "heading": "Đề tài có thể đăng ký",
+        "cards": 69,
+        "templates": 69,
+        "overflow": false,
+        "headers": 1,
+        "account": true,
+        "iframes": 0,
+        "mock": false,
+        "clocks": [
+          {
+            "width": 248,
+            "digits": 4,
+            "foot": true
+          },
+          {
+            "width": 248,
+            "digits": 4,
+            "foot": true
+          }
+        ],
+        "forms": true,
+        "mobileFilter": false,
+        "profileBackground": null
+      }
+    },
+    {
+      "passed": true,
+      "label": "One real authenticated Header, no mock/iframe 1920/light/danh_sach_de_tai"
+    },
+    {
+      "passed": true,
+      "label": "Shared Countdown real schedules 1920/light/danh_sach_de_tai",
+      "data": [
+        {
+          "width": 248,
+          "digits": 4,
+          "foot": true
+        },
+        {
+          "width": 248,
+          "digits": 4,
+          "foot": true
+        }
+      ]
+    },
+    {
+      "passed": true,
+      "label": "CSRF singleton in all real POST forms 1920/light/danh_sach_de_tai"
+    },
+    {
+      "passed": true,
+      "label": "Single FP2 at native breakpoint 1920/light/danh_sach_de_tai"
+    },
+    {
+      "passed": true,
+      "label": "Accurate SSR count 1920/light/danh_sach_de_tai"
+    },
+    {
+      "passed": true,
+      "label": "Drawer below actual Navbar, root lock, no Header shift 1920/light/danh_sach_de_tai",
+      "data": {
+        "top": 89,
+        "header": 89,
+        "width": 1905,
+        "panelWidth": 720,
+        "host": 1920,
+        "open": true,
+        "inert": true,
+        "rootLocked": true,
+        "content": true,
+        "overflow": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Drawer closes with scroll/filter/focus restoration 1920/light/danh_sach_de_tai"
+    },
+    {
+      "passed": true,
+      "label": "No horizontal overflow 1920/dark/dashboard",
+      "data": {
+        "heading": "Tổng quan",
+        "cards": 1,
+        "templates": 1,
+        "overflow": false,
+        "headers": 1,
+        "account": true,
+        "iframes": 0,
+        "mock": false,
+        "clocks": [
+          {
+            "width": 248,
+            "digits": 4,
+            "foot": true
+          },
+          {
+            "width": 248,
+            "digits": 4,
+            "foot": true
+          }
+        ],
+        "forms": true,
+        "mobileFilter": false,
+        "profileBackground": "rgba(0, 0, 0, 0)"
+      }
+    },
+    {
+      "passed": true,
+      "label": "One real authenticated Header, no mock/iframe 1920/dark/dashboard"
+    },
+    {
+      "passed": true,
+      "label": "Shared Countdown real schedules 1920/dark/dashboard",
+      "data": [
+        {
+          "width": 248,
+          "digits": 4,
+          "foot": true
+        },
+        {
+          "width": 248,
+          "digits": 4,
+          "foot": true
+        }
+      ]
+    },
+    {
+      "passed": true,
+      "label": "CSRF singleton in all real POST forms 1920/dark/dashboard"
+    },
+    {
+      "passed": true,
+      "label": "Profile Footer has no Landing color bleed 1920/dark/dashboard",
+      "data": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "passed": true,
+      "label": "Drawer below actual Navbar, root lock, no Header shift 1920/dark/dashboard",
+      "data": {
+        "top": 89,
+        "header": 89,
+        "width": 1905,
+        "panelWidth": 720,
+        "host": 1920,
+        "open": true,
+        "inert": true,
+        "rootLocked": true,
+        "content": true,
+        "overflow": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Drawer closes with scroll/filter/focus restoration 1920/dark/dashboard"
+    },
+    {
+      "passed": true,
+      "label": "No horizontal overflow 1920/dark/danh_sach_de_tai",
+      "data": {
+        "heading": "Đề tài có thể đăng ký",
+        "cards": 69,
+        "templates": 69,
+        "overflow": false,
+        "headers": 1,
+        "account": true,
+        "iframes": 0,
+        "mock": false,
+        "clocks": [
+          {
+            "width": 248,
+            "digits": 4,
+            "foot": true
+          },
+          {
+            "width": 248,
+            "digits": 4,
+            "foot": true
+          }
+        ],
+        "forms": true,
+        "mobileFilter": false,
+        "profileBackground": null
+      }
+    },
+    {
+      "passed": true,
+      "label": "One real authenticated Header, no mock/iframe 1920/dark/danh_sach_de_tai"
+    },
+    {
+      "passed": true,
+      "label": "Shared Countdown real schedules 1920/dark/danh_sach_de_tai",
+      "data": [
+        {
+          "width": 248,
+          "digits": 4,
+          "foot": true
+        },
+        {
+          "width": 248,
+          "digits": 4,
+          "foot": true
+        }
+      ]
+    },
+    {
+      "passed": true,
+      "label": "CSRF singleton in all real POST forms 1920/dark/danh_sach_de_tai"
+    },
+    {
+      "passed": true,
+      "label": "Single FP2 at native breakpoint 1920/dark/danh_sach_de_tai"
+    },
+    {
+      "passed": true,
+      "label": "Accurate SSR count 1920/dark/danh_sach_de_tai"
+    },
+    {
+      "passed": true,
+      "label": "Drawer below actual Navbar, root lock, no Header shift 1920/dark/danh_sach_de_tai",
+      "data": {
+        "top": 89,
+        "header": 89,
+        "width": 1905,
+        "panelWidth": 720,
+        "host": 1920,
+        "open": true,
+        "inert": true,
+        "rootLocked": true,
+        "content": true,
+        "overflow": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Drawer closes with scroll/filter/focus restoration 1920/dark/danh_sach_de_tai"
+    },
+    {
+      "passed": true,
+      "label": "No horizontal overflow 1440/light/dashboard",
+      "data": {
+        "heading": "Tổng quan",
+        "cards": 1,
+        "templates": 1,
+        "overflow": false,
+        "headers": 1,
+        "account": true,
+        "iframes": 0,
+        "mock": false,
+        "clocks": [
+          {
+            "width": 248,
+            "digits": 4,
+            "foot": true
+          },
+          {
+            "width": 248,
+            "digits": 4,
+            "foot": true
+          }
+        ],
+        "forms": true,
+        "mobileFilter": false,
+        "profileBackground": "rgba(0, 0, 0, 0)"
+      }
+    },
+    {
+      "passed": true,
+      "label": "One real authenticated Header, no mock/iframe 1440/light/dashboard"
+    },
+    {
+      "passed": true,
+      "label": "Shared Countdown real schedules 1440/light/dashboard",
+      "data": [
+        {
+          "width": 248,
+          "digits": 4,
+          "foot": true
+        },
+        {
+          "width": 248,
+          "digits": 4,
+          "foot": true
+        }
+      ]
+    },
+    {
+      "passed": true,
+      "label": "CSRF singleton in all real POST forms 1440/light/dashboard"
+    },
+    {
+      "passed": true,
+      "label": "Profile Footer has no Landing color bleed 1440/light/dashboard",
+      "data": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "passed": true,
+      "label": "Drawer below actual Navbar, root lock, no Header shift 1440/light/dashboard",
+      "data": {
+        "top": 89,
+        "header": 89,
+        "width": 1425,
+        "panelWidth": 720,
+        "host": 1440,
+        "open": true,
+        "inert": true,
+        "rootLocked": true,
+        "content": true,
+        "overflow": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Drawer closes with scroll/filter/focus restoration 1440/light/dashboard"
+    },
+    {
+      "passed": true,
+      "label": "No horizontal overflow 1440/light/danh_sach_de_tai",
+      "data": {
+        "heading": "Đề tài có thể đăng ký",
+        "cards": 69,
+        "templates": 69,
+        "overflow": false,
+        "headers": 1,
+        "account": true,
+        "iframes": 0,
+        "mock": false,
+        "clocks": [
+          {
+            "width": 248,
+            "digits": 4,
+            "foot": true
+          },
+          {
+            "width": 248,
+            "digits": 4,
+            "foot": true
+          }
+        ],
+        "forms": true,
+        "mobileFilter": false,
+        "profileBackground": null
+      }
+    },
+    {
+      "passed": true,
+      "label": "One real authenticated Header, no mock/iframe 1440/light/danh_sach_de_tai"
+    },
+    {
+      "passed": true,
+      "label": "Shared Countdown real schedules 1440/light/danh_sach_de_tai",
+      "data": [
+        {
+          "width": 248,
+          "digits": 4,
+          "foot": true
+        },
+        {
+          "width": 248,
+          "digits": 4,
+          "foot": true
+        }
+      ]
+    },
+    {
+      "passed": true,
+      "label": "CSRF singleton in all real POST forms 1440/light/danh_sach_de_tai"
+    },
+    {
+      "passed": true,
+      "label": "Single FP2 at native breakpoint 1440/light/danh_sach_de_tai"
+    },
+    {
+      "passed": true,
+      "label": "Accurate SSR count 1440/light/danh_sach_de_tai"
+    },
+    {
+      "passed": true,
+      "label": "Drawer below actual Navbar, root lock, no Header shift 1440/light/danh_sach_de_tai",
+      "data": {
+        "top": 89,
+        "header": 89,
+        "width": 1425,
+        "panelWidth": 720,
+        "host": 1440,
+        "open": true,
+        "inert": true,
+        "rootLocked": true,
+        "content": true,
+        "overflow": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Drawer closes with scroll/filter/focus restoration 1440/light/danh_sach_de_tai"
+    },
+    {
+      "passed": true,
+      "label": "No horizontal overflow 1440/dark/dashboard",
+      "data": {
+        "heading": "Tổng quan",
+        "cards": 1,
+        "templates": 1,
+        "overflow": false,
+        "headers": 1,
+        "account": true,
+        "iframes": 0,
+        "mock": false,
+        "clocks": [
+          {
+            "width": 248,
+            "digits": 4,
+            "foot": true
+          },
+          {
+            "width": 248,
+            "digits": 4,
+            "foot": true
+          }
+        ],
+        "forms": true,
+        "mobileFilter": false,
+        "profileBackground": "rgba(0, 0, 0, 0)"
+      }
+    },
+    {
+      "passed": true,
+      "label": "One real authenticated Header, no mock/iframe 1440/dark/dashboard"
+    },
+    {
+      "passed": true,
+      "label": "Shared Countdown real schedules 1440/dark/dashboard",
+      "data": [
+        {
+          "width": 248,
+          "digits": 4,
+          "foot": true
+        },
+        {
+          "width": 248,
+          "digits": 4,
+          "foot": true
+        }
+      ]
+    },
+    {
+      "passed": true,
+      "label": "CSRF singleton in all real POST forms 1440/dark/dashboard"
+    },
+    {
+      "passed": true,
+      "label": "Profile Footer has no Landing color bleed 1440/dark/dashboard",
+      "data": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "passed": true,
+      "label": "Drawer below actual Navbar, root lock, no Header shift 1440/dark/dashboard",
+      "data": {
+        "top": 89,
+        "header": 89,
+        "width": 1425,
+        "panelWidth": 720,
+        "host": 1440,
+        "open": true,
+        "inert": true,
+        "rootLocked": true,
+        "content": true,
+        "overflow": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Drawer closes with scroll/filter/focus restoration 1440/dark/dashboard"
+    },
+    {
+      "passed": true,
+      "label": "No horizontal overflow 1440/dark/danh_sach_de_tai",
+      "data": {
+        "heading": "Đề tài có thể đăng ký",
+        "cards": 69,
+        "templates": 69,
+        "overflow": false,
+        "headers": 1,
+        "account": true,
+        "iframes": 0,
+        "mock": false,
+        "clocks": [
+          {
+            "width": 248,
+            "digits": 4,
+            "foot": true
+          },
+          {
+            "width": 248,
+            "digits": 4,
+            "foot": true
+          }
+        ],
+        "forms": true,
+        "mobileFilter": false,
+        "profileBackground": null
+      }
+    },
+    {
+      "passed": true,
+      "label": "One real authenticated Header, no mock/iframe 1440/dark/danh_sach_de_tai"
+    },
+    {
+      "passed": true,
+      "label": "Shared Countdown real schedules 1440/dark/danh_sach_de_tai",
+      "data": [
+        {
+          "width": 248,
+          "digits": 4,
+          "foot": true
+        },
+        {
+          "width": 248,
+          "digits": 4,
+          "foot": true
+        }
+      ]
+    },
+    {
+      "passed": true,
+      "label": "CSRF singleton in all real POST forms 1440/dark/danh_sach_de_tai"
+    },
+    {
+      "passed": true,
+      "label": "Single FP2 at native breakpoint 1440/dark/danh_sach_de_tai"
+    },
+    {
+      "passed": true,
+      "label": "Accurate SSR count 1440/dark/danh_sach_de_tai"
+    },
+    {
+      "passed": true,
+      "label": "Drawer below actual Navbar, root lock, no Header shift 1440/dark/danh_sach_de_tai",
+      "data": {
+        "top": 89,
+        "header": 89,
+        "width": 1425,
+        "panelWidth": 720,
+        "host": 1440,
+        "open": true,
+        "inert": true,
+        "rootLocked": true,
+        "content": true,
+        "overflow": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Drawer closes with scroll/filter/focus restoration 1440/dark/danh_sach_de_tai"
+    },
+    {
+      "passed": true,
+      "label": "No horizontal overflow 1366/light/dashboard",
+      "data": {
+        "heading": "Tổng quan",
+        "cards": 1,
+        "templates": 1,
+        "overflow": false,
+        "headers": 1,
+        "account": true,
+        "iframes": 0,
+        "mock": false,
+        "clocks": [
+          {
+            "width": 248,
+            "digits": 4,
+            "foot": true
+          },
+          {
+            "width": 248,
+            "digits": 4,
+            "foot": true
+          }
+        ],
+        "forms": true,
+        "mobileFilter": false,
+        "profileBackground": "rgba(0, 0, 0, 0)"
+      }
+    },
+    {
+      "passed": true,
+      "label": "One real authenticated Header, no mock/iframe 1366/light/dashboard"
+    },
+    {
+      "passed": true,
+      "label": "Shared Countdown real schedules 1366/light/dashboard",
+      "data": [
+        {
+          "width": 248,
+          "digits": 4,
+          "foot": true
+        },
+        {
+          "width": 248,
+          "digits": 4,
+          "foot": true
+        }
+      ]
+    },
+    {
+      "passed": true,
+      "label": "CSRF singleton in all real POST forms 1366/light/dashboard"
+    },
+    {
+      "passed": true,
+      "label": "Profile Footer has no Landing color bleed 1366/light/dashboard",
+      "data": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "passed": true,
+      "label": "Drawer below actual Navbar, root lock, no Header shift 1366/light/dashboard",
+      "data": {
+        "top": 89,
+        "header": 89,
+        "width": 1351,
+        "panelWidth": 720,
+        "host": 1366,
+        "open": true,
+        "inert": true,
+        "rootLocked": true,
+        "content": true,
+        "overflow": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Drawer closes with scroll/filter/focus restoration 1366/light/dashboard"
+    },
+    {
+      "passed": true,
+      "label": "No horizontal overflow 1366/light/danh_sach_de_tai",
+      "data": {
+        "heading": "Đề tài có thể đăng ký",
+        "cards": 69,
+        "templates": 69,
+        "overflow": false,
+        "headers": 1,
+        "account": true,
+        "iframes": 0,
+        "mock": false,
+        "clocks": [
+          {
+            "width": 248,
+            "digits": 4,
+            "foot": true
+          },
+          {
+            "width": 248,
+            "digits": 4,
+            "foot": true
+          }
+        ],
+        "forms": true,
+        "mobileFilter": false,
+        "profileBackground": null
+      }
+    },
+    {
+      "passed": true,
+      "label": "One real authenticated Header, no mock/iframe 1366/light/danh_sach_de_tai"
+    },
+    {
+      "passed": true,
+      "label": "Shared Countdown real schedules 1366/light/danh_sach_de_tai",
+      "data": [
+        {
+          "width": 248,
+          "digits": 4,
+          "foot": true
+        },
+        {
+          "width": 248,
+          "digits": 4,
+          "foot": true
+        }
+      ]
+    },
+    {
+      "passed": true,
+      "label": "CSRF singleton in all real POST forms 1366/light/danh_sach_de_tai"
+    },
+    {
+      "passed": true,
+      "label": "Single FP2 at native breakpoint 1366/light/danh_sach_de_tai"
+    },
+    {
+      "passed": true,
+      "label": "Accurate SSR count 1366/light/danh_sach_de_tai"
+    },
+    {
+      "passed": true,
+      "label": "Drawer below actual Navbar, root lock, no Header shift 1366/light/danh_sach_de_tai",
+      "data": {
+        "top": 89,
+        "header": 89,
+        "width": 1351,
+        "panelWidth": 720,
+        "host": 1366,
+        "open": true,
+        "inert": true,
+        "rootLocked": true,
+        "content": true,
+        "overflow": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Drawer closes with scroll/filter/focus restoration 1366/light/danh_sach_de_tai"
+    },
+    {
+      "passed": true,
+      "label": "No horizontal overflow 1366/dark/dashboard",
+      "data": {
+        "heading": "Tổng quan",
+        "cards": 1,
+        "templates": 1,
+        "overflow": false,
+        "headers": 1,
+        "account": true,
+        "iframes": 0,
+        "mock": false,
+        "clocks": [
+          {
+            "width": 248,
+            "digits": 4,
+            "foot": true
+          },
+          {
+            "width": 248,
+            "digits": 4,
+            "foot": true
+          }
+        ],
+        "forms": true,
+        "mobileFilter": false,
+        "profileBackground": "rgba(0, 0, 0, 0)"
+      }
+    },
+    {
+      "passed": true,
+      "label": "One real authenticated Header, no mock/iframe 1366/dark/dashboard"
+    },
+    {
+      "passed": true,
+      "label": "Shared Countdown real schedules 1366/dark/dashboard",
+      "data": [
+        {
+          "width": 248,
+          "digits": 4,
+          "foot": true
+        },
+        {
+          "width": 248,
+          "digits": 4,
+          "foot": true
+        }
+      ]
+    },
+    {
+      "passed": true,
+      "label": "CSRF singleton in all real POST forms 1366/dark/dashboard"
+    },
+    {
+      "passed": true,
+      "label": "Profile Footer has no Landing color bleed 1366/dark/dashboard",
+      "data": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "passed": true,
+      "label": "Drawer below actual Navbar, root lock, no Header shift 1366/dark/dashboard",
+      "data": {
+        "top": 89,
+        "header": 89,
+        "width": 1351,
+        "panelWidth": 720,
+        "host": 1366,
+        "open": true,
+        "inert": true,
+        "rootLocked": true,
+        "content": true,
+        "overflow": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Drawer closes with scroll/filter/focus restoration 1366/dark/dashboard"
+    },
+    {
+      "passed": true,
+      "label": "No horizontal overflow 1366/dark/danh_sach_de_tai",
+      "data": {
+        "heading": "Đề tài có thể đăng ký",
+        "cards": 69,
+        "templates": 69,
+        "overflow": false,
+        "headers": 1,
+        "account": true,
+        "iframes": 0,
+        "mock": false,
+        "clocks": [
+          {
+            "width": 248,
+            "digits": 4,
+            "foot": true
+          },
+          {
+            "width": 248,
+            "digits": 4,
+            "foot": true
+          }
+        ],
+        "forms": true,
+        "mobileFilter": false,
+        "profileBackground": null
+      }
+    },
+    {
+      "passed": true,
+      "label": "One real authenticated Header, no mock/iframe 1366/dark/danh_sach_de_tai"
+    },
+    {
+      "passed": true,
+      "label": "Shared Countdown real schedules 1366/dark/danh_sach_de_tai",
+      "data": [
+        {
+          "width": 248,
+          "digits": 4,
+          "foot": true
+        },
+        {
+          "width": 248,
+          "digits": 4,
+          "foot": true
+        }
+      ]
+    },
+    {
+      "passed": true,
+      "label": "CSRF singleton in all real POST forms 1366/dark/danh_sach_de_tai"
+    },
+    {
+      "passed": true,
+      "label": "Single FP2 at native breakpoint 1366/dark/danh_sach_de_tai"
+    },
+    {
+      "passed": true,
+      "label": "Accurate SSR count 1366/dark/danh_sach_de_tai"
+    },
+    {
+      "passed": true,
+      "label": "Drawer below actual Navbar, root lock, no Header shift 1366/dark/danh_sach_de_tai",
+      "data": {
+        "top": 89,
+        "header": 89,
+        "width": 1351,
+        "panelWidth": 720,
+        "host": 1366,
+        "open": true,
+        "inert": true,
+        "rootLocked": true,
+        "content": true,
+        "overflow": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Drawer closes with scroll/filter/focus restoration 1366/dark/danh_sach_de_tai"
+    },
+    {
+      "passed": true,
+      "label": "No horizontal overflow 1280/light/dashboard",
+      "data": {
+        "heading": "Tổng quan",
+        "cards": 1,
+        "templates": 1,
+        "overflow": false,
+        "headers": 1,
+        "account": true,
+        "iframes": 0,
+        "mock": false,
+        "clocks": [
+          {
+            "width": 248,
+            "digits": 4,
+            "foot": true
+          },
+          {
+            "width": 248,
+            "digits": 4,
+            "foot": true
+          }
+        ],
+        "forms": true,
+        "mobileFilter": false,
+        "profileBackground": "rgba(0, 0, 0, 0)"
+      }
+    },
+    {
+      "passed": true,
+      "label": "One real authenticated Header, no mock/iframe 1280/light/dashboard"
+    },
+    {
+      "passed": true,
+      "label": "Shared Countdown real schedules 1280/light/dashboard",
+      "data": [
+        {
+          "width": 248,
+          "digits": 4,
+          "foot": true
+        },
+        {
+          "width": 248,
+          "digits": 4,
+          "foot": true
+        }
+      ]
+    },
+    {
+      "passed": true,
+      "label": "CSRF singleton in all real POST forms 1280/light/dashboard"
+    },
+    {
+      "passed": true,
+      "label": "Profile Footer has no Landing color bleed 1280/light/dashboard",
+      "data": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "passed": true,
+      "label": "Drawer below actual Navbar, root lock, no Header shift 1280/light/dashboard",
+      "data": {
+        "top": 89,
+        "header": 89,
+        "width": 1265,
+        "panelWidth": 720,
+        "host": 1280,
+        "open": true,
+        "inert": true,
+        "rootLocked": true,
+        "content": true,
+        "overflow": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Drawer closes with scroll/filter/focus restoration 1280/light/dashboard"
+    },
+    {
+      "passed": true,
+      "label": "No horizontal overflow 1280/light/danh_sach_de_tai",
+      "data": {
+        "heading": "Đề tài có thể đăng ký",
+        "cards": 69,
+        "templates": 69,
+        "overflow": false,
+        "headers": 1,
+        "account": true,
+        "iframes": 0,
+        "mock": false,
+        "clocks": [
+          {
+            "width": 248,
+            "digits": 4,
+            "foot": true
+          },
+          {
+            "width": 248,
+            "digits": 4,
+            "foot": true
+          }
+        ],
+        "forms": true,
+        "mobileFilter": false,
+        "profileBackground": null
+      }
+    },
+    {
+      "passed": true,
+      "label": "One real authenticated Header, no mock/iframe 1280/light/danh_sach_de_tai"
+    },
+    {
+      "passed": true,
+      "label": "Shared Countdown real schedules 1280/light/danh_sach_de_tai",
+      "data": [
+        {
+          "width": 248,
+          "digits": 4,
+          "foot": true
+        },
+        {
+          "width": 248,
+          "digits": 4,
+          "foot": true
+        }
+      ]
+    },
+    {
+      "passed": true,
+      "label": "CSRF singleton in all real POST forms 1280/light/danh_sach_de_tai"
+    },
+    {
+      "passed": true,
+      "label": "Single FP2 at native breakpoint 1280/light/danh_sach_de_tai"
+    },
+    {
+      "passed": true,
+      "label": "Accurate SSR count 1280/light/danh_sach_de_tai"
+    },
+    {
+      "passed": true,
+      "label": "Drawer below actual Navbar, root lock, no Header shift 1280/light/danh_sach_de_tai",
+      "data": {
+        "top": 89,
+        "header": 89,
+        "width": 1265,
+        "panelWidth": 720,
+        "host": 1280,
+        "open": true,
+        "inert": true,
+        "rootLocked": true,
+        "content": true,
+        "overflow": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Drawer closes with scroll/filter/focus restoration 1280/light/danh_sach_de_tai"
+    },
+    {
+      "passed": true,
+      "label": "No horizontal overflow 1280/dark/dashboard",
+      "data": {
+        "heading": "Tổng quan",
+        "cards": 1,
+        "templates": 1,
+        "overflow": false,
+        "headers": 1,
+        "account": true,
+        "iframes": 0,
+        "mock": false,
+        "clocks": [
+          {
+            "width": 248,
+            "digits": 4,
+            "foot": true
+          },
+          {
+            "width": 248,
+            "digits": 4,
+            "foot": true
+          }
+        ],
+        "forms": true,
+        "mobileFilter": false,
+        "profileBackground": "rgba(0, 0, 0, 0)"
+      }
+    },
+    {
+      "passed": true,
+      "label": "One real authenticated Header, no mock/iframe 1280/dark/dashboard"
+    },
+    {
+      "passed": true,
+      "label": "Shared Countdown real schedules 1280/dark/dashboard",
+      "data": [
+        {
+          "width": 248,
+          "digits": 4,
+          "foot": true
+        },
+        {
+          "width": 248,
+          "digits": 4,
+          "foot": true
+        }
+      ]
+    },
+    {
+      "passed": true,
+      "label": "CSRF singleton in all real POST forms 1280/dark/dashboard"
+    },
+    {
+      "passed": true,
+      "label": "Profile Footer has no Landing color bleed 1280/dark/dashboard",
+      "data": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "passed": true,
+      "label": "Drawer below actual Navbar, root lock, no Header shift 1280/dark/dashboard",
+      "data": {
+        "top": 89,
+        "header": 89,
+        "width": 1265,
+        "panelWidth": 720,
+        "host": 1280,
+        "open": true,
+        "inert": true,
+        "rootLocked": true,
+        "content": true,
+        "overflow": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Drawer closes with scroll/filter/focus restoration 1280/dark/dashboard"
+    },
+    {
+      "passed": true,
+      "label": "No horizontal overflow 1280/dark/danh_sach_de_tai",
+      "data": {
+        "heading": "Đề tài có thể đăng ký",
+        "cards": 69,
+        "templates": 69,
+        "overflow": false,
+        "headers": 1,
+        "account": true,
+        "iframes": 0,
+        "mock": false,
+        "clocks": [
+          {
+            "width": 248,
+            "digits": 4,
+            "foot": true
+          },
+          {
+            "width": 248,
+            "digits": 4,
+            "foot": true
+          }
+        ],
+        "forms": true,
+        "mobileFilter": false,
+        "profileBackground": null
+      }
+    },
+    {
+      "passed": true,
+      "label": "One real authenticated Header, no mock/iframe 1280/dark/danh_sach_de_tai"
+    },
+    {
+      "passed": true,
+      "label": "Shared Countdown real schedules 1280/dark/danh_sach_de_tai",
+      "data": [
+        {
+          "width": 248,
+          "digits": 4,
+          "foot": true
+        },
+        {
+          "width": 248,
+          "digits": 4,
+          "foot": true
+        }
+      ]
+    },
+    {
+      "passed": true,
+      "label": "CSRF singleton in all real POST forms 1280/dark/danh_sach_de_tai"
+    },
+    {
+      "passed": true,
+      "label": "Single FP2 at native breakpoint 1280/dark/danh_sach_de_tai"
+    },
+    {
+      "passed": true,
+      "label": "Accurate SSR count 1280/dark/danh_sach_de_tai"
+    },
+    {
+      "passed": true,
+      "label": "Drawer below actual Navbar, root lock, no Header shift 1280/dark/danh_sach_de_tai",
+      "data": {
+        "top": 89,
+        "header": 89,
+        "width": 1265,
+        "panelWidth": 720,
+        "host": 1280,
+        "open": true,
+        "inert": true,
+        "rootLocked": true,
+        "content": true,
+        "overflow": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Drawer closes with scroll/filter/focus restoration 1280/dark/danh_sach_de_tai"
+    },
+    {
+      "passed": true,
+      "label": "No horizontal overflow 1024/light/dashboard",
+      "data": {
+        "heading": "Tổng quan",
+        "cards": 1,
+        "templates": 1,
+        "overflow": false,
+        "headers": 1,
+        "account": true,
+        "iframes": 0,
+        "mock": false,
+        "clocks": [
+          {
+            "width": 248,
+            "digits": 4,
+            "foot": true
+          },
+          {
+            "width": 248,
+            "digits": 4,
+            "foot": true
+          }
+        ],
+        "forms": true,
+        "mobileFilter": false,
+        "profileBackground": "rgba(0, 0, 0, 0)"
+      }
+    },
+    {
+      "passed": true,
+      "label": "One real authenticated Header, no mock/iframe 1024/light/dashboard"
+    },
+    {
+      "passed": true,
+      "label": "Shared Countdown real schedules 1024/light/dashboard",
+      "data": [
+        {
+          "width": 248,
+          "digits": 4,
+          "foot": true
+        },
+        {
+          "width": 248,
+          "digits": 4,
+          "foot": true
+        }
+      ]
+    },
+    {
+      "passed": true,
+      "label": "CSRF singleton in all real POST forms 1024/light/dashboard"
+    },
+    {
+      "passed": true,
+      "label": "Profile Footer has no Landing color bleed 1024/light/dashboard",
+      "data": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "passed": true,
+      "label": "Drawer below actual Navbar, root lock, no Header shift 1024/light/dashboard",
+      "data": {
+        "top": 79,
+        "header": 79,
+        "width": 1009,
+        "panelWidth": 640,
+        "host": 1024,
+        "open": true,
+        "inert": true,
+        "rootLocked": true,
+        "content": true,
+        "overflow": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Drawer closes with scroll/filter/focus restoration 1024/light/dashboard"
+    },
+    {
+      "passed": true,
+      "label": "No horizontal overflow 1024/light/danh_sach_de_tai",
+      "data": {
+        "heading": "Đề tài có thể đăng ký",
+        "cards": 69,
+        "templates": 69,
+        "overflow": false,
+        "headers": 1,
+        "account": true,
+        "iframes": 0,
+        "mock": false,
+        "clocks": [
+          {
+            "width": 248,
+            "digits": 4,
+            "foot": true
+          },
+          {
+            "width": 248,
+            "digits": 4,
+            "foot": true
+          }
+        ],
+        "forms": true,
+        "mobileFilter": false,
+        "profileBackground": null
+      }
+    },
+    {
+      "passed": true,
+      "label": "One real authenticated Header, no mock/iframe 1024/light/danh_sach_de_tai"
+    },
+    {
+      "passed": true,
+      "label": "Shared Countdown real schedules 1024/light/danh_sach_de_tai",
+      "data": [
+        {
+          "width": 248,
+          "digits": 4,
+          "foot": true
+        },
+        {
+          "width": 248,
+          "digits": 4,
+          "foot": true
+        }
+      ]
+    },
+    {
+      "passed": true,
+      "label": "CSRF singleton in all real POST forms 1024/light/danh_sach_de_tai"
+    },
+    {
+      "passed": true,
+      "label": "Single FP2 at native breakpoint 1024/light/danh_sach_de_tai"
+    },
+    {
+      "passed": true,
+      "label": "Accurate SSR count 1024/light/danh_sach_de_tai"
+    },
+    {
+      "passed": true,
+      "label": "Drawer below actual Navbar, root lock, no Header shift 1024/light/danh_sach_de_tai",
+      "data": {
+        "top": 79,
+        "header": 79,
+        "width": 1009,
+        "panelWidth": 640,
+        "host": 1024,
+        "open": true,
+        "inert": true,
+        "rootLocked": true,
+        "content": true,
+        "overflow": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Drawer closes with scroll/filter/focus restoration 1024/light/danh_sach_de_tai"
+    },
+    {
+      "passed": true,
+      "label": "No horizontal overflow 1024/dark/dashboard",
+      "data": {
+        "heading": "Tổng quan",
+        "cards": 1,
+        "templates": 1,
+        "overflow": false,
+        "headers": 1,
+        "account": true,
+        "iframes": 0,
+        "mock": false,
+        "clocks": [
+          {
+            "width": 248,
+            "digits": 4,
+            "foot": true
+          },
+          {
+            "width": 248,
+            "digits": 4,
+            "foot": true
+          }
+        ],
+        "forms": true,
+        "mobileFilter": false,
+        "profileBackground": "rgba(0, 0, 0, 0)"
+      }
+    },
+    {
+      "passed": true,
+      "label": "One real authenticated Header, no mock/iframe 1024/dark/dashboard"
+    },
+    {
+      "passed": true,
+      "label": "Shared Countdown real schedules 1024/dark/dashboard",
+      "data": [
+        {
+          "width": 248,
+          "digits": 4,
+          "foot": true
+        },
+        {
+          "width": 248,
+          "digits": 4,
+          "foot": true
+        }
+      ]
+    },
+    {
+      "passed": true,
+      "label": "CSRF singleton in all real POST forms 1024/dark/dashboard"
+    },
+    {
+      "passed": true,
+      "label": "Profile Footer has no Landing color bleed 1024/dark/dashboard",
+      "data": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "passed": true,
+      "label": "Drawer below actual Navbar, root lock, no Header shift 1024/dark/dashboard",
+      "data": {
+        "top": 79,
+        "header": 79,
+        "width": 1009,
+        "panelWidth": 640,
+        "host": 1024,
+        "open": true,
+        "inert": true,
+        "rootLocked": true,
+        "content": true,
+        "overflow": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Drawer closes with scroll/filter/focus restoration 1024/dark/dashboard"
+    },
+    {
+      "passed": true,
+      "label": "No horizontal overflow 1024/dark/danh_sach_de_tai",
+      "data": {
+        "heading": "Đề tài có thể đăng ký",
+        "cards": 69,
+        "templates": 69,
+        "overflow": false,
+        "headers": 1,
+        "account": true,
+        "iframes": 0,
+        "mock": false,
+        "clocks": [
+          {
+            "width": 248,
+            "digits": 4,
+            "foot": true
+          },
+          {
+            "width": 248,
+            "digits": 4,
+            "foot": true
+          }
+        ],
+        "forms": true,
+        "mobileFilter": false,
+        "profileBackground": null
+      }
+    },
+    {
+      "passed": true,
+      "label": "One real authenticated Header, no mock/iframe 1024/dark/danh_sach_de_tai"
+    },
+    {
+      "passed": true,
+      "label": "Shared Countdown real schedules 1024/dark/danh_sach_de_tai",
+      "data": [
+        {
+          "width": 248,
+          "digits": 4,
+          "foot": true
+        },
+        {
+          "width": 248,
+          "digits": 4,
+          "foot": true
+        }
+      ]
+    },
+    {
+      "passed": true,
+      "label": "CSRF singleton in all real POST forms 1024/dark/danh_sach_de_tai"
+    },
+    {
+      "passed": true,
+      "label": "Single FP2 at native breakpoint 1024/dark/danh_sach_de_tai"
+    },
+    {
+      "passed": true,
+      "label": "Accurate SSR count 1024/dark/danh_sach_de_tai"
+    },
+    {
+      "passed": true,
+      "label": "Drawer below actual Navbar, root lock, no Header shift 1024/dark/danh_sach_de_tai",
+      "data": {
+        "top": 79,
+        "header": 79,
+        "width": 1009,
+        "panelWidth": 640,
+        "host": 1024,
+        "open": true,
+        "inert": true,
+        "rootLocked": true,
+        "content": true,
+        "overflow": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Drawer closes with scroll/filter/focus restoration 1024/dark/danh_sach_de_tai"
+    },
+    {
+      "passed": true,
+      "label": "No horizontal overflow 768/light/dashboard",
+      "data": {
+        "heading": "Tổng quan",
+        "cards": 1,
+        "templates": 1,
+        "overflow": false,
+        "headers": 1,
+        "account": true,
+        "iframes": 0,
+        "mock": false,
+        "clocks": [
+          {
+            "width": 248,
+            "digits": 4,
+            "foot": true
+          },
+          {
+            "width": 248,
+            "digits": 4,
+            "foot": true
+          }
+        ],
+        "forms": true,
+        "mobileFilter": false,
+        "profileBackground": "rgba(0, 0, 0, 0)"
+      }
+    },
+    {
+      "passed": true,
+      "label": "One real authenticated Header, no mock/iframe 768/light/dashboard"
+    },
+    {
+      "passed": true,
+      "label": "Shared Countdown real schedules 768/light/dashboard",
+      "data": [
+        {
+          "width": 248,
+          "digits": 4,
+          "foot": true
+        },
+        {
+          "width": 248,
+          "digits": 4,
+          "foot": true
+        }
+      ]
+    },
+    {
+      "passed": true,
+      "label": "CSRF singleton in all real POST forms 768/light/dashboard"
+    },
+    {
+      "passed": true,
+      "label": "Profile Footer has no Landing color bleed 768/light/dashboard",
+      "data": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "passed": true,
+      "label": "Drawer below actual Navbar, root lock, no Header shift 768/light/dashboard",
+      "data": {
+        "top": 79,
+        "header": 79,
+        "width": 753,
+        "panelWidth": 640,
+        "host": 768,
+        "open": true,
+        "inert": true,
+        "rootLocked": true,
+        "content": true,
+        "overflow": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Drawer closes with scroll/filter/focus restoration 768/light/dashboard"
+    },
+    {
+      "passed": true,
+      "label": "No horizontal overflow 768/light/danh_sach_de_tai",
+      "data": {
+        "heading": "Đề tài có thể đăng ký",
+        "cards": 69,
+        "templates": 69,
+        "overflow": false,
+        "headers": 1,
+        "account": true,
+        "iframes": 0,
+        "mock": false,
+        "clocks": [
+          {
+            "width": 248,
+            "digits": 4,
+            "foot": true
+          },
+          {
+            "width": 248,
+            "digits": 4,
+            "foot": true
+          }
+        ],
+        "forms": true,
+        "mobileFilter": true,
+        "profileBackground": null
+      }
+    },
+    {
+      "passed": true,
+      "label": "One real authenticated Header, no mock/iframe 768/light/danh_sach_de_tai"
+    },
+    {
+      "passed": true,
+      "label": "Shared Countdown real schedules 768/light/danh_sach_de_tai",
+      "data": [
+        {
+          "width": 248,
+          "digits": 4,
+          "foot": true
+        },
+        {
+          "width": 248,
+          "digits": 4,
+          "foot": true
+        }
+      ]
+    },
+    {
+      "passed": true,
+      "label": "CSRF singleton in all real POST forms 768/light/danh_sach_de_tai"
+    },
+    {
+      "passed": true,
+      "label": "Single FP2 at native breakpoint 768/light/danh_sach_de_tai"
+    },
+    {
+      "passed": true,
+      "label": "Accurate SSR count 768/light/danh_sach_de_tai"
+    },
+    {
+      "passed": true,
+      "label": "Drawer below actual Navbar, root lock, no Header shift 768/light/danh_sach_de_tai",
+      "data": {
+        "top": 79,
+        "header": 79,
+        "width": 753,
+        "panelWidth": 640,
+        "host": 768,
+        "open": true,
+        "inert": true,
+        "rootLocked": true,
+        "content": true,
+        "overflow": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Drawer closes with scroll/filter/focus restoration 768/light/danh_sach_de_tai"
+    },
+    {
+      "passed": true,
+      "label": "No horizontal overflow 768/dark/dashboard",
+      "data": {
+        "heading": "Tổng quan",
+        "cards": 1,
+        "templates": 1,
+        "overflow": false,
+        "headers": 1,
+        "account": true,
+        "iframes": 0,
+        "mock": false,
+        "clocks": [
+          {
+            "width": 248,
+            "digits": 4,
+            "foot": true
+          },
+          {
+            "width": 248,
+            "digits": 4,
+            "foot": true
+          }
+        ],
+        "forms": true,
+        "mobileFilter": false,
+        "profileBackground": "rgba(0, 0, 0, 0)"
+      }
+    },
+    {
+      "passed": true,
+      "label": "One real authenticated Header, no mock/iframe 768/dark/dashboard"
+    },
+    {
+      "passed": true,
+      "label": "Shared Countdown real schedules 768/dark/dashboard",
+      "data": [
+        {
+          "width": 248,
+          "digits": 4,
+          "foot": true
+        },
+        {
+          "width": 248,
+          "digits": 4,
+          "foot": true
+        }
+      ]
+    },
+    {
+      "passed": true,
+      "label": "CSRF singleton in all real POST forms 768/dark/dashboard"
+    },
+    {
+      "passed": true,
+      "label": "Profile Footer has no Landing color bleed 768/dark/dashboard",
+      "data": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "passed": true,
+      "label": "Drawer below actual Navbar, root lock, no Header shift 768/dark/dashboard",
+      "data": {
+        "top": 79,
+        "header": 79,
+        "width": 753,
+        "panelWidth": 640,
+        "host": 768,
+        "open": true,
+        "inert": true,
+        "rootLocked": true,
+        "content": true,
+        "overflow": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Drawer closes with scroll/filter/focus restoration 768/dark/dashboard"
+    },
+    {
+      "passed": true,
+      "label": "No horizontal overflow 768/dark/danh_sach_de_tai",
+      "data": {
+        "heading": "Đề tài có thể đăng ký",
+        "cards": 69,
+        "templates": 69,
+        "overflow": false,
+        "headers": 1,
+        "account": true,
+        "iframes": 0,
+        "mock": false,
+        "clocks": [
+          {
+            "width": 248,
+            "digits": 4,
+            "foot": true
+          },
+          {
+            "width": 248,
+            "digits": 4,
+            "foot": true
+          }
+        ],
+        "forms": true,
+        "mobileFilter": true,
+        "profileBackground": null
+      }
+    },
+    {
+      "passed": true,
+      "label": "One real authenticated Header, no mock/iframe 768/dark/danh_sach_de_tai"
+    },
+    {
+      "passed": true,
+      "label": "Shared Countdown real schedules 768/dark/danh_sach_de_tai",
+      "data": [
+        {
+          "width": 248,
+          "digits": 4,
+          "foot": true
+        },
+        {
+          "width": 248,
+          "digits": 4,
+          "foot": true
+        }
+      ]
+    },
+    {
+      "passed": true,
+      "label": "CSRF singleton in all real POST forms 768/dark/danh_sach_de_tai"
+    },
+    {
+      "passed": true,
+      "label": "Single FP2 at native breakpoint 768/dark/danh_sach_de_tai"
+    },
+    {
+      "passed": true,
+      "label": "Accurate SSR count 768/dark/danh_sach_de_tai"
+    },
+    {
+      "passed": true,
+      "label": "Drawer below actual Navbar, root lock, no Header shift 768/dark/danh_sach_de_tai",
+      "data": {
+        "top": 79,
+        "header": 79,
+        "width": 753,
+        "panelWidth": 640,
+        "host": 768,
+        "open": true,
+        "inert": true,
+        "rootLocked": true,
+        "content": true,
+        "overflow": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Drawer closes with scroll/filter/focus restoration 768/dark/danh_sach_de_tai"
+    },
+    {
+      "passed": true,
+      "label": "No horizontal overflow 390/light/dashboard",
+      "data": {
+        "heading": "Tổng quan",
+        "cards": 1,
+        "templates": 1,
+        "overflow": false,
+        "headers": 1,
+        "account": true,
+        "iframes": 0,
+        "mock": false,
+        "clocks": [
+          {
+            "width": 248,
+            "digits": 4,
+            "foot": true
+          },
+          {
+            "width": 248,
+            "digits": 4,
+            "foot": true
+          }
+        ],
+        "forms": true,
+        "mobileFilter": false,
+        "profileBackground": "rgba(0, 0, 0, 0)"
+      }
+    },
+    {
+      "passed": true,
+      "label": "One real authenticated Header, no mock/iframe 390/light/dashboard"
+    },
+    {
+      "passed": true,
+      "label": "Shared Countdown real schedules 390/light/dashboard",
+      "data": [
+        {
+          "width": 248,
+          "digits": 4,
+          "foot": true
+        },
+        {
+          "width": 248,
+          "digits": 4,
+          "foot": true
+        }
+      ]
+    },
+    {
+      "passed": true,
+      "label": "CSRF singleton in all real POST forms 390/light/dashboard"
+    },
+    {
+      "passed": true,
+      "label": "Profile Footer has no Landing color bleed 390/light/dashboard",
+      "data": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "passed": true,
+      "label": "Drawer below actual Navbar, root lock, no Header shift 390/light/dashboard",
+      "data": {
+        "top": 109,
+        "header": 109,
+        "width": 375,
+        "panelWidth": 390,
+        "host": 390,
+        "open": true,
+        "inert": true,
+        "rootLocked": true,
+        "content": true,
+        "overflow": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Full-width mobile Drawer 390/light/dashboard"
+    },
+    {
+      "passed": true,
+      "label": "Drawer closes with scroll/filter/focus restoration 390/light/dashboard"
+    },
+    {
+      "passed": true,
+      "label": "No horizontal overflow 390/light/danh_sach_de_tai",
+      "data": {
+        "heading": "Đề tài có thể đăng ký",
+        "cards": 69,
+        "templates": 69,
+        "overflow": false,
+        "headers": 1,
+        "account": true,
+        "iframes": 0,
+        "mock": false,
+        "clocks": [
+          {
+            "width": 248,
+            "digits": 4,
+            "foot": true
+          },
+          {
+            "width": 248,
+            "digits": 4,
+            "foot": true
+          }
+        ],
+        "forms": true,
+        "mobileFilter": true,
+        "profileBackground": null
+      }
+    },
+    {
+      "passed": true,
+      "label": "One real authenticated Header, no mock/iframe 390/light/danh_sach_de_tai"
+    },
+    {
+      "passed": true,
+      "label": "Shared Countdown real schedules 390/light/danh_sach_de_tai",
+      "data": [
+        {
+          "width": 248,
+          "digits": 4,
+          "foot": true
+        },
+        {
+          "width": 248,
+          "digits": 4,
+          "foot": true
+        }
+      ]
+    },
+    {
+      "passed": true,
+      "label": "CSRF singleton in all real POST forms 390/light/danh_sach_de_tai"
+    },
+    {
+      "passed": true,
+      "label": "Single FP2 at native breakpoint 390/light/danh_sach_de_tai"
+    },
+    {
+      "passed": true,
+      "label": "Accurate SSR count 390/light/danh_sach_de_tai"
+    },
+    {
+      "passed": true,
+      "label": "Drawer below actual Navbar, root lock, no Header shift 390/light/danh_sach_de_tai",
+      "data": {
+        "top": 109,
+        "header": 109,
+        "width": 375,
+        "panelWidth": 390,
+        "host": 390,
+        "open": true,
+        "inert": true,
+        "rootLocked": true,
+        "content": true,
+        "overflow": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Full-width mobile Drawer 390/light/danh_sach_de_tai"
+    },
+    {
+      "passed": true,
+      "label": "Drawer closes with scroll/filter/focus restoration 390/light/danh_sach_de_tai"
+    },
+    {
+      "passed": true,
+      "label": "No horizontal overflow 390/dark/dashboard",
+      "data": {
+        "heading": "Tổng quan",
+        "cards": 1,
+        "templates": 1,
+        "overflow": false,
+        "headers": 1,
+        "account": true,
+        "iframes": 0,
+        "mock": false,
+        "clocks": [
+          {
+            "width": 248,
+            "digits": 4,
+            "foot": true
+          },
+          {
+            "width": 248,
+            "digits": 4,
+            "foot": true
+          }
+        ],
+        "forms": true,
+        "mobileFilter": false,
+        "profileBackground": "rgba(0, 0, 0, 0)"
+      }
+    },
+    {
+      "passed": true,
+      "label": "One real authenticated Header, no mock/iframe 390/dark/dashboard"
+    },
+    {
+      "passed": true,
+      "label": "Shared Countdown real schedules 390/dark/dashboard",
+      "data": [
+        {
+          "width": 248,
+          "digits": 4,
+          "foot": true
+        },
+        {
+          "width": 248,
+          "digits": 4,
+          "foot": true
+        }
+      ]
+    },
+    {
+      "passed": true,
+      "label": "CSRF singleton in all real POST forms 390/dark/dashboard"
+    },
+    {
+      "passed": true,
+      "label": "Profile Footer has no Landing color bleed 390/dark/dashboard",
+      "data": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "passed": true,
+      "label": "Drawer below actual Navbar, root lock, no Header shift 390/dark/dashboard",
+      "data": {
+        "top": 109,
+        "header": 109,
+        "width": 375,
+        "panelWidth": 390,
+        "host": 390,
+        "open": true,
+        "inert": true,
+        "rootLocked": true,
+        "content": true,
+        "overflow": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Full-width mobile Drawer 390/dark/dashboard"
+    },
+    {
+      "passed": true,
+      "label": "Drawer closes with scroll/filter/focus restoration 390/dark/dashboard"
+    },
+    {
+      "passed": true,
+      "label": "No horizontal overflow 390/dark/danh_sach_de_tai",
+      "data": {
+        "heading": "Đề tài có thể đăng ký",
+        "cards": 69,
+        "templates": 69,
+        "overflow": false,
+        "headers": 1,
+        "account": true,
+        "iframes": 0,
+        "mock": false,
+        "clocks": [
+          {
+            "width": 248,
+            "digits": 4,
+            "foot": true
+          },
+          {
+            "width": 248,
+            "digits": 4,
+            "foot": true
+          }
+        ],
+        "forms": true,
+        "mobileFilter": true,
+        "profileBackground": null
+      }
+    },
+    {
+      "passed": true,
+      "label": "One real authenticated Header, no mock/iframe 390/dark/danh_sach_de_tai"
+    },
+    {
+      "passed": true,
+      "label": "Shared Countdown real schedules 390/dark/danh_sach_de_tai",
+      "data": [
+        {
+          "width": 248,
+          "digits": 4,
+          "foot": true
+        },
+        {
+          "width": 248,
+          "digits": 4,
+          "foot": true
+        }
+      ]
+    },
+    {
+      "passed": true,
+      "label": "CSRF singleton in all real POST forms 390/dark/danh_sach_de_tai"
+    },
+    {
+      "passed": true,
+      "label": "Single FP2 at native breakpoint 390/dark/danh_sach_de_tai"
+    },
+    {
+      "passed": true,
+      "label": "Accurate SSR count 390/dark/danh_sach_de_tai"
+    },
+    {
+      "passed": true,
+      "label": "Drawer below actual Navbar, root lock, no Header shift 390/dark/danh_sach_de_tai",
+      "data": {
+        "top": 109,
+        "header": 109,
+        "width": 375,
+        "panelWidth": 390,
+        "host": 390,
+        "open": true,
+        "inert": true,
+        "rootLocked": true,
+        "content": true,
+        "overflow": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Full-width mobile Drawer 390/dark/danh_sach_de_tai"
+    },
+    {
+      "passed": true,
+      "label": "Drawer closes with scroll/filter/focus restoration 390/dark/danh_sach_de_tai"
+    },
+    {
+      "passed": true,
+      "label": "No horizontal overflow 320/light/dashboard",
+      "data": {
+        "heading": "Tổng quan",
+        "cards": 1,
+        "templates": 1,
+        "overflow": false,
+        "headers": 1,
+        "account": true,
+        "iframes": 0,
+        "mock": false,
+        "clocks": [
+          {
+            "width": 248,
+            "digits": 4,
+            "foot": true
+          },
+          {
+            "width": 248,
+            "digits": 4,
+            "foot": true
+          }
+        ],
+        "forms": true,
+        "mobileFilter": false,
+        "profileBackground": "rgba(0, 0, 0, 0)"
+      }
+    },
+    {
+      "passed": true,
+      "label": "One real authenticated Header, no mock/iframe 320/light/dashboard"
+    },
+    {
+      "passed": true,
+      "label": "Shared Countdown real schedules 320/light/dashboard",
+      "data": [
+        {
+          "width": 248,
+          "digits": 4,
+          "foot": true
+        },
+        {
+          "width": 248,
+          "digits": 4,
+          "foot": true
+        }
+      ]
+    },
+    {
+      "passed": true,
+      "label": "CSRF singleton in all real POST forms 320/light/dashboard"
+    },
+    {
+      "passed": true,
+      "label": "Profile Footer has no Landing color bleed 320/light/dashboard",
+      "data": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "passed": true,
+      "label": "Drawer below actual Navbar, root lock, no Header shift 320/light/dashboard",
+      "data": {
+        "top": 109,
+        "header": 109,
+        "width": 305,
+        "panelWidth": 320,
+        "host": 320,
+        "open": true,
+        "inert": true,
+        "rootLocked": true,
+        "content": true,
+        "overflow": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Full-width mobile Drawer 320/light/dashboard"
+    },
+    {
+      "passed": true,
+      "label": "Drawer closes with scroll/filter/focus restoration 320/light/dashboard"
+    },
+    {
+      "passed": true,
+      "label": "No horizontal overflow 320/light/danh_sach_de_tai",
+      "data": {
+        "heading": "Đề tài có thể đăng ký",
+        "cards": 69,
+        "templates": 69,
+        "overflow": false,
+        "headers": 1,
+        "account": true,
+        "iframes": 0,
+        "mock": false,
+        "clocks": [
+          {
+            "width": 248,
+            "digits": 4,
+            "foot": true
+          },
+          {
+            "width": 248,
+            "digits": 4,
+            "foot": true
+          }
+        ],
+        "forms": true,
+        "mobileFilter": true,
+        "profileBackground": null
+      }
+    },
+    {
+      "passed": true,
+      "label": "One real authenticated Header, no mock/iframe 320/light/danh_sach_de_tai"
+    },
+    {
+      "passed": true,
+      "label": "Shared Countdown real schedules 320/light/danh_sach_de_tai",
+      "data": [
+        {
+          "width": 248,
+          "digits": 4,
+          "foot": true
+        },
+        {
+          "width": 248,
+          "digits": 4,
+          "foot": true
+        }
+      ]
+    },
+    {
+      "passed": true,
+      "label": "CSRF singleton in all real POST forms 320/light/danh_sach_de_tai"
+    },
+    {
+      "passed": true,
+      "label": "Single FP2 at native breakpoint 320/light/danh_sach_de_tai"
+    },
+    {
+      "passed": true,
+      "label": "Accurate SSR count 320/light/danh_sach_de_tai"
+    },
+    {
+      "passed": true,
+      "label": "Drawer below actual Navbar, root lock, no Header shift 320/light/danh_sach_de_tai",
+      "data": {
+        "top": 109,
+        "header": 109,
+        "width": 305,
+        "panelWidth": 320,
+        "host": 320,
+        "open": true,
+        "inert": true,
+        "rootLocked": true,
+        "content": true,
+        "overflow": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Full-width mobile Drawer 320/light/danh_sach_de_tai"
+    },
+    {
+      "passed": true,
+      "label": "Drawer closes with scroll/filter/focus restoration 320/light/danh_sach_de_tai"
+    },
+    {
+      "passed": true,
+      "label": "No horizontal overflow 320/dark/dashboard",
+      "data": {
+        "heading": "Tổng quan",
+        "cards": 1,
+        "templates": 1,
+        "overflow": false,
+        "headers": 1,
+        "account": true,
+        "iframes": 0,
+        "mock": false,
+        "clocks": [
+          {
+            "width": 248,
+            "digits": 4,
+            "foot": true
+          },
+          {
+            "width": 248,
+            "digits": 4,
+            "foot": true
+          }
+        ],
+        "forms": true,
+        "mobileFilter": false,
+        "profileBackground": "rgba(0, 0, 0, 0)"
+      }
+    },
+    {
+      "passed": true,
+      "label": "One real authenticated Header, no mock/iframe 320/dark/dashboard"
+    },
+    {
+      "passed": true,
+      "label": "Shared Countdown real schedules 320/dark/dashboard",
+      "data": [
+        {
+          "width": 248,
+          "digits": 4,
+          "foot": true
+        },
+        {
+          "width": 248,
+          "digits": 4,
+          "foot": true
+        }
+      ]
+    },
+    {
+      "passed": true,
+      "label": "CSRF singleton in all real POST forms 320/dark/dashboard"
+    },
+    {
+      "passed": true,
+      "label": "Profile Footer has no Landing color bleed 320/dark/dashboard",
+      "data": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "passed": true,
+      "label": "Drawer below actual Navbar, root lock, no Header shift 320/dark/dashboard",
+      "data": {
+        "top": 109,
+        "header": 109,
+        "width": 305,
+        "panelWidth": 320,
+        "host": 320,
+        "open": true,
+        "inert": true,
+        "rootLocked": true,
+        "content": true,
+        "overflow": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Full-width mobile Drawer 320/dark/dashboard"
+    },
+    {
+      "passed": true,
+      "label": "Drawer closes with scroll/filter/focus restoration 320/dark/dashboard"
+    },
+    {
+      "passed": true,
+      "label": "No horizontal overflow 320/dark/danh_sach_de_tai",
+      "data": {
+        "heading": "Đề tài có thể đăng ký",
+        "cards": 69,
+        "templates": 69,
+        "overflow": false,
+        "headers": 1,
+        "account": true,
+        "iframes": 0,
+        "mock": false,
+        "clocks": [
+          {
+            "width": 248,
+            "digits": 4,
+            "foot": true
+          },
+          {
+            "width": 248,
+            "digits": 4,
+            "foot": true
+          }
+        ],
+        "forms": true,
+        "mobileFilter": true,
+        "profileBackground": null
+      }
+    },
+    {
+      "passed": true,
+      "label": "One real authenticated Header, no mock/iframe 320/dark/danh_sach_de_tai"
+    },
+    {
+      "passed": true,
+      "label": "Shared Countdown real schedules 320/dark/danh_sach_de_tai",
+      "data": [
+        {
+          "width": 248,
+          "digits": 4,
+          "foot": true
+        },
+        {
+          "width": 248,
+          "digits": 4,
+          "foot": true
+        }
+      ]
+    },
+    {
+      "passed": true,
+      "label": "CSRF singleton in all real POST forms 320/dark/danh_sach_de_tai"
+    },
+    {
+      "passed": true,
+      "label": "Single FP2 at native breakpoint 320/dark/danh_sach_de_tai"
+    },
+    {
+      "passed": true,
+      "label": "Accurate SSR count 320/dark/danh_sach_de_tai"
+    },
+    {
+      "passed": true,
+      "label": "Drawer below actual Navbar, root lock, no Header shift 320/dark/danh_sach_de_tai",
+      "data": {
+        "top": 109,
+        "header": 109,
+        "width": 305,
+        "panelWidth": 320,
+        "host": 320,
+        "open": true,
+        "inert": true,
+        "rootLocked": true,
+        "content": true,
+        "overflow": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Full-width mobile Drawer 320/dark/danh_sach_de_tai"
+    },
+    {
+      "passed": true,
+      "label": "Drawer closes with scroll/filter/focus restoration 320/dark/danh_sach_de_tai"
+    },
+    {
+      "passed": true,
+      "label": "Public navigation retains real account index.php?view=public"
+    },
+    {
+      "passed": true,
+      "label": "Public navigation retains real account thong_bao_cong_khai.php"
+    },
+    {
+      "passed": true,
+      "label": "Public navigation retains real account danh_sach_de_tai_cong_khai.php"
+    },
+    {
+      "passed": true,
+      "label": "Public navigation retains real account khoa_cntt.php"
+    },
+    {
+      "passed": true,
+      "label": "C13 opens actual form, Cancel-first focus"
+    },
+    {
+      "passed": true,
+      "label": "C13 cancel sends no mutation and restores focus"
+    },
+    {
+      "passed": true,
+      "label": "Real empty search state"
+    },
+    {
+      "passed": true,
+      "label": "Academic GET tabs preserve search and sort"
+    },
+    {
+      "passed": true,
+      "label": "No browser JS errors",
+      "data": []
+    },
+    {
+      "passed": true,
+      "label": "No failed resources",
+      "data": []
+    }
+  ]
+}

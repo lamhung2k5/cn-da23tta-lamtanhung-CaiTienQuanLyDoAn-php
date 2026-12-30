@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "checks": 325,
+  "failures": [],
+  "limitations": [
+    "Successful authentication tested with hermetic service doubles, not real accounts.",
+    "Real HTTP tests use CSRF/missing input paths only; no production throttle/DB writes.",
+    "Emulated Edge viewports, no physical keyboard/virtual keyboard or screen reader audit."
+  ]
+}

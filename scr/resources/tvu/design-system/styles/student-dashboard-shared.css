@@ -1,0 +1,8 @@
+/* Derived base status from ui.css; semantic variants adapt shared tokens for both themes. */
+.student-dashboard .sd-status{
+  padding: 4px 10px;
+  border-radius: 6px;
+  font-size: 13px;
+  background: var(--soft);
+  color: var(--action);
+}

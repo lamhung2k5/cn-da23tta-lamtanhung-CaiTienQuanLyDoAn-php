@@ -1,0 +1,56 @@
+/* Generated from styles/ui.css: scoped Button, Form, Focus, Inline Validation, Alert primitives. */
+/* Edge supplies a second reveal button; these controls already provide one. */
+.auth-password-control > input::-ms-reveal {
+  display: none;
+}
+:where(.auth-card) :is(.btn){
+  font: inherit;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  padding: 9px 16px;
+  min-height: 40px;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  background: var(--navy);
+  color: white;
+}
+:where(.auth-card) :is(.btn:disabled){
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+:where(.auth-card) :is(button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+summary:focus-visible){
+  outline: 3px solid var(--action);
+  outline-offset: 3px;
+}
+:where(.auth-card) :is(label){
+  display: block;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+:where(.auth-card) :is(input:not([type="checkbox"], [type="radio"]),
+select){
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--ink);
+  border-radius: 8px;
+  font: inherit;
+}
+:where(.auth-card) :is(input[aria-invalid="true"]){
+  border-color: var(--danger);
+}
+:where(.auth-card) :is(.alert){
+  border-left: 4px solid var(--blue);
+  background: var(--soft);
+  padding: 14px;
+  border-radius: 6px;
+}

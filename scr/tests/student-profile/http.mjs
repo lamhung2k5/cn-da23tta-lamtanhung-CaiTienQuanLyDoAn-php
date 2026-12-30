@@ -1,0 +1,16 @@
+import fs from 'node:fs';import assert from 'node:assert/strict';import {execFileSync} from 'node:child_process';
+const base='http://127.0.0.1:8090/',cookie=JSON.parse(fs.readFileSync('.recovery/profile-test-session.json','utf8').replace(/^\uFEFF/,'')),headers={Cookie:cookie.name+'='+cookie.value};let checks=0;
+const db=op=>execFileSync('docker',['exec','qldt-profile-web-test','php','tests/student-profile/database-check.php',op],{encoding:'utf8'});
+const get=page=>fetch(base+page,{headers,redirect:'manual'});
+const post=async(data,csrf)=>fetch(base+'edit-profile.php?mode=lanh_dao',{method:'POST',headers:{...headers,'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams({...data,csrf_token:csrf}),redirect:'manual'});
+db('snapshot');let response=await get('edit-profile.php');assert.equal(response.status,200);let html=await response.text();const csrf=html.match(/name="csrf-token" content="([^"]+)"/)[1];
+response=await post({ho_ten:'Should not save'},'invalid');assert.equal(response.status,403);checks++;
+response=await post({ho_ten:'   ',lop:'Typed class'},csrf);assert.equal(response.status,422);html=await response.text();assert.ok(html.includes('value="Typed class"'));assert.ok(html.includes('aria-invalid="true"'));checks+=3;
+response=await post({'ho_ten[]':'bad'},csrf);assert.equal(response.status,422);checks++;
+response=await post({ho_ten:'x'.repeat(256)},csrf);assert.equal(response.status,422);checks++;
+response=await post({ho_ten:'Student Profile Review',lop:'TEST-CLASS',khoa_hoc:'2026',chuyen_nganh:'Software',so_dien_thoai:'0901234567',id:999,user_id:999,sinh_vien_id:999,email:'forged@example.test',ma_sinh_vien:'FORGED',vai_tro_id:3},csrf);assert.equal(response.status,302);assert.ok(response.headers.get('location').endsWith('edit-profile.php?mode=sinh_vien'));checks+=2;
+response=await get('edit-profile.php');html=await response.text();assert.ok(html.includes('Student Profile Review'));assert.ok(html.includes('TEST-CLASS'));checks+=2;assert.ok(html.includes('class="student-flash"'));checks++;assert.ok(!(await (await get('edit-profile.php')).text()).includes('class="student-flash"'));checks++;db('verify');checks++;
+db('fail');try{response=await post({ho_ten:'Must Roll Back',lop:'bad'},csrf);assert.equal(response.status,503);const failed=await response.text();assert.ok(!failed.includes('Isolated profile failure'));assert.ok(failed.includes('value="Must Roll Back"'));checks+=3;}finally{db('unfail');}db('verify');checks++;
+response=await fetch(base+'profile.php',{headers,method:'POST',body:new URLSearchParams({csrf_token:csrf}),redirect:'manual'});assert.equal(response.status,405);checks++;
+response=await fetch(base+'profile.php',{redirect:'manual'});assert.equal(response.status,302);checks++;
+fs.writeFileSync('WebsiteQuanLyDoAn/tests/student-profile/http-results.json',JSON.stringify({passed:true,checks,scope:'Isolated DB and web only; real HTTP saves, validation, CSRF, ownership whitelist and rollback'},null,2));console.log(checks+' isolated HTTP checks passed');

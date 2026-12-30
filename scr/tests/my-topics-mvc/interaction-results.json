@@ -1,0 +1,385 @@
+{
+  "passed": true,
+  "checks": 40,
+  "method": "Isolated escaped PHP Views in srcdoc; native submit and fetch replaced only in test child window; no registration mutations",
+  "results": [
+    {
+      "passed": true,
+      "label": "Geometry / forms states/1440/light",
+      "data": {
+        "count": 3,
+        "overflow": false,
+        "withdraw": 1,
+        "delete": 1,
+        "empty": false,
+        "reason": 1,
+        "csrf": true
+      }
+    },
+    {
+      "passed": true,
+      "label": "Correct full card states states/1440/light",
+      "data": {
+        "count": 3,
+        "overflow": false,
+        "withdraw": 1,
+        "delete": 1,
+        "empty": false,
+        "reason": 1,
+        "csrf": true
+      }
+    },
+    {
+      "passed": true,
+      "label": "Withdrawal C13 cancel-first focus states/1440/light"
+    },
+    {
+      "passed": true,
+      "label": "Withdrawal cancel focus states/1440/light"
+    },
+    {
+      "passed": true,
+      "label": "Geometry / forms empty/1440/light",
+      "data": {
+        "count": 0,
+        "overflow": false,
+        "withdraw": 0,
+        "delete": 0,
+        "empty": true,
+        "reason": 0,
+        "csrf": true
+      }
+    },
+    {
+      "passed": true,
+      "label": "Correct full card states empty/1440/light",
+      "data": {
+        "count": 0,
+        "overflow": false,
+        "withdraw": 0,
+        "delete": 0,
+        "empty": true,
+        "reason": 0,
+        "csrf": true
+      }
+    },
+    {
+      "passed": true,
+      "label": "Geometry / forms long/1440/light",
+      "data": {
+        "count": 3,
+        "overflow": false,
+        "withdraw": 1,
+        "delete": 1,
+        "empty": false,
+        "reason": 1,
+        "csrf": true
+      }
+    },
+    {
+      "passed": true,
+      "label": "Correct full card states long/1440/light",
+      "data": {
+        "count": 3,
+        "overflow": false,
+        "withdraw": 1,
+        "delete": 1,
+        "empty": false,
+        "reason": 1,
+        "csrf": true
+      }
+    },
+    {
+      "passed": true,
+      "label": "Geometry / forms states/1440/dark",
+      "data": {
+        "count": 3,
+        "overflow": false,
+        "withdraw": 1,
+        "delete": 1,
+        "empty": false,
+        "reason": 1,
+        "csrf": true
+      }
+    },
+    {
+      "passed": true,
+      "label": "Correct full card states states/1440/dark",
+      "data": {
+        "count": 3,
+        "overflow": false,
+        "withdraw": 1,
+        "delete": 1,
+        "empty": false,
+        "reason": 1,
+        "csrf": true
+      }
+    },
+    {
+      "passed": true,
+      "label": "Withdrawal C13 cancel-first focus states/1440/dark"
+    },
+    {
+      "passed": true,
+      "label": "Withdrawal cancel focus states/1440/dark"
+    },
+    {
+      "passed": true,
+      "label": "Geometry / forms empty/1440/dark",
+      "data": {
+        "count": 0,
+        "overflow": false,
+        "withdraw": 0,
+        "delete": 0,
+        "empty": true,
+        "reason": 0,
+        "csrf": true
+      }
+    },
+    {
+      "passed": true,
+      "label": "Correct full card states empty/1440/dark",
+      "data": {
+        "count": 0,
+        "overflow": false,
+        "withdraw": 0,
+        "delete": 0,
+        "empty": true,
+        "reason": 0,
+        "csrf": true
+      }
+    },
+    {
+      "passed": true,
+      "label": "Geometry / forms long/1440/dark",
+      "data": {
+        "count": 3,
+        "overflow": false,
+        "withdraw": 1,
+        "delete": 1,
+        "empty": false,
+        "reason": 1,
+        "csrf": true
+      }
+    },
+    {
+      "passed": true,
+      "label": "Correct full card states long/1440/dark",
+      "data": {
+        "count": 3,
+        "overflow": false,
+        "withdraw": 1,
+        "delete": 1,
+        "empty": false,
+        "reason": 1,
+        "csrf": true
+      }
+    },
+    {
+      "passed": true,
+      "label": "Geometry / forms states/390/light",
+      "data": {
+        "count": 3,
+        "overflow": false,
+        "withdraw": 1,
+        "delete": 1,
+        "empty": false,
+        "reason": 1,
+        "csrf": true
+      }
+    },
+    {
+      "passed": true,
+      "label": "Correct full card states states/390/light",
+      "data": {
+        "count": 3,
+        "overflow": false,
+        "withdraw": 1,
+        "delete": 1,
+        "empty": false,
+        "reason": 1,
+        "csrf": true
+      }
+    },
+    {
+      "passed": true,
+      "label": "Withdrawal C13 cancel-first focus states/390/light"
+    },
+    {
+      "passed": true,
+      "label": "Withdrawal cancel focus states/390/light"
+    },
+    {
+      "passed": true,
+      "label": "Geometry / forms empty/390/light",
+      "data": {
+        "count": 0,
+        "overflow": false,
+        "withdraw": 0,
+        "delete": 0,
+        "empty": true,
+        "reason": 0,
+        "csrf": true
+      }
+    },
+    {
+      "passed": true,
+      "label": "Correct full card states empty/390/light",
+      "data": {
+        "count": 0,
+        "overflow": false,
+        "withdraw": 0,
+        "delete": 0,
+        "empty": true,
+        "reason": 0,
+        "csrf": true
+      }
+    },
+    {
+      "passed": true,
+      "label": "Geometry / forms long/390/light",
+      "data": {
+        "count": 3,
+        "overflow": false,
+        "withdraw": 1,
+        "delete": 1,
+        "empty": false,
+        "reason": 1,
+        "csrf": true
+      }
+    },
+    {
+      "passed": true,
+      "label": "Correct full card states long/390/light",
+      "data": {
+        "count": 3,
+        "overflow": false,
+        "withdraw": 1,
+        "delete": 1,
+        "empty": false,
+        "reason": 1,
+        "csrf": true
+      }
+    },
+    {
+      "passed": true,
+      "label": "Geometry / forms states/390/dark",
+      "data": {
+        "count": 3,
+        "overflow": false,
+        "withdraw": 1,
+        "delete": 1,
+        "empty": false,
+        "reason": 1,
+        "csrf": true
+      }
+    },
+    {
+      "passed": true,
+      "label": "Correct full card states states/390/dark",
+      "data": {
+        "count": 3,
+        "overflow": false,
+        "withdraw": 1,
+        "delete": 1,
+        "empty": false,
+        "reason": 1,
+        "csrf": true
+      }
+    },
+    {
+      "passed": true,
+      "label": "Withdrawal C13 cancel-first focus states/390/dark"
+    },
+    {
+      "passed": true,
+      "label": "Withdrawal cancel focus states/390/dark"
+    },
+    {
+      "passed": true,
+      "label": "Geometry / forms empty/390/dark",
+      "data": {
+        "count": 0,
+        "overflow": false,
+        "withdraw": 0,
+        "delete": 0,
+        "empty": true,
+        "reason": 0,
+        "csrf": true
+      }
+    },
+    {
+      "passed": true,
+      "label": "Correct full card states empty/390/dark",
+      "data": {
+        "count": 0,
+        "overflow": false,
+        "withdraw": 0,
+        "delete": 0,
+        "empty": true,
+        "reason": 0,
+        "csrf": true
+      }
+    },
+    {
+      "passed": true,
+      "label": "Geometry / forms long/390/dark",
+      "data": {
+        "count": 3,
+        "overflow": false,
+        "withdraw": 1,
+        "delete": 1,
+        "empty": false,
+        "reason": 1,
+        "csrf": true
+      }
+    },
+    {
+      "passed": true,
+      "label": "Correct full card states long/390/dark",
+      "data": {
+        "count": 3,
+        "overflow": false,
+        "withdraw": 1,
+        "delete": 1,
+        "empty": false,
+        "reason": 1,
+        "csrf": true
+      }
+    },
+    {
+      "passed": true,
+      "label": "Withdrawal submits original endpoint, registration ID and CSRF"
+    },
+    {
+      "passed": true,
+      "label": "Withdrawal busy locks confirmation controls"
+    },
+    {
+      "passed": true,
+      "label": "Withdrawal duplicate guard"
+    },
+    {
+      "passed": true,
+      "label": "Withdrawal busy Escape guard"
+    },
+    {
+      "passed": true,
+      "label": "Delete uses shared loading state"
+    },
+    {
+      "passed": true,
+      "label": "Delete failure retains records, shows message and restores focus"
+    },
+    {
+      "passed": true,
+      "label": "No JS errors",
+      "data": []
+    },
+    {
+      "passed": true,
+      "label": "No failed resources",
+      "data": []
+    }
+  ]
+}

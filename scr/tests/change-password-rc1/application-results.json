@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "checks": 980,
+  "failures": [],
+  "notTested": [
+    "Authenticated HTTP with real account; actual DB password mutation/hash/transaction.",
+    "Physical device/virtual keyboard/screen reader."
+  ],
+  "method": "Isolated PHP Views, safe anonymous HTTP guards and synthetic in-memory client events; no credential values recorded"
+}

@@ -1,0 +1,19 @@
+/* Trang xem trước xuất danh sách; khung, thanh công cụ và phân trang dùng admin-table.css. */
+.export-actions{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end}
+#leader-export .export-actions .topic-button{min-height:40px;padding:6px 16px}
+.export-plan-warning{margin-bottom:12px;padding:10px 14px;border:1px solid var(--warning);border-radius:8px;background:color-mix(in srgb,var(--warning) 8%,var(--surface));font-size:14px;line-height:1.5}
+.export-options{display:flex;flex-wrap:wrap;align-items:center;gap:8px 20px;padding:10px 16px;border-bottom:1px solid var(--border);background:var(--tile)}
+.export-field{display:flex;align-items:center;gap:8px;min-width:0}
+.export-field label{font-weight:600;font-size:13px;white-space:nowrap}
+.export-field select{min-height:36px;min-width:180px}
+.export-plan{margin:0 0 0 auto;color:var(--muted);font-size:13px}
+#leader-export .export-table{table-layout:auto}
+#leader-export .export-table th{white-space:nowrap}
+#leader-export .export-table td{overflow-wrap:anywhere;white-space:pre-wrap}
+#leader-export .export-table td:nth-child(1){width:48px;color:var(--muted)}
+#leader-export .export-table td:nth-child(2),#leader-export .export-table td:nth-child(4){white-space:nowrap;font-variant-numeric:tabular-nums}
+#leader-export .export-table th:nth-child(5){width:30%}
+@media(max-width:1200px){#leader-export .export-table,#leader-export .export-table tbody,#leader-export .export-table tr,#leader-export .export-table td{display:block;width:auto}#leader-export .export-table thead{display:none}#leader-export .export-table tbody tr{padding:16px;border-top:1px solid var(--border)}#leader-export .export-table td{border:0;padding:4px 0}#leader-export .export-table td[data-label]{display:grid;grid-template-columns:120px minmax(0,1fr);gap:16px}#leader-export .export-table td[data-label]:before{content:attr(data-label);color:var(--muted)}}
+@media(max-width:650px){.export-field{flex:1 1 100%}.export-field select{flex:1;min-width:0}.export-plan{margin:0}#leader-export .export-table td[data-label]{grid-template-columns:95px minmax(0,1fr);gap:12px}.export-actions{justify-content:flex-start}}
+#leader-export .export-actions button:disabled{opacity:.55;cursor:not-allowed}
+@media(min-width:1201px){#leader-export .export-table td:nth-child(6),#leader-export .export-table td:nth-child(7){width:13%}}

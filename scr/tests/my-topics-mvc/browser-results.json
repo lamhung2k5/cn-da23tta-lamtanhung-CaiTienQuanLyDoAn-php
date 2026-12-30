@@ -1,0 +1,1508 @@
+{
+  "passed": true,
+  "checks": 151,
+  "results": [
+    {
+      "passed": true,
+      "label": "Correct page/Sidebar active 1920/light",
+      "data": {
+        "title": "Đề tài của tôi",
+        "active": "my-topics",
+        "headers": 1,
+        "account": true,
+        "overflow": false,
+        "cards": 1,
+        "count": "Hiển thị 1 đề tài",
+        "documents": 1,
+        "schedules": 0,
+        "controls": 0,
+        "csrf": true,
+        "mock": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Real authenticated shared Shell 1920/light"
+    },
+    {
+      "passed": true,
+      "label": "No horizontal overflow 1920/light",
+      "data": {
+        "title": "Đề tài của tôi",
+        "active": "my-topics",
+        "headers": 1,
+        "account": true,
+        "overflow": false,
+        "cards": 1,
+        "count": "Hiển thị 1 đề tài",
+        "documents": 1,
+        "schedules": 0,
+        "controls": 0,
+        "csrf": true,
+        "mock": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Existing mutation forms have one CSRF 1920/light"
+    },
+    {
+      "passed": true,
+      "label": "No invented schedules or filters 1920/light"
+    },
+    {
+      "passed": true,
+      "label": "Actual count or genuine empty state 1920/light"
+    },
+    {
+      "passed": true,
+      "label": "Shared Drawer below Navbar/lock/stable Header 1920/light",
+      "data": {
+        "open": true,
+        "top": 89,
+        "header": 89,
+        "width": 1905,
+        "panelWidth": 720,
+        "host": 1920,
+        "inert": true,
+        "locked": true,
+        "color": "rgb(40, 101, 176)",
+        "ribbon": "rgb(40, 101, 176)",
+        "token": "#2865b0",
+        "overflow": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Drawer academic colors 1920/light",
+      "data": {
+        "open": true,
+        "top": 89,
+        "header": 89,
+        "width": 1905,
+        "panelWidth": 720,
+        "host": 1920,
+        "inert": true,
+        "locked": true,
+        "color": "rgb(40, 101, 176)",
+        "ribbon": "rgb(40, 101, 176)",
+        "token": "#2865b0",
+        "overflow": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Escape restores scroll/focus/context 1920/light"
+    },
+    {
+      "passed": true,
+      "label": "Correct page/Sidebar active 1920/dark",
+      "data": {
+        "title": "Đề tài của tôi",
+        "active": "my-topics",
+        "headers": 1,
+        "account": true,
+        "overflow": false,
+        "cards": 1,
+        "count": "Hiển thị 1 đề tài",
+        "documents": 1,
+        "schedules": 0,
+        "controls": 0,
+        "csrf": true,
+        "mock": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Real authenticated shared Shell 1920/dark"
+    },
+    {
+      "passed": true,
+      "label": "No horizontal overflow 1920/dark",
+      "data": {
+        "title": "Đề tài của tôi",
+        "active": "my-topics",
+        "headers": 1,
+        "account": true,
+        "overflow": false,
+        "cards": 1,
+        "count": "Hiển thị 1 đề tài",
+        "documents": 1,
+        "schedules": 0,
+        "controls": 0,
+        "csrf": true,
+        "mock": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Existing mutation forms have one CSRF 1920/dark"
+    },
+    {
+      "passed": true,
+      "label": "No invented schedules or filters 1920/dark"
+    },
+    {
+      "passed": true,
+      "label": "Actual count or genuine empty state 1920/dark"
+    },
+    {
+      "passed": true,
+      "label": "Shared Drawer below Navbar/lock/stable Header 1920/dark",
+      "data": {
+        "open": true,
+        "top": 89,
+        "header": 89,
+        "width": 1905,
+        "panelWidth": 720,
+        "host": 1920,
+        "inert": true,
+        "locked": true,
+        "color": "rgb(40, 101, 176)",
+        "ribbon": "rgb(40, 101, 176)",
+        "token": "#2865b0",
+        "overflow": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Drawer academic colors 1920/dark",
+      "data": {
+        "open": true,
+        "top": 89,
+        "header": 89,
+        "width": 1905,
+        "panelWidth": 720,
+        "host": 1920,
+        "inert": true,
+        "locked": true,
+        "color": "rgb(40, 101, 176)",
+        "ribbon": "rgb(40, 101, 176)",
+        "token": "#2865b0",
+        "overflow": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Escape restores scroll/focus/context 1920/dark"
+    },
+    {
+      "passed": true,
+      "label": "Correct page/Sidebar active 1440/light",
+      "data": {
+        "title": "Đề tài của tôi",
+        "active": "my-topics",
+        "headers": 1,
+        "account": true,
+        "overflow": false,
+        "cards": 1,
+        "count": "Hiển thị 1 đề tài",
+        "documents": 1,
+        "schedules": 0,
+        "controls": 0,
+        "csrf": true,
+        "mock": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Real authenticated shared Shell 1440/light"
+    },
+    {
+      "passed": true,
+      "label": "No horizontal overflow 1440/light",
+      "data": {
+        "title": "Đề tài của tôi",
+        "active": "my-topics",
+        "headers": 1,
+        "account": true,
+        "overflow": false,
+        "cards": 1,
+        "count": "Hiển thị 1 đề tài",
+        "documents": 1,
+        "schedules": 0,
+        "controls": 0,
+        "csrf": true,
+        "mock": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Existing mutation forms have one CSRF 1440/light"
+    },
+    {
+      "passed": true,
+      "label": "No invented schedules or filters 1440/light"
+    },
+    {
+      "passed": true,
+      "label": "Actual count or genuine empty state 1440/light"
+    },
+    {
+      "passed": true,
+      "label": "Shared Drawer below Navbar/lock/stable Header 1440/light",
+      "data": {
+        "open": true,
+        "top": 89,
+        "header": 89,
+        "width": 1425,
+        "panelWidth": 720,
+        "host": 1440,
+        "inert": true,
+        "locked": true,
+        "color": "rgb(40, 101, 176)",
+        "ribbon": "rgb(40, 101, 176)",
+        "token": "#2865b0",
+        "overflow": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Drawer academic colors 1440/light",
+      "data": {
+        "open": true,
+        "top": 89,
+        "header": 89,
+        "width": 1425,
+        "panelWidth": 720,
+        "host": 1440,
+        "inert": true,
+        "locked": true,
+        "color": "rgb(40, 101, 176)",
+        "ribbon": "rgb(40, 101, 176)",
+        "token": "#2865b0",
+        "overflow": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Escape restores scroll/focus/context 1440/light"
+    },
+    {
+      "passed": true,
+      "label": "Correct page/Sidebar active 1440/dark",
+      "data": {
+        "title": "Đề tài của tôi",
+        "active": "my-topics",
+        "headers": 1,
+        "account": true,
+        "overflow": false,
+        "cards": 1,
+        "count": "Hiển thị 1 đề tài",
+        "documents": 1,
+        "schedules": 0,
+        "controls": 0,
+        "csrf": true,
+        "mock": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Real authenticated shared Shell 1440/dark"
+    },
+    {
+      "passed": true,
+      "label": "No horizontal overflow 1440/dark",
+      "data": {
+        "title": "Đề tài của tôi",
+        "active": "my-topics",
+        "headers": 1,
+        "account": true,
+        "overflow": false,
+        "cards": 1,
+        "count": "Hiển thị 1 đề tài",
+        "documents": 1,
+        "schedules": 0,
+        "controls": 0,
+        "csrf": true,
+        "mock": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Existing mutation forms have one CSRF 1440/dark"
+    },
+    {
+      "passed": true,
+      "label": "No invented schedules or filters 1440/dark"
+    },
+    {
+      "passed": true,
+      "label": "Actual count or genuine empty state 1440/dark"
+    },
+    {
+      "passed": true,
+      "label": "Shared Drawer below Navbar/lock/stable Header 1440/dark",
+      "data": {
+        "open": true,
+        "top": 89,
+        "header": 89,
+        "width": 1425,
+        "panelWidth": 720,
+        "host": 1440,
+        "inert": true,
+        "locked": true,
+        "color": "rgb(40, 101, 176)",
+        "ribbon": "rgb(40, 101, 176)",
+        "token": "#2865b0",
+        "overflow": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Drawer academic colors 1440/dark",
+      "data": {
+        "open": true,
+        "top": 89,
+        "header": 89,
+        "width": 1425,
+        "panelWidth": 720,
+        "host": 1440,
+        "inert": true,
+        "locked": true,
+        "color": "rgb(40, 101, 176)",
+        "ribbon": "rgb(40, 101, 176)",
+        "token": "#2865b0",
+        "overflow": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Escape restores scroll/focus/context 1440/dark"
+    },
+    {
+      "passed": true,
+      "label": "Correct page/Sidebar active 1366/light",
+      "data": {
+        "title": "Đề tài của tôi",
+        "active": "my-topics",
+        "headers": 1,
+        "account": true,
+        "overflow": false,
+        "cards": 1,
+        "count": "Hiển thị 1 đề tài",
+        "documents": 1,
+        "schedules": 0,
+        "controls": 0,
+        "csrf": true,
+        "mock": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Real authenticated shared Shell 1366/light"
+    },
+    {
+      "passed": true,
+      "label": "No horizontal overflow 1366/light",
+      "data": {
+        "title": "Đề tài của tôi",
+        "active": "my-topics",
+        "headers": 1,
+        "account": true,
+        "overflow": false,
+        "cards": 1,
+        "count": "Hiển thị 1 đề tài",
+        "documents": 1,
+        "schedules": 0,
+        "controls": 0,
+        "csrf": true,
+        "mock": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Existing mutation forms have one CSRF 1366/light"
+    },
+    {
+      "passed": true,
+      "label": "No invented schedules or filters 1366/light"
+    },
+    {
+      "passed": true,
+      "label": "Actual count or genuine empty state 1366/light"
+    },
+    {
+      "passed": true,
+      "label": "Shared Drawer below Navbar/lock/stable Header 1366/light",
+      "data": {
+        "open": true,
+        "top": 89,
+        "header": 89,
+        "width": 1351,
+        "panelWidth": 720,
+        "host": 1366,
+        "inert": true,
+        "locked": true,
+        "color": "rgb(40, 101, 176)",
+        "ribbon": "rgb(40, 101, 176)",
+        "token": "#2865b0",
+        "overflow": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Drawer academic colors 1366/light",
+      "data": {
+        "open": true,
+        "top": 89,
+        "header": 89,
+        "width": 1351,
+        "panelWidth": 720,
+        "host": 1366,
+        "inert": true,
+        "locked": true,
+        "color": "rgb(40, 101, 176)",
+        "ribbon": "rgb(40, 101, 176)",
+        "token": "#2865b0",
+        "overflow": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Escape restores scroll/focus/context 1366/light"
+    },
+    {
+      "passed": true,
+      "label": "Correct page/Sidebar active 1366/dark",
+      "data": {
+        "title": "Đề tài của tôi",
+        "active": "my-topics",
+        "headers": 1,
+        "account": true,
+        "overflow": false,
+        "cards": 1,
+        "count": "Hiển thị 1 đề tài",
+        "documents": 1,
+        "schedules": 0,
+        "controls": 0,
+        "csrf": true,
+        "mock": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Real authenticated shared Shell 1366/dark"
+    },
+    {
+      "passed": true,
+      "label": "No horizontal overflow 1366/dark",
+      "data": {
+        "title": "Đề tài của tôi",
+        "active": "my-topics",
+        "headers": 1,
+        "account": true,
+        "overflow": false,
+        "cards": 1,
+        "count": "Hiển thị 1 đề tài",
+        "documents": 1,
+        "schedules": 0,
+        "controls": 0,
+        "csrf": true,
+        "mock": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Existing mutation forms have one CSRF 1366/dark"
+    },
+    {
+      "passed": true,
+      "label": "No invented schedules or filters 1366/dark"
+    },
+    {
+      "passed": true,
+      "label": "Actual count or genuine empty state 1366/dark"
+    },
+    {
+      "passed": true,
+      "label": "Shared Drawer below Navbar/lock/stable Header 1366/dark",
+      "data": {
+        "open": true,
+        "top": 89,
+        "header": 89,
+        "width": 1351,
+        "panelWidth": 720,
+        "host": 1366,
+        "inert": true,
+        "locked": true,
+        "color": "rgb(40, 101, 176)",
+        "ribbon": "rgb(40, 101, 176)",
+        "token": "#2865b0",
+        "overflow": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Drawer academic colors 1366/dark",
+      "data": {
+        "open": true,
+        "top": 89,
+        "header": 89,
+        "width": 1351,
+        "panelWidth": 720,
+        "host": 1366,
+        "inert": true,
+        "locked": true,
+        "color": "rgb(40, 101, 176)",
+        "ribbon": "rgb(40, 101, 176)",
+        "token": "#2865b0",
+        "overflow": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Escape restores scroll/focus/context 1366/dark"
+    },
+    {
+      "passed": true,
+      "label": "Correct page/Sidebar active 1280/light",
+      "data": {
+        "title": "Đề tài của tôi",
+        "active": "my-topics",
+        "headers": 1,
+        "account": true,
+        "overflow": false,
+        "cards": 1,
+        "count": "Hiển thị 1 đề tài",
+        "documents": 1,
+        "schedules": 0,
+        "controls": 0,
+        "csrf": true,
+        "mock": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Real authenticated shared Shell 1280/light"
+    },
+    {
+      "passed": true,
+      "label": "No horizontal overflow 1280/light",
+      "data": {
+        "title": "Đề tài của tôi",
+        "active": "my-topics",
+        "headers": 1,
+        "account": true,
+        "overflow": false,
+        "cards": 1,
+        "count": "Hiển thị 1 đề tài",
+        "documents": 1,
+        "schedules": 0,
+        "controls": 0,
+        "csrf": true,
+        "mock": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Existing mutation forms have one CSRF 1280/light"
+    },
+    {
+      "passed": true,
+      "label": "No invented schedules or filters 1280/light"
+    },
+    {
+      "passed": true,
+      "label": "Actual count or genuine empty state 1280/light"
+    },
+    {
+      "passed": true,
+      "label": "Shared Drawer below Navbar/lock/stable Header 1280/light",
+      "data": {
+        "open": true,
+        "top": 89,
+        "header": 89,
+        "width": 1265,
+        "panelWidth": 720,
+        "host": 1280,
+        "inert": true,
+        "locked": true,
+        "color": "rgb(40, 101, 176)",
+        "ribbon": "rgb(40, 101, 176)",
+        "token": "#2865b0",
+        "overflow": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Drawer academic colors 1280/light",
+      "data": {
+        "open": true,
+        "top": 89,
+        "header": 89,
+        "width": 1265,
+        "panelWidth": 720,
+        "host": 1280,
+        "inert": true,
+        "locked": true,
+        "color": "rgb(40, 101, 176)",
+        "ribbon": "rgb(40, 101, 176)",
+        "token": "#2865b0",
+        "overflow": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Escape restores scroll/focus/context 1280/light"
+    },
+    {
+      "passed": true,
+      "label": "Correct page/Sidebar active 1280/dark",
+      "data": {
+        "title": "Đề tài của tôi",
+        "active": "my-topics",
+        "headers": 1,
+        "account": true,
+        "overflow": false,
+        "cards": 1,
+        "count": "Hiển thị 1 đề tài",
+        "documents": 1,
+        "schedules": 0,
+        "controls": 0,
+        "csrf": true,
+        "mock": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Real authenticated shared Shell 1280/dark"
+    },
+    {
+      "passed": true,
+      "label": "No horizontal overflow 1280/dark",
+      "data": {
+        "title": "Đề tài của tôi",
+        "active": "my-topics",
+        "headers": 1,
+        "account": true,
+        "overflow": false,
+        "cards": 1,
+        "count": "Hiển thị 1 đề tài",
+        "documents": 1,
+        "schedules": 0,
+        "controls": 0,
+        "csrf": true,
+        "mock": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Existing mutation forms have one CSRF 1280/dark"
+    },
+    {
+      "passed": true,
+      "label": "No invented schedules or filters 1280/dark"
+    },
+    {
+      "passed": true,
+      "label": "Actual count or genuine empty state 1280/dark"
+    },
+    {
+      "passed": true,
+      "label": "Shared Drawer below Navbar/lock/stable Header 1280/dark",
+      "data": {
+        "open": true,
+        "top": 89,
+        "header": 89,
+        "width": 1265,
+        "panelWidth": 720,
+        "host": 1280,
+        "inert": true,
+        "locked": true,
+        "color": "rgb(40, 101, 176)",
+        "ribbon": "rgb(40, 101, 176)",
+        "token": "#2865b0",
+        "overflow": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Drawer academic colors 1280/dark",
+      "data": {
+        "open": true,
+        "top": 89,
+        "header": 89,
+        "width": 1265,
+        "panelWidth": 720,
+        "host": 1280,
+        "inert": true,
+        "locked": true,
+        "color": "rgb(40, 101, 176)",
+        "ribbon": "rgb(40, 101, 176)",
+        "token": "#2865b0",
+        "overflow": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Escape restores scroll/focus/context 1280/dark"
+    },
+    {
+      "passed": true,
+      "label": "Correct page/Sidebar active 1024/light",
+      "data": {
+        "title": "Đề tài của tôi",
+        "active": "my-topics",
+        "headers": 1,
+        "account": true,
+        "overflow": false,
+        "cards": 1,
+        "count": "Hiển thị 1 đề tài",
+        "documents": 1,
+        "schedules": 0,
+        "controls": 0,
+        "csrf": true,
+        "mock": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Real authenticated shared Shell 1024/light"
+    },
+    {
+      "passed": true,
+      "label": "No horizontal overflow 1024/light",
+      "data": {
+        "title": "Đề tài của tôi",
+        "active": "my-topics",
+        "headers": 1,
+        "account": true,
+        "overflow": false,
+        "cards": 1,
+        "count": "Hiển thị 1 đề tài",
+        "documents": 1,
+        "schedules": 0,
+        "controls": 0,
+        "csrf": true,
+        "mock": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Existing mutation forms have one CSRF 1024/light"
+    },
+    {
+      "passed": true,
+      "label": "No invented schedules or filters 1024/light"
+    },
+    {
+      "passed": true,
+      "label": "Actual count or genuine empty state 1024/light"
+    },
+    {
+      "passed": true,
+      "label": "Shared Drawer below Navbar/lock/stable Header 1024/light",
+      "data": {
+        "open": true,
+        "top": 79,
+        "header": 79,
+        "width": 1009,
+        "panelWidth": 640,
+        "host": 1024,
+        "inert": true,
+        "locked": true,
+        "color": "rgb(40, 101, 176)",
+        "ribbon": "rgb(40, 101, 176)",
+        "token": "#2865b0",
+        "overflow": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Drawer academic colors 1024/light",
+      "data": {
+        "open": true,
+        "top": 79,
+        "header": 79,
+        "width": 1009,
+        "panelWidth": 640,
+        "host": 1024,
+        "inert": true,
+        "locked": true,
+        "color": "rgb(40, 101, 176)",
+        "ribbon": "rgb(40, 101, 176)",
+        "token": "#2865b0",
+        "overflow": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Escape restores scroll/focus/context 1024/light"
+    },
+    {
+      "passed": true,
+      "label": "Correct page/Sidebar active 1024/dark",
+      "data": {
+        "title": "Đề tài của tôi",
+        "active": "my-topics",
+        "headers": 1,
+        "account": true,
+        "overflow": false,
+        "cards": 1,
+        "count": "Hiển thị 1 đề tài",
+        "documents": 1,
+        "schedules": 0,
+        "controls": 0,
+        "csrf": true,
+        "mock": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Real authenticated shared Shell 1024/dark"
+    },
+    {
+      "passed": true,
+      "label": "No horizontal overflow 1024/dark",
+      "data": {
+        "title": "Đề tài của tôi",
+        "active": "my-topics",
+        "headers": 1,
+        "account": true,
+        "overflow": false,
+        "cards": 1,
+        "count": "Hiển thị 1 đề tài",
+        "documents": 1,
+        "schedules": 0,
+        "controls": 0,
+        "csrf": true,
+        "mock": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Existing mutation forms have one CSRF 1024/dark"
+    },
+    {
+      "passed": true,
+      "label": "No invented schedules or filters 1024/dark"
+    },
+    {
+      "passed": true,
+      "label": "Actual count or genuine empty state 1024/dark"
+    },
+    {
+      "passed": true,
+      "label": "Shared Drawer below Navbar/lock/stable Header 1024/dark",
+      "data": {
+        "open": true,
+        "top": 79,
+        "header": 79,
+        "width": 1009,
+        "panelWidth": 640,
+        "host": 1024,
+        "inert": true,
+        "locked": true,
+        "color": "rgb(40, 101, 176)",
+        "ribbon": "rgb(40, 101, 176)",
+        "token": "#2865b0",
+        "overflow": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Drawer academic colors 1024/dark",
+      "data": {
+        "open": true,
+        "top": 79,
+        "header": 79,
+        "width": 1009,
+        "panelWidth": 640,
+        "host": 1024,
+        "inert": true,
+        "locked": true,
+        "color": "rgb(40, 101, 176)",
+        "ribbon": "rgb(40, 101, 176)",
+        "token": "#2865b0",
+        "overflow": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Escape restores scroll/focus/context 1024/dark"
+    },
+    {
+      "passed": true,
+      "label": "Correct page/Sidebar active 768/light",
+      "data": {
+        "title": "Đề tài của tôi",
+        "active": "my-topics",
+        "headers": 1,
+        "account": true,
+        "overflow": false,
+        "cards": 1,
+        "count": "Hiển thị 1 đề tài",
+        "documents": 1,
+        "schedules": 0,
+        "controls": 0,
+        "csrf": true,
+        "mock": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Real authenticated shared Shell 768/light"
+    },
+    {
+      "passed": true,
+      "label": "No horizontal overflow 768/light",
+      "data": {
+        "title": "Đề tài của tôi",
+        "active": "my-topics",
+        "headers": 1,
+        "account": true,
+        "overflow": false,
+        "cards": 1,
+        "count": "Hiển thị 1 đề tài",
+        "documents": 1,
+        "schedules": 0,
+        "controls": 0,
+        "csrf": true,
+        "mock": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Existing mutation forms have one CSRF 768/light"
+    },
+    {
+      "passed": true,
+      "label": "No invented schedules or filters 768/light"
+    },
+    {
+      "passed": true,
+      "label": "Actual count or genuine empty state 768/light"
+    },
+    {
+      "passed": true,
+      "label": "Shared Drawer below Navbar/lock/stable Header 768/light",
+      "data": {
+        "open": true,
+        "top": 79,
+        "header": 79,
+        "width": 753,
+        "panelWidth": 640,
+        "host": 768,
+        "inert": true,
+        "locked": true,
+        "color": "rgb(40, 101, 176)",
+        "ribbon": "rgb(40, 101, 176)",
+        "token": "#2865b0",
+        "overflow": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Drawer academic colors 768/light",
+      "data": {
+        "open": true,
+        "top": 79,
+        "header": 79,
+        "width": 753,
+        "panelWidth": 640,
+        "host": 768,
+        "inert": true,
+        "locked": true,
+        "color": "rgb(40, 101, 176)",
+        "ribbon": "rgb(40, 101, 176)",
+        "token": "#2865b0",
+        "overflow": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Escape restores scroll/focus/context 768/light"
+    },
+    {
+      "passed": true,
+      "label": "Correct page/Sidebar active 768/dark",
+      "data": {
+        "title": "Đề tài của tôi",
+        "active": "my-topics",
+        "headers": 1,
+        "account": true,
+        "overflow": false,
+        "cards": 1,
+        "count": "Hiển thị 1 đề tài",
+        "documents": 1,
+        "schedules": 0,
+        "controls": 0,
+        "csrf": true,
+        "mock": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Real authenticated shared Shell 768/dark"
+    },
+    {
+      "passed": true,
+      "label": "No horizontal overflow 768/dark",
+      "data": {
+        "title": "Đề tài của tôi",
+        "active": "my-topics",
+        "headers": 1,
+        "account": true,
+        "overflow": false,
+        "cards": 1,
+        "count": "Hiển thị 1 đề tài",
+        "documents": 1,
+        "schedules": 0,
+        "controls": 0,
+        "csrf": true,
+        "mock": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Existing mutation forms have one CSRF 768/dark"
+    },
+    {
+      "passed": true,
+      "label": "No invented schedules or filters 768/dark"
+    },
+    {
+      "passed": true,
+      "label": "Actual count or genuine empty state 768/dark"
+    },
+    {
+      "passed": true,
+      "label": "Shared Drawer below Navbar/lock/stable Header 768/dark",
+      "data": {
+        "open": true,
+        "top": 79,
+        "header": 79,
+        "width": 753,
+        "panelWidth": 640,
+        "host": 768,
+        "inert": true,
+        "locked": true,
+        "color": "rgb(40, 101, 176)",
+        "ribbon": "rgb(40, 101, 176)",
+        "token": "#2865b0",
+        "overflow": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Drawer academic colors 768/dark",
+      "data": {
+        "open": true,
+        "top": 79,
+        "header": 79,
+        "width": 753,
+        "panelWidth": 640,
+        "host": 768,
+        "inert": true,
+        "locked": true,
+        "color": "rgb(40, 101, 176)",
+        "ribbon": "rgb(40, 101, 176)",
+        "token": "#2865b0",
+        "overflow": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Escape restores scroll/focus/context 768/dark"
+    },
+    {
+      "passed": true,
+      "label": "Correct page/Sidebar active 390/light",
+      "data": {
+        "title": "Đề tài của tôi",
+        "active": "my-topics",
+        "headers": 1,
+        "account": true,
+        "overflow": false,
+        "cards": 1,
+        "count": "Hiển thị 1 đề tài",
+        "documents": 1,
+        "schedules": 0,
+        "controls": 0,
+        "csrf": true,
+        "mock": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Real authenticated shared Shell 390/light"
+    },
+    {
+      "passed": true,
+      "label": "No horizontal overflow 390/light",
+      "data": {
+        "title": "Đề tài của tôi",
+        "active": "my-topics",
+        "headers": 1,
+        "account": true,
+        "overflow": false,
+        "cards": 1,
+        "count": "Hiển thị 1 đề tài",
+        "documents": 1,
+        "schedules": 0,
+        "controls": 0,
+        "csrf": true,
+        "mock": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Existing mutation forms have one CSRF 390/light"
+    },
+    {
+      "passed": true,
+      "label": "No invented schedules or filters 390/light"
+    },
+    {
+      "passed": true,
+      "label": "Actual count or genuine empty state 390/light"
+    },
+    {
+      "passed": true,
+      "label": "Shared Drawer below Navbar/lock/stable Header 390/light",
+      "data": {
+        "open": true,
+        "top": 109,
+        "header": 109,
+        "width": 375,
+        "panelWidth": 390,
+        "host": 390,
+        "inert": true,
+        "locked": true,
+        "color": "rgb(40, 101, 176)",
+        "ribbon": "rgb(40, 101, 176)",
+        "token": "#2865b0",
+        "overflow": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Drawer academic colors 390/light",
+      "data": {
+        "open": true,
+        "top": 109,
+        "header": 109,
+        "width": 375,
+        "panelWidth": 390,
+        "host": 390,
+        "inert": true,
+        "locked": true,
+        "color": "rgb(40, 101, 176)",
+        "ribbon": "rgb(40, 101, 176)",
+        "token": "#2865b0",
+        "overflow": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Full width mobile Drawer 390/light"
+    },
+    {
+      "passed": true,
+      "label": "Escape restores scroll/focus/context 390/light"
+    },
+    {
+      "passed": true,
+      "label": "Correct page/Sidebar active 390/dark",
+      "data": {
+        "title": "Đề tài của tôi",
+        "active": "my-topics",
+        "headers": 1,
+        "account": true,
+        "overflow": false,
+        "cards": 1,
+        "count": "Hiển thị 1 đề tài",
+        "documents": 1,
+        "schedules": 0,
+        "controls": 0,
+        "csrf": true,
+        "mock": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Real authenticated shared Shell 390/dark"
+    },
+    {
+      "passed": true,
+      "label": "No horizontal overflow 390/dark",
+      "data": {
+        "title": "Đề tài của tôi",
+        "active": "my-topics",
+        "headers": 1,
+        "account": true,
+        "overflow": false,
+        "cards": 1,
+        "count": "Hiển thị 1 đề tài",
+        "documents": 1,
+        "schedules": 0,
+        "controls": 0,
+        "csrf": true,
+        "mock": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Existing mutation forms have one CSRF 390/dark"
+    },
+    {
+      "passed": true,
+      "label": "No invented schedules or filters 390/dark"
+    },
+    {
+      "passed": true,
+      "label": "Actual count or genuine empty state 390/dark"
+    },
+    {
+      "passed": true,
+      "label": "Shared Drawer below Navbar/lock/stable Header 390/dark",
+      "data": {
+        "open": true,
+        "top": 109,
+        "header": 109,
+        "width": 375,
+        "panelWidth": 390,
+        "host": 390,
+        "inert": true,
+        "locked": true,
+        "color": "rgb(40, 101, 176)",
+        "ribbon": "rgb(40, 101, 176)",
+        "token": "#2865b0",
+        "overflow": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Drawer academic colors 390/dark",
+      "data": {
+        "open": true,
+        "top": 109,
+        "header": 109,
+        "width": 375,
+        "panelWidth": 390,
+        "host": 390,
+        "inert": true,
+        "locked": true,
+        "color": "rgb(40, 101, 176)",
+        "ribbon": "rgb(40, 101, 176)",
+        "token": "#2865b0",
+        "overflow": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Full width mobile Drawer 390/dark"
+    },
+    {
+      "passed": true,
+      "label": "Escape restores scroll/focus/context 390/dark"
+    },
+    {
+      "passed": true,
+      "label": "Correct page/Sidebar active 320/light",
+      "data": {
+        "title": "Đề tài của tôi",
+        "active": "my-topics",
+        "headers": 1,
+        "account": true,
+        "overflow": false,
+        "cards": 1,
+        "count": "Hiển thị 1 đề tài",
+        "documents": 1,
+        "schedules": 0,
+        "controls": 0,
+        "csrf": true,
+        "mock": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Real authenticated shared Shell 320/light"
+    },
+    {
+      "passed": true,
+      "label": "No horizontal overflow 320/light",
+      "data": {
+        "title": "Đề tài của tôi",
+        "active": "my-topics",
+        "headers": 1,
+        "account": true,
+        "overflow": false,
+        "cards": 1,
+        "count": "Hiển thị 1 đề tài",
+        "documents": 1,
+        "schedules": 0,
+        "controls": 0,
+        "csrf": true,
+        "mock": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Existing mutation forms have one CSRF 320/light"
+    },
+    {
+      "passed": true,
+      "label": "No invented schedules or filters 320/light"
+    },
+    {
+      "passed": true,
+      "label": "Actual count or genuine empty state 320/light"
+    },
+    {
+      "passed": true,
+      "label": "Shared Drawer below Navbar/lock/stable Header 320/light",
+      "data": {
+        "open": true,
+        "top": 109,
+        "header": 109,
+        "width": 305,
+        "panelWidth": 320,
+        "host": 320,
+        "inert": true,
+        "locked": true,
+        "color": "rgb(40, 101, 176)",
+        "ribbon": "rgb(40, 101, 176)",
+        "token": "#2865b0",
+        "overflow": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Drawer academic colors 320/light",
+      "data": {
+        "open": true,
+        "top": 109,
+        "header": 109,
+        "width": 305,
+        "panelWidth": 320,
+        "host": 320,
+        "inert": true,
+        "locked": true,
+        "color": "rgb(40, 101, 176)",
+        "ribbon": "rgb(40, 101, 176)",
+        "token": "#2865b0",
+        "overflow": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Full width mobile Drawer 320/light"
+    },
+    {
+      "passed": true,
+      "label": "Escape restores scroll/focus/context 320/light"
+    },
+    {
+      "passed": true,
+      "label": "Correct page/Sidebar active 320/dark",
+      "data": {
+        "title": "Đề tài của tôi",
+        "active": "my-topics",
+        "headers": 1,
+        "account": true,
+        "overflow": false,
+        "cards": 1,
+        "count": "Hiển thị 1 đề tài",
+        "documents": 1,
+        "schedules": 0,
+        "controls": 0,
+        "csrf": true,
+        "mock": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Real authenticated shared Shell 320/dark"
+    },
+    {
+      "passed": true,
+      "label": "No horizontal overflow 320/dark",
+      "data": {
+        "title": "Đề tài của tôi",
+        "active": "my-topics",
+        "headers": 1,
+        "account": true,
+        "overflow": false,
+        "cards": 1,
+        "count": "Hiển thị 1 đề tài",
+        "documents": 1,
+        "schedules": 0,
+        "controls": 0,
+        "csrf": true,
+        "mock": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Existing mutation forms have one CSRF 320/dark"
+    },
+    {
+      "passed": true,
+      "label": "No invented schedules or filters 320/dark"
+    },
+    {
+      "passed": true,
+      "label": "Actual count or genuine empty state 320/dark"
+    },
+    {
+      "passed": true,
+      "label": "Shared Drawer below Navbar/lock/stable Header 320/dark",
+      "data": {
+        "open": true,
+        "top": 109,
+        "header": 109,
+        "width": 305,
+        "panelWidth": 320,
+        "host": 320,
+        "inert": true,
+        "locked": true,
+        "color": "rgb(40, 101, 176)",
+        "ribbon": "rgb(40, 101, 176)",
+        "token": "#2865b0",
+        "overflow": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Drawer academic colors 320/dark",
+      "data": {
+        "open": true,
+        "top": 109,
+        "header": 109,
+        "width": 305,
+        "panelWidth": 320,
+        "host": 320,
+        "inert": true,
+        "locked": true,
+        "color": "rgb(40, 101, 176)",
+        "ribbon": "rgb(40, 101, 176)",
+        "token": "#2865b0",
+        "overflow": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Full width mobile Drawer 320/dark"
+    },
+    {
+      "passed": true,
+      "label": "Escape restores scroll/focus/context 320/dark"
+    },
+    {
+      "passed": true,
+      "label": "Existing Sidebar route enters MVC page"
+    },
+    {
+      "passed": true,
+      "label": "No JS errors",
+      "data": []
+    },
+    {
+      "passed": true,
+      "label": "No failed resources",
+      "data": []
+    }
+  ]
+}

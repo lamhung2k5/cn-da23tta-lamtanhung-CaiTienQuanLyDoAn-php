@@ -1,0 +1,7 @@
+{
+    "passed": true,
+    "checks": 147,
+    "failures": [],
+    "publicCount": 3,
+    "method": "Read-only DB parity + synthetic in-memory View tests; no data writes"
+}

@@ -1,0 +1,98 @@
+/* Bố cục Tổng quan dùng chung cho Lãnh đạo, Giảng viên, Sinh viên: số liệu, nội dung nghiệp vụ, mốc đồ án cuối trang. */
+.role-dashboard{min-width:0}
+.role-dashboard .dash-content{box-sizing:border-box;width:100%;max-width:1440px;margin-inline:auto;padding:16px 24px 24px}
+.role-dashboard .sd-title-band{padding:8px 24px}
+.role-dashboard .sd-title{--article-accent-gap:4px}
+.role-dashboard .sd-title .article-title{font-size:24px;line-height:1.3}
+.role-dashboard .ld-section-title{font-size:18px;margin:0 0 12px}
+.role-dashboard .ld-stats{gap:16px;margin-bottom:24px}
+.role-dashboard .ld-stat{gap:4px;padding:12px 16px;min-height:88px;justify-content:flex-start}
+.role-dashboard .ld-stat>span{margin-top:auto}
+.role-dashboard .ld-stat-heading{align-items:center}
+.role-dashboard .ld-stat>strong{font-size:32px;line-height:1.1}
+.role-dashboard .ld-stat[data-alert]{border-color:var(--warning);background:color-mix(in srgb,var(--warning) 8%,var(--surface))}
+.role-dashboard .ld-stat[data-alert]>strong,.role-dashboard .ld-stat[data-alert] .ld-stat-heading{color:var(--warning)}
+.role-dashboard .dash-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+@media(max-width:360px){.role-dashboard .ld-stats{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:1100px){.role-dashboard .dash-content{padding:16px 20px 20px}}
+@media(max-width:650px){.role-dashboard .dash-content{padding:16px}}
+/* Hai cột: việc cần xem bên trái, mốc đồ án thu gọn bên phải. */
+.role-dashboard .ld-program{--mile:var(--action);gap:10px;padding:16px}
+.role-dashboard .ld-program[data-category=chuyen_nganh]{--mile:var(--success)}
+.role-dashboard .ld-program h3{margin:0;font-size:15px;border-left:4px solid var(--mile);padding-left:8px}
+.role-dashboard .ld-program .ld-program-guide{flex:1;margin:0;padding:0;border:0}
+.role-dashboard .ld-program .ld-program-footer{margin-top:auto}
+/* Thứ tự cố định: số liệu, nội dung nghiệp vụ, mốc đồ án. Không có cột phụ. */
+.role-dashboard .dash-primary{display:flex;flex-direction:column;gap:24px;min-width:0;margin-bottom:24px}
+.role-dashboard .dash-primary>*{margin:0}
+.role-dashboard .dash-block{min-width:0;margin-bottom:24px}
+.role-dashboard .dash-primary>.dash-block{margin-bottom:0}
+/* Sinh viên: hồ sơ bên trái, đề tài bên phải. Đề tài đứng trước trong HTML để màn hẹp đọc trước. */
+.dash-student{display:grid;grid-template-columns:minmax(0,32fr) minmax(0,68fr);gap:20px;align-items:start;margin-bottom:24px}
+.dash-topics{grid-column:2;grid-row:1;display:flex;flex-direction:column;gap:12px;min-width:0}
+.dash-topics .ld-section-title{margin:0}
+.role-dashboard .dash-profile{grid-column:1;grid-row:1;gap:12px;padding:16px 20px}
+.dash-profile h2{margin:0;font-size:18px}
+.dash-profile-name{display:flex;align-items:center;gap:12px;min-width:0}
+.dash-profile-name span{flex:none;display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--soft);color:var(--action)}
+.dash-profile-name strong{font-size:17px;min-width:0;overflow-wrap:anywhere}
+.dash-profile dl{display:grid;gap:8px;margin:0;padding-top:12px;border-top:1px solid var(--border)}
+.dash-profile dl>div{display:grid;grid-template-columns:72px minmax(0,1fr);gap:12px}
+.dash-profile dt{font-size:13px;color:var(--muted)}
+.dash-profile dd{margin:0;font-size:14px;font-weight:500;overflow-wrap:anywhere;min-width:0}
+.dash-profile>a{align-self:flex-end;display:inline-flex;align-items:center;min-height:36px;text-decoration:none}
+/* Thẻ đề tài: viền nhấn theo hệ và nhãn mềm, thay cho dải màu đậm. */
+.role-dashboard .dash-topics .sd-registration,.role-dashboard .dash-empty{--mile:var(--action);border:1px solid var(--border);border-left:4px solid var(--mile);border-radius:10px}
+.role-dashboard .dash-topics [data-category=chuyen_nganh]{--mile:var(--success)}
+.role-dashboard .dash-topics .sd-registration>.topic-academic-ribbon{min-height:0;padding:12px 16px 0;background:transparent;color:var(--mile);font-weight:700}
+.role-dashboard .dash-topics .sd-registration-body{padding:8px 16px 8px}
+.role-dashboard .dash-topics .topic-card-title{margin:0;font-size:17px}
+.role-dashboard .dash-topics .sd-registration-meta{margin-top:6px}
+.role-dashboard .dash-topics .topic-inset-divider{margin-block:8px 0}
+.role-dashboard .dash-topics .sd-action-row{justify-content:flex-end}
+.role-dashboard .dash-topics .sd-link{display:inline-flex;align-items:center;min-height:36px;text-decoration:none}
+.role-dashboard .dash-empty{gap:8px;padding:12px 16px}
+.dash-empty header,.dash-empty>div{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 16px}
+.dash-empty h3{margin:0;font-size:14px;color:var(--mile)}
+.dash-empty p{margin:0;font-size:14px;color:var(--muted)}
+.dash-empty a{display:inline-flex;align-items:center;gap:4px;min-height:36px;text-decoration:none}
+/* Giảng viên: đầu thẻ yêu cầu. */
+.ld-program-head{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.ld-program-count{margin:0;font-size:13px;color:var(--muted)}
+.ld-recent-heading .ld-limit{margin-left:auto;font-size:13px}
+/* Mốc đồ án dùng chung. */
+.mp-head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;margin-bottom:12px}
+.role-dashboard .mp-head h2{margin:0}
+.mp-head a,.mp-register{display:inline-flex;align-items:center;gap:4px;min-height:32px;text-decoration:none;font-size:13px}
+.mp-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:16px}
+/* Đang mở lịch của một thẻ thì các thẻ khác giữ chiều cao riêng. */
+.mp-list:has(details[open]){align-items:start}
+.mp-meta{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0 12px}
+.mp-detail{margin-top:auto}
+.role-dashboard .mp-item{--mile:var(--action);align-self:auto;gap:4px;min-width:0;padding:12px 16px;border-top:3px solid var(--mile)}
+.role-dashboard .mp-item[data-category=chuyen_nganh]{--mile:var(--success)}.role-dashboard .mp-item[data-category=chung]{--mile:var(--muted)}
+.mp-item p{margin:0}
+.mp-title,.mp-now{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:4px 12px}
+.mp-title h3{margin:0;font-size:14px;color:var(--mile)}
+.mp-status{padding:2px 8px;border-radius:6px;background:var(--soft);font-size:12px;font-weight:600;color:var(--muted)}
+.mp-item[data-state=current] .mp-status{color:var(--mile);background:color-mix(in srgb,var(--mile) 12%,var(--surface))}
+.mp-stage{font-size:14px;font-weight:600}
+.mp-left{font-size:13px}.mp-left b{font-size:18px;color:var(--mile);font-variant-numeric:tabular-nums}
+.mp-foot{font-size:12px;color:var(--muted)}
+.mp-register{font-weight:600}
+/* Design System đặt align-self:start cho thẻ từ 950px trở xuống; thẻ cùng hàng ở đây phải cao bằng nhau. */
+.role-dashboard .ld-stats>.ld-stat,.role-dashboard .dash-pair>.sd-surface{align-self:stretch}
+.role-dashboard .ld-latest{align-self:stretch;box-sizing:border-box;width:100%}
+@media(max-width:450px){.role-dashboard .ld-stat-heading{min-height:40px}}
+.mp-detail summary{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:32px;cursor:pointer;font-size:12px;color:var(--action)}
+.mp-dots{display:flex;align-items:center;gap:14px}
+.mp-dots i{position:relative;width:10px;height:10px;box-sizing:border-box;border:2px solid var(--border);border-radius:50%}
+.mp-dots i+i::before{content:"";position:absolute;right:100%;top:2px;width:14px;height:2px;background:var(--border);margin-right:2px}
+.mp-dots i[data-state=done],.mp-dots i[data-state=current]{border-color:var(--mile);background:var(--mile)}
+.mp-detail ol{list-style:none;margin:4px 0 0;padding:0;display:grid;gap:6px}
+.mp-detail li{display:flex;flex-direction:column;font-size:13px}
+.mp-detail li small{font-size:12px;color:var(--muted)}
+.mp-detail li[data-state=unset]{opacity:.65}
+.mp-detail li[aria-current=step]{font-weight:700}
+@media(max-width:899px){.dash-student{grid-template-columns:minmax(0,1fr)}.dash-topics{grid-column:1}.role-dashboard .dash-profile{grid-column:1;grid-row:2}}
+@media(max-width:767px){.role-dashboard .dash-pair{grid-template-columns:minmax(0,1fr)}}

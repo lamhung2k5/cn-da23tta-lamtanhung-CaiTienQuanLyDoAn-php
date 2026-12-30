@@ -1,0 +1,28 @@
+/* Composition of the existing TB1+ table and C13 form; no new shell or palette. */
+.assignment-table{table-layout:fixed}.assignment-table th:nth-child(1){width:16%}.assignment-table th:nth-child(2){width:9%}.assignment-table th:nth-child(3){width:29%}.assignment-table th:nth-child(4),.assignment-table th:nth-child(5){width:16%}.assignment-table th:nth-child(6){width:14%}.assignment-table td{overflow-wrap:anywhere}.assignment-person strong,.assignment-person span{display:block}.assignment-person span{color:var(--muted);font-size:14px;margin-top:6px}.admin-panel .assignment-table .admin-badge{display:table;margin-top:6px}.assignment-editor{padding:0;border:0;box-shadow:none;background:transparent;margin-top:20px}.assignment-editor .auth-field+.auth-field{margin-top:16px}.assignment-editor select{min-height:44px;width:100%;max-width:100%}#student-confirm:has(.assignment-editor){width:min(560px,calc(100% - 32px));max-height:calc(100dvh - 32px);overflow:auto}#student-confirm:has(.assignment-editor) #student-confirm-message{white-space:pre-line;overflow-wrap:anywhere}.assignment-editor [role=alert]{color:var(--danger,#b42318)}
+@media(max-width:1200px){.assignment-table,.assignment-table tbody,.assignment-table tr,.assignment-table td{display:block;width:auto}.assignment-table thead{display:none}.assignment-table tbody tr{padding:20px 16px;border-top:1px solid var(--border)}.assignment-table td{border:0;padding:7px 0}.assignment-table td[data-label]{display:flex;justify-content:space-between;gap:20px}.assignment-table td[data-label]:before{content:attr(data-label);color:var(--muted);flex-shrink:0}.admin-panel .assignment-table td{padding:4px 0;border:0}.assignment-table .tm-name{margin:12px 0}.assignment-table td:last-child{display:flex;justify-content:flex-end}}
+@media(max-width:650px){#student-confirm:has(.assignment-editor){padding:20px 16px}.assignment-table td[data-label]{flex-wrap:wrap}.assignment-table .assignment-person strong{font-size:16px}}
+
+.assignment-progress{padding:10px 16px 12px;border-bottom:1px solid var(--border)}
+.assignment-progress[data-collapsed]{padding-block:6px;border-bottom:0}
+.assignment-progress-head{display:flex;flex-wrap:wrap;align-items:center;gap:4px 16px}
+.assignment-progress-head h2{margin:0;font-size:16px}
+.assignment-progress-head>span{color:var(--muted);font-size:14px}
+.assignment-progress-tools{display:flex;align-items:center;gap:16px;margin-left:auto}
+.assignment-progress-tools label{display:flex;align-items:center;gap:8px;min-height:32px;font-size:14px;cursor:pointer}
+.assignment-progress-tools label[hidden],.assignment-progress ul[hidden],.assignment-progress li[hidden]{display:none}
+.assignment-progress-tools .topic-button{min-height:32px;padding:4px 12px;font-size:13px}
+.assignment-progress ul{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(260px,100%),1fr));gap:10px;max-height:168px;overflow:auto;margin:10px 0 0;padding:2px;list-style:none}
+.assignment-progress a{display:grid;grid-template-columns:minmax(0,1fr) auto auto;align-items:center;gap:8px 10px;height:100%;padding:8px 12px 10px;border:1px solid var(--border);border-radius:8px;color:inherit;text-decoration:none}
+.assignment-progress a:hover{border-color:var(--blue)}
+.assignment-progress a[aria-current]{border-color:var(--blue);box-shadow:inset 0 0 0 1px var(--blue)}
+.assignment-progress strong{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:14px}
+.assignment-progress-count{font-size:13px;color:var(--muted)}
+.assignment-progress-state{font-size:13px;font-weight:600;color:var(--danger,#b42318)}
+[data-complete] .assignment-progress-state{color:var(--success,#24734b)}
+.assignment-progress progress{grid-column:1/-1;display:block;width:100%;height:5px;appearance:none;-webkit-appearance:none;border:0;border-radius:3px;overflow:hidden;background:var(--border)}
+.assignment-progress progress::-webkit-progress-bar{background:var(--border)}
+.assignment-progress progress::-webkit-progress-value{background:var(--blue)}
+.assignment-progress progress::-moz-progress-bar{background:var(--blue)}
+.assignment-progress [data-complete] progress::-webkit-progress-value{background:var(--success,#24734b)}
+.assignment-progress [data-complete] progress::-moz-progress-bar{background:var(--success,#24734b)}

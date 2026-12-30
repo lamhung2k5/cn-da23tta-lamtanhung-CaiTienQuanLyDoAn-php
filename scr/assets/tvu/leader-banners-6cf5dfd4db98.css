@@ -1,0 +1,25 @@
+.banner-interval{display:flex;align-items:center;gap:10px;font-size:14px;font-weight:600}
+.banner-interval select{min-height:38px;padding:4px 10px;border:1px solid var(--control-border,var(--border));border-radius:8px;background:var(--surface);color:var(--ink);font:inherit;font-weight:400}
+.banner-drop{display:grid;justify-items:center;gap:6px;text-align:center;padding:24px 16px;margin-bottom:24px;background:var(--surface);border:2px dashed var(--control-border,var(--border));border-radius:12px;cursor:pointer}
+.banner-drop input{position:absolute;opacity:0;width:1px;height:1px}
+.banner-drop span{font-size:13px;color:var(--muted)}
+.banner-drop:hover,.banner-drop.is-over,.banner-drop:focus-within{border-color:var(--action);background:var(--soft)}
+.banner-drop.is-full{opacity:.6;cursor:not-allowed}
+.banner-empty{text-align:center;color:var(--muted);padding:32px 16px;background:var(--surface);border:1px solid var(--border);border-radius:12px}
+.banner-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
+.banner-card{display:flex;flex-direction:column;gap:12px;padding:12px;background:var(--surface);border:1px solid var(--border);border-radius:12px;min-width:0}
+.banner-card.is-dragging{opacity:.4}
+.banner-card figure{position:relative;margin:0;aspect-ratio:16/9;overflow:hidden;border-radius:8px;cursor:grab;background:var(--soft)}
+.banner-card img{width:100%;height:100%;object-fit:cover}
+.banner-card.is-hidden img{filter:grayscale(1);opacity:.5}
+.banner-badge{position:absolute;top:8px;left:8px;padding:4px 10px;border-radius:999px;font-size:12px;font-weight:600;background:var(--navy);color:#fff}
+.banner-badge.is-muted{background:#4a5568}
+.banner-card label{display:grid;gap:6px;font-size:13px;font-weight:600}
+.banner-card input{box-sizing:border-box;width:100%;padding:9px 12px;border:1px solid var(--control-border,var(--border));border-radius:8px;font:inherit;font-weight:400;color:var(--ink);background:var(--surface)}
+.banner-actions{display:flex;flex-wrap:wrap;gap:8px}
+.banner-actions [data-banner-save]{margin-left:auto}
+#leader-banners .banner-actions .topic-button{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:36px;padding:4px 12px;font-size:13px}
+.banner-actions .topic-icon{flex:none;width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+#leader-banners button:disabled{opacity:.5;cursor:not-allowed}
+#leader-banners[aria-busy=true]{cursor:progress}
+@media(max-width:650px){.banner-grid{grid-template-columns:1fr}}

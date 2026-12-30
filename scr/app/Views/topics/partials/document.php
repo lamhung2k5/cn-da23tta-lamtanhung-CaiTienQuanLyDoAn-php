@@ -1,0 +1,13 @@
+<?php $t=$vm['topic']; $prefix='topic-reading-'.$t['id']; $hasTabs=count($t['sections'])>1; use App\Core\View; ?>
+<div class="topic-academic-document topic-academic" data-category="<?= e($t['category']) ?>" data-section-mode="tabs">
+    <div class="topic-compact-overview"><h2><?= e($t['title']) ?></h2><div class="topic-overview-metadata"><div class="topic-overview-contact">
+        <?php if ($t['lecturer'] !== '') echo View::render('topics/partials/lecturer',$vm); ?>
+        <?php if ($t['email'] !== ''): ?><span class="topic-overview-email"><svg class="topic-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></svg><a href="mailto:<?= e($t['email']) ?>"><?= e($t['email']) ?></a></span><?php endif; ?>
+    </div><?php if($t['showCapacity']??true)echo View::render('topics/partials/capacity',$vm); ?></div></div>
+    <?php if ($hasTabs): ?><nav class="topic-section-navigation" role="tablist" aria-label="Nội dung chi tiết đề tài">
+        <?php foreach (array_merge([['key'=>'all','label'=>'Chi tiết']],$t['sections']) as $item): $active=$item['key']==='all'; ?>
+            <button type="button" role="tab" id="<?= e($prefix.'-tab-'.$item['key']) ?>" aria-controls="<?= e($prefix.'-panel') ?>" aria-selected="<?= $active?'true':'false' ?>" tabindex="<?= $active?'0':'-1' ?>" data-reading-target="<?= e($item['key']) ?>"><span class="topic-tab-label"><?= e($item['label']) ?></span><span class="topic-tab-measure" aria-hidden="true"><?= e($item['label']) ?></span></button>
+        <?php endforeach; ?>
+    </nav><?php endif; ?>
+    <div class="topic-reading-area" id="<?= e($prefix.'-panel') ?>" <?= $hasTabs?'role="tabpanel" aria-labelledby="'.e($prefix.'-tab-all').'" tabindex="0"':'' ?>><?php foreach ($t['sections'] as $section): ?><section class="topic-reading-section" id="<?= e($prefix.'-'.$section['key']) ?>" data-reading-section="<?= e($section['key']) ?>" aria-labelledby="<?= e($prefix.'-heading-'.$section['key']) ?>"><h3 id="<?= e($prefix.'-heading-'.$section['key']) ?>" tabindex="-1"><?= e($section['title']) ?></h3><?php $tech_tokens=$section['key']==='technology'?\DeTaiModel::technologyTokens($section['text']):[]; if(count($tech_tokens)>1||(count($tech_tokens)===1&&mb_strlen(reset($tech_tokens))<=40)): ?><div class="topic-tags topic-soft-tags topic-technology-text"><?php foreach($tech_tokens as $tech): ?><span class="topic-tag"><?= e($tech) ?></span><?php endforeach; ?></div><?php else: ?><div class="topic-plain-text"><?= e($section['text']) ?></div><?php endif; ?></section><?php endforeach; ?></div>
+</div>

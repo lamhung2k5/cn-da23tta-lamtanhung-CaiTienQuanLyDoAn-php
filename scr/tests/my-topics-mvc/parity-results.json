@@ -1,0 +1,252 @@
+{
+    "passed": true,
+    "checks": 61,
+    "profiles": 20,
+    "method": "Read-only source query parity; no database writes",
+    "results": [
+        {
+            "passed": true,
+            "label": "Original query parity, profile 1"
+        },
+        {
+            "passed": true,
+            "label": "No dropped or extra registration, profile 1"
+        },
+        {
+            "passed": true,
+            "label": "No schedule dependency, profile 1"
+        },
+        {
+            "passed": true,
+            "label": "Original query parity, profile 2"
+        },
+        {
+            "passed": true,
+            "label": "No dropped or extra registration, profile 2"
+        },
+        {
+            "passed": true,
+            "label": "No schedule dependency, profile 2"
+        },
+        {
+            "passed": true,
+            "label": "Original query parity, profile 3"
+        },
+        {
+            "passed": true,
+            "label": "No dropped or extra registration, profile 3"
+        },
+        {
+            "passed": true,
+            "label": "No schedule dependency, profile 3"
+        },
+        {
+            "passed": true,
+            "label": "Original query parity, profile 4"
+        },
+        {
+            "passed": true,
+            "label": "No dropped or extra registration, profile 4"
+        },
+        {
+            "passed": true,
+            "label": "No schedule dependency, profile 4"
+        },
+        {
+            "passed": true,
+            "label": "Original query parity, profile 5"
+        },
+        {
+            "passed": true,
+            "label": "No dropped or extra registration, profile 5"
+        },
+        {
+            "passed": true,
+            "label": "No schedule dependency, profile 5"
+        },
+        {
+            "passed": true,
+            "label": "Original query parity, profile 6"
+        },
+        {
+            "passed": true,
+            "label": "No dropped or extra registration, profile 6"
+        },
+        {
+            "passed": true,
+            "label": "No schedule dependency, profile 6"
+        },
+        {
+            "passed": true,
+            "label": "Original query parity, profile 7"
+        },
+        {
+            "passed": true,
+            "label": "No dropped or extra registration, profile 7"
+        },
+        {
+            "passed": true,
+            "label": "No schedule dependency, profile 7"
+        },
+        {
+            "passed": true,
+            "label": "Original query parity, profile 8"
+        },
+        {
+            "passed": true,
+            "label": "No dropped or extra registration, profile 8"
+        },
+        {
+            "passed": true,
+            "label": "No schedule dependency, profile 8"
+        },
+        {
+            "passed": true,
+            "label": "Original query parity, profile 9"
+        },
+        {
+            "passed": true,
+            "label": "No dropped or extra registration, profile 9"
+        },
+        {
+            "passed": true,
+            "label": "No schedule dependency, profile 9"
+        },
+        {
+            "passed": true,
+            "label": "Original query parity, profile 10"
+        },
+        {
+            "passed": true,
+            "label": "No dropped or extra registration, profile 10"
+        },
+        {
+            "passed": true,
+            "label": "No schedule dependency, profile 10"
+        },
+        {
+            "passed": true,
+            "label": "Original query parity, profile 11"
+        },
+        {
+            "passed": true,
+            "label": "No dropped or extra registration, profile 11"
+        },
+        {
+            "passed": true,
+            "label": "No schedule dependency, profile 11"
+        },
+        {
+            "passed": true,
+            "label": "Original query parity, profile 12"
+        },
+        {
+            "passed": true,
+            "label": "No dropped or extra registration, profile 12"
+        },
+        {
+            "passed": true,
+            "label": "No schedule dependency, profile 12"
+        },
+        {
+            "passed": true,
+            "label": "Original query parity, profile 13"
+        },
+        {
+            "passed": true,
+            "label": "No dropped or extra registration, profile 13"
+        },
+        {
+            "passed": true,
+            "label": "No schedule dependency, profile 13"
+        },
+        {
+            "passed": true,
+            "label": "Original query parity, profile 14"
+        },
+        {
+            "passed": true,
+            "label": "No dropped or extra registration, profile 14"
+        },
+        {
+            "passed": true,
+            "label": "No schedule dependency, profile 14"
+        },
+        {
+            "passed": true,
+            "label": "Original query parity, profile 15"
+        },
+        {
+            "passed": true,
+            "label": "No dropped or extra registration, profile 15"
+        },
+        {
+            "passed": true,
+            "label": "No schedule dependency, profile 15"
+        },
+        {
+            "passed": true,
+            "label": "Original query parity, profile 16"
+        },
+        {
+            "passed": true,
+            "label": "No dropped or extra registration, profile 16"
+        },
+        {
+            "passed": true,
+            "label": "No schedule dependency, profile 16"
+        },
+        {
+            "passed": true,
+            "label": "Original query parity, profile 17"
+        },
+        {
+            "passed": true,
+            "label": "No dropped or extra registration, profile 17"
+        },
+        {
+            "passed": true,
+            "label": "No schedule dependency, profile 17"
+        },
+        {
+            "passed": true,
+            "label": "Original query parity, profile 18"
+        },
+        {
+            "passed": true,
+            "label": "No dropped or extra registration, profile 18"
+        },
+        {
+            "passed": true,
+            "label": "No schedule dependency, profile 18"
+        },
+        {
+            "passed": true,
+            "label": "Original query parity, profile 19"
+        },
+        {
+            "passed": true,
+            "label": "No dropped or extra registration, profile 19"
+        },
+        {
+            "passed": true,
+            "label": "No schedule dependency, profile 19"
+        },
+        {
+            "passed": true,
+            "label": "Original query parity, profile 20"
+        },
+        {
+            "passed": true,
+            "label": "No dropped or extra registration, profile 20"
+        },
+        {
+            "passed": true,
+            "label": "No schedule dependency, profile 20"
+        },
+        {
+            "passed": true,
+            "label": "Existing DB profiles reviewed"
+        }
+    ]
+}

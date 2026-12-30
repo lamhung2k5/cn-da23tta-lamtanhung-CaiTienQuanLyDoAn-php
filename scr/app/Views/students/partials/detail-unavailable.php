@@ -1,0 +1,1 @@
+<section class="st-feedback" role="alert"><h1><?= e($vm['detailHeading']) ?></h1><p><?= e($vm['detailMessage']) ?></p><a class="topic-button" href="<?= e($vm['detailBack']) ?>">Về danh sách đề tài</a></section>

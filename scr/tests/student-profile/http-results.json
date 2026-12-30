@@ -1,0 +1,5 @@
+{
+  "passed": true,
+  "checks": 19,
+  "scope": "Isolated DB and web only; real HTTP saves, validation, CSRF, ownership whitelist and rollback"
+}

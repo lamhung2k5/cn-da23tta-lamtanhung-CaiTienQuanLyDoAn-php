@@ -1,0 +1,42 @@
+/* LP2+/LO13+ extend approved Lecturer/Topic primitives; never modify Directory/GH3. */
+.lecturer-profile-page{--profile-gap:24px}
+.profile-container-region{container-type:inline-size;padding-block:24px}
+.profile-layout{display:grid;grid-template-columns:minmax(0,1fr);gap:var(--profile-gap);align-items:start}
+.profile-overview-slot{align-self:stretch;min-width:0}
+.lecturer-overview{padding:20px;background:var(--surface);border:1px solid var(--border);border-radius:12px;min-width:0}
+.lecturer-overview>.lecturer-identity{flex-direction:column;text-align:center;padding:0 0 16px;gap:12px}
+.lecturer-overview .lecturer-avatar{width:72px;height:72px}.lecturer-overview .lecturer-avatar svg{width:36px;height:36px}
+.lecturer-overview .lecturer-name{font-size:22px;max-width:100%}
+.lecturer-overview .profile-group{padding:16px 0;border-top:1px solid var(--border);margin:0}
+.lecturer-overview .profile-group:last-child{padding-bottom:0}
+.lecturer-overview .profile-academic{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.profile-academic>.lecturer-academic-item:only-child{grid-column:1/-1}
+.profile-academic dt span{min-width:0;overflow-wrap:anywhere}
+.profile-unit{grid-column:1/-1;min-width:0}
+.lecturer-overview .profile-contact{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,130px),1fr));gap:16px}
+.profile-contact>.lecturer-contact-item{display:block;min-width:0}
+.profile-contact .lecturer-contact-item dt{display:flex;gap:8px;align-items:flex-start;font-size:13px}
+.profile-contact .lecturer-contact-item dd{margin:4px 0 0 24px;font-size:14px;line-height:1.5}
+.profile-contact [data-contact=email],.profile-contact.one-phone>.lecturer-contact-item,.profile-contact.is-long>.lecturer-contact-item{grid-column:1/-1}
+.profile-expertise h3{margin:0 0 8px;font-size:16px;font-weight:600;line-height:1.5}
+.profile-expertise-text{font-size:14px;line-height:1.7;white-space:pre-wrap;overflow-wrap:anywhere}
+.profile-topics{min-width:0}.profile-topics>h2{font-size:24px;line-height:1.4;color:var(--lecturer-title);margin:0 0 16px}
+.profile-topic-filter{margin:0 0 16px;padding:0;border:0;min-inline-size:0;max-width:100%}
+.profile-filter-options{display:flex;gap:24px;overflow-x:auto;overflow-y:hidden;padding-top:4px;max-width:100%}
+.profile-type{position:relative;flex:none;cursor:pointer}
+.profile-type>input{position:absolute;width:1px;height:1px;clip-path:inset(50%);margin:-1px;overflow:hidden}
+.profile-type-label{display:grid;grid-template-areas:"label";align-items:center;min-height:48px;padding:10px 4px 7px;font-size:15px;font-weight:500;line-height:1.4;border-bottom:3px solid transparent;color:var(--muted);white-space:nowrap}
+.profile-type-label>span{grid-area:label}.profile-type-measure{visibility:hidden;font-weight:600}
+.profile-type>input:checked+.profile-type-label{color:var(--academic-active-foreground);border-bottom-color:var(--academic-active-foreground);font-weight:600}
+.profile-type>input:focus-visible+.profile-type-label{outline:3px solid var(--academic-active-foreground);outline-offset:-3px}
+.topic-context-date{display:flex;gap:8px;align-items:center;margin-top:6px;color:var(--muted);font-size:14px;line-height:1.5}
+.profile-return{margin-top:24px}.profile-back-link>svg{transform:rotate(180deg)}
+@container(min-width:900px){.profile-layout{grid-template-columns:clamp(300px,28%,360px) minmax(0,1fr)}.profile-layout:not(.overview-too-tall) .lecturer-overview{position:sticky;top:calc(var(--profile-navbar-bottom) + 16px)}}
+@media(max-width:1279px){.lecturer-profile-page{--profile-gap:20px}}
+@media(max-width:650px){.lecturer-profile-page{--profile-gap:16px}.profile-container-region{padding-block:16px}.lecturer-overview{padding:16px}.lecturer-overview>.lecturer-identity{padding-bottom:12px}.lecturer-overview .profile-group{padding-top:12px;padding-bottom:12px}.lecturer-overview .profile-group:last-child{padding-bottom:0}.lecturer-overview .lecturer-avatar{width:64px;height:64px}.lecturer-overview .lecturer-avatar svg{width:32px;height:32px}.lecturer-overview .lecturer-name{font-size:20px}.profile-filter-options{gap:16px}.profile-type-label{font-size:14px}.profile-return{margin-top:16px}}
+
+.lecturer-overview>.lecturer-identity:only-child{padding-bottom:0}
+.profile-academic.one-academic>.lecturer-academic-item{grid-column:1/-1}
+
+
+.profile-type:not([data-category=co_so_nganh]):not([data-category=chuyen_nganh]){--academic-active-foreground:var(--action)}

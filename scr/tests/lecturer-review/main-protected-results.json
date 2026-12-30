@@ -1,0 +1,5 @@
+{
+  "passed": true,
+  "checks": 8,
+  "scope": "Eight real business table hashes unchanged after GET-only review and temporary-session cleanup"
+}

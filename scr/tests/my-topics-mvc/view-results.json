@@ -1,0 +1,178 @@
+{
+    "passed": true,
+    "checks": 43,
+    "results": [
+        {
+            "passed": true,
+            "label": "Withdraw only pending cho_duyet"
+        },
+        {
+            "passed": true,
+            "label": "Delete only rejected cho_duyet"
+        },
+        {
+            "passed": true,
+            "label": "Reason only rejected cho_duyet"
+        },
+        {
+            "passed": true,
+            "label": "Escaped title cho_duyet"
+        },
+        {
+            "passed": true,
+            "label": "Escaped reason cho_duyet"
+        },
+        {
+            "passed": true,
+            "label": "Full card heading h2 cho_duyet"
+        },
+        {
+            "passed": true,
+            "label": "One CSRF per available action cho_duyet"
+        },
+        {
+            "passed": true,
+            "label": "Existing Detail fallback\/Drawer hook cho_duyet"
+        },
+        {
+            "passed": true,
+            "label": "Withdraw sends registration ID to original endpoint"
+        },
+        {
+            "passed": true,
+            "label": "Pending notice never claims a seat"
+        },
+        {
+            "passed": true,
+            "label": "Withdraw only pending da_duyet"
+        },
+        {
+            "passed": true,
+            "label": "Delete only rejected da_duyet"
+        },
+        {
+            "passed": true,
+            "label": "Reason only rejected da_duyet"
+        },
+        {
+            "passed": true,
+            "label": "Escaped title da_duyet"
+        },
+        {
+            "passed": true,
+            "label": "Escaped reason da_duyet"
+        },
+        {
+            "passed": true,
+            "label": "Full card heading h2 da_duyet"
+        },
+        {
+            "passed": true,
+            "label": "One CSRF per available action da_duyet"
+        },
+        {
+            "passed": true,
+            "label": "Existing Detail fallback\/Drawer hook da_duyet"
+        },
+        {
+            "passed": true,
+            "label": "Withdraw only pending tu_choi"
+        },
+        {
+            "passed": true,
+            "label": "Delete only rejected tu_choi"
+        },
+        {
+            "passed": true,
+            "label": "Reason only rejected tu_choi"
+        },
+        {
+            "passed": true,
+            "label": "Escaped title tu_choi"
+        },
+        {
+            "passed": true,
+            "label": "Escaped reason tu_choi"
+        },
+        {
+            "passed": true,
+            "label": "Full card heading h2 tu_choi"
+        },
+        {
+            "passed": true,
+            "label": "One CSRF per available action tu_choi"
+        },
+        {
+            "passed": true,
+            "label": "Existing Detail fallback\/Drawer hook tu_choi"
+        },
+        {
+            "passed": true,
+            "label": "Alternatives links preserve category"
+        },
+        {
+            "passed": true,
+            "label": "Withdraw only pending unknown"
+        },
+        {
+            "passed": true,
+            "label": "Delete only rejected unknown"
+        },
+        {
+            "passed": true,
+            "label": "Reason only rejected unknown"
+        },
+        {
+            "passed": true,
+            "label": "Escaped title unknown"
+        },
+        {
+            "passed": true,
+            "label": "Escaped reason unknown"
+        },
+        {
+            "passed": true,
+            "label": "Full card heading h2 unknown"
+        },
+        {
+            "passed": true,
+            "label": "One CSRF per available action unknown"
+        },
+        {
+            "passed": true,
+            "label": "Existing Detail fallback\/Drawer hook unknown"
+        },
+        {
+            "passed": true,
+            "label": "No invented rejection reason"
+        },
+        {
+            "passed": true,
+            "label": "Compact Dashboard variant retained"
+        },
+        {
+            "passed": true,
+            "label": "Empty state uses existing search CTA"
+        },
+        {
+            "passed": true,
+            "label": "No invented filter or countdown"
+        },
+        {
+            "passed": true,
+            "label": "Count matches actual registrations"
+        },
+        {
+            "passed": true,
+            "label": "Shared heading"
+        },
+        {
+            "passed": true,
+            "label": "Academic category retained"
+        },
+        {
+            "passed": true,
+            "label": "Existing URL retained"
+        }
+    ]
+}

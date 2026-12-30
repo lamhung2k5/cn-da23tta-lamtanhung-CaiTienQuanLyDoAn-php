@@ -1,0 +1,47 @@
+# IDE
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS
+.DS_Store
+Thumbs.db
+
+# PHP
+vendor/
+
+# Uploads
+uploads/*
+!uploads/.gitkeep
+
+# Logs
+*.log
+logs/
+
+# Environment
+.env
+.env.local
+
+# Temporary files
+*.tmp
+*.temp
+*.cache
+
+# Database backups
+*.sql.backup
+*.sql.gz
+
+# Private local credentials
+/config/local.php
+
+# Private database snapshots and local verification artifacts
+/storage/backups/
+/storage/baseline/
+
+/storage/security/
+
+*.zip
+
+# Node
+node_modules/

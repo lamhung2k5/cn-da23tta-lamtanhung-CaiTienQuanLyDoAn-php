@@ -1,0 +1,7 @@
+<?php
+if(PHP_SAPI!=='cli')exit(1);require dirname(__DIR__,2).'/bootstrap.php';if(DB_HOST!=='qldt-tm-db-test'||DB_NAME!=='qldt_tm_test')throw new RuntimeException('Wrong test DB');$db=Database::getInstance()->getConnection();$checks=0;
+foreach(json_decode(file_get_contents(__DIR__.'/protected-db.json'),true) as $table=>$hash){if(hash('sha256',json_encode($db->query('SELECT * FROM '.$table.' ORDER BY id')->fetchAll()))!==$hash)throw new RuntimeException('Protected DB changed '.$table);$checks++;}
+foreach(json_decode(file_get_contents(__DIR__.'/protected-source.json'),true) as $file=>$hash){if(hash_file('sha256',dirname(__DIR__,2).'/'.$file)!==$hash)throw new RuntimeException('Protected source changed '.$file);$checks++;}
+$r=$db->query('SELECT tieu_de,mo_ta,trang_thai FROM de_tai WHERE id=13')->fetch();if($r['tieu_de']!=='FOREIGN_PRIVATE_TITLE'||$r['mo_ta']!=='FOREIGN_PRIVATE_CONTENT'||$r['trang_thai']!=='nhap')throw new RuntimeException('Foreign data changed');$checks++;
+if((int)$db->query("SELECT COUNT(*) FROM de_tai dt WHERE dt.so_luong_da_dang_ky<>(SELECT COUNT(*) FROM dang_ky_de_tai dk WHERE dk.de_tai_id=dt.id AND dk.trang_thai='da_duyet')")->fetchColumn())throw new RuntimeException('Registration counters changed');$checks++;
+file_put_contents(__DIR__.'/protected-results.json',json_encode(['passed'=>true,'checks'=>$checks],JSON_PRETTY_PRINT));echo "$checks protected source/DB/counter checks passed\n";

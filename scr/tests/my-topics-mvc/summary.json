@@ -1,0 +1,58 @@
+{
+  "passed": true,
+  "checks": 394,
+  "reports": [
+    {
+      "name": "Service / owner scope",
+      "checks": 14,
+      "file": "service-results.json"
+    },
+    {
+      "name": "View / statuses / escaping",
+      "checks": 43,
+      "file": "view-results.json"
+    },
+    {
+      "name": "Read-only DB parity",
+      "checks": 61,
+      "file": "parity-results.json"
+    },
+    {
+      "name": "Browser real data",
+      "checks": 151,
+      "file": "browser-results.json"
+    },
+    {
+      "name": "Isolated UI interactions",
+      "checks": 40,
+      "file": "interaction-results.json"
+    },
+    {
+      "name": "HTTP/security/source/asset boundary",
+      "checks": 85,
+      "file": "boundary-results.json"
+    }
+  ],
+  "protectedFiles": 28,
+  "screenshots": [
+    "fixture-rejected-1440-dark.png",
+    "fixture-rejected-1440-light.png",
+    "fixture-rejected-390-dark.png",
+    "fixture-rejected-390-light.png",
+    "fixture-states-1440-dark.png",
+    "fixture-states-1440-light.png",
+    "fixture-states-390-dark.png",
+    "fixture-states-390-light.png",
+    "my-topics-1440-dark.png",
+    "my-topics-1440-light.png",
+    "my-topics-390-dark.png",
+    "my-topics-390-light.png"
+  ],
+  "regression": {
+    "phpLint": 75,
+    "sharedView": 32,
+    "studentNavigation": 58,
+    "dashboardCatalogBrowser": 258
+  },
+  "limitations": "No successful withdrawal/deletion/registration on existing DB. Interaction fixtures use invalid registration IDs and replace submit/fetch only in an isolated test frame."
+}

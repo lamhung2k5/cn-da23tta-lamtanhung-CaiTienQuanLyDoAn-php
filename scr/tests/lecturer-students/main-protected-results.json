@@ -1,0 +1,5 @@
+{
+  "passed": true,
+  "checks": 8,
+  "scope": "All eight main business table hashes unchanged before/after read-only review and temporary-session logout"
+}

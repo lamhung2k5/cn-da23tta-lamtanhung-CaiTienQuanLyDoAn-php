@@ -1,0 +1,13 @@
+{
+  "auth/login.php": "d16feb8f4d5e7c96e741119069b24fef6818174838e4f6639e7b605660b06882",
+  "auth/ho_tro_mat_khau.php": "9e371dd344dc84a28bac388ed662a5dca8da6983dd188e2f0823a3b0a05722be",
+  "app/Controllers/AuthenticationController.php": "99f3dd05646bd840bd734cc4712a7cdaf5276cbbe967fcdd6d9be845153cfec8",
+  "app/Services/AuthenticationService.php": "77c2b402123664112f0201788be74313f38742539e26e53b356586f3486a7ceb",
+  "app/Views/auth/login.php": "01608bf6d6ab84cb45c151b068cb0f887c1be329c1705b1380cf9e05e38ad406",
+  "helpers/PasswordSupport.php": "9832794e1bac9d2a60eb2910e828bf4d2452805a8796414f6af6ea07b097c44b",
+  "helpers/security.php": "6c648eedc0eaf2655cf4f0d7b81bb8d43f93ed4d1b988a37a4a2688c40fd7513",
+  "helpers/functions.php": "0da9bb113e443c2510fea01eba5184d2067d94aa2172e5f4bbc94c9c9e22493e",
+  "change_password.php": "3ac6a52d666be975bbe350b7a79c3cba48ede6fc48c9a98d9f4ef56727366cda",
+  "app/Views/partials/public-header.php": "7d0efc4340e67b89d2b0e021ab16c20005da70c86fd52e3af8bbe652ffcebad9",
+  "app/Views/partials/public-footer.php": "a48c0b2d493563cd7d8d3d60e361dbe55daf910d4c18e84f2aa91ef0bf7dfc8a"
+}

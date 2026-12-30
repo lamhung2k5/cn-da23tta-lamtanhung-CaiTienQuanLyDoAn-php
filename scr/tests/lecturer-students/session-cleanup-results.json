@@ -1,0 +1,5 @@
+{
+  "passed": true,
+  "checks": 14,
+  "scope": "Only seven task-created sessions ended through original CSRF logout endpoint"
+}

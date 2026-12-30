@@ -1,0 +1,1 @@
+<section class="st-feedback" role="alert"><h1>Không thể tải thông tin</h1><p>Vui lòng tải lại trang sau ít phút.</p><a class="topic-button" href="<?= e($vm['retryHref']??\App\ViewModels\StudentPortalViewModel::pageUrl($vm['page'])) ?>">Thử lại</a></section>

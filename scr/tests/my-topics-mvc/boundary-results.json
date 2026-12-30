@@ -1,0 +1,346 @@
+{
+  "passed": true,
+  "checks": 85,
+  "results": [
+    {
+      "passed": true,
+      "label": "Preserved models/BaseModel.php"
+    },
+    {
+      "passed": true,
+      "label": "Preserved models/CaiDatModel.php"
+    },
+    {
+      "passed": true,
+      "label": "Preserved models/DangKyDeTaiModel.php"
+    },
+    {
+      "passed": true,
+      "label": "Preserved models/DeTaiModel.php"
+    },
+    {
+      "passed": true,
+      "label": "Preserved models/DeTaiQuanTamModel.php"
+    },
+    {
+      "passed": true,
+      "label": "Preserved models/GiangVienModel.php"
+    },
+    {
+      "passed": true,
+      "label": "Preserved models/LanhDaoModel.php"
+    },
+    {
+      "passed": true,
+      "label": "Preserved models/NguoiDungModel.php"
+    },
+    {
+      "passed": true,
+      "label": "Preserved models/OTPModel.php"
+    },
+    {
+      "passed": true,
+      "label": "Preserved models/RegistrationWorkflow.php"
+    },
+    {
+      "passed": true,
+      "label": "Preserved models/SinhVienModel.php"
+    },
+    {
+      "passed": true,
+      "label": "Preserved models/ThongBaoDoAnModel.php"
+    },
+    {
+      "passed": true,
+      "label": "Preserved models/ThongBaoModel.php"
+    },
+    {
+      "passed": true,
+      "label": "Preserved models/VaiTroModel.php"
+    },
+    {
+      "passed": true,
+      "label": "Preserved helpers/account_import.php"
+    },
+    {
+      "passed": true,
+      "label": "Preserved helpers/DangKyThoiGian.php"
+    },
+    {
+      "passed": true,
+      "label": "Preserved helpers/DeTaiQuanTamService.php"
+    },
+    {
+      "passed": true,
+      "label": "Preserved helpers/email.php"
+    },
+    {
+      "passed": true,
+      "label": "Preserved helpers/functions.php"
+    },
+    {
+      "passed": true,
+      "label": "Preserved helpers/PasswordSupport.php"
+    },
+    {
+      "passed": true,
+      "label": "Preserved helpers/phpmailer.php"
+    },
+    {
+      "passed": true,
+      "label": "Preserved helpers/RegistrationPolicy.php"
+    },
+    {
+      "passed": true,
+      "label": "Preserved helpers/security.php"
+    },
+    {
+      "passed": true,
+      "label": "Preserved helpers/ThongBaoPolicy.php"
+    },
+    {
+      "passed": true,
+      "label": "Preserved sinh_vien/dang_ky_de_tai.php"
+    },
+    {
+      "passed": true,
+      "label": "Preserved sinh_vien/rut_yeu_cau.php"
+    },
+    {
+      "passed": true,
+      "label": "Preserved sinh_vien/xoa_dang_ky.php"
+    },
+    {
+      "passed": true,
+      "label": "Preserved sinh_vien/xu_ly_quan_tam.php"
+    },
+    {
+      "passed": true,
+      "label": "Guest cannot view private registrations"
+    },
+    {
+      "passed": true,
+      "label": "Authenticated private SSR / no-store"
+    },
+    {
+      "passed": true,
+      "label": "URL cannot select another student"
+    },
+    {
+      "passed": true,
+      "label": "Read-only page rejects POST"
+    },
+    {
+      "passed": true,
+      "label": "Original action GET denied rut_yeu_cau.php"
+    },
+    {
+      "passed": true,
+      "label": "Original CSRF guard rut_yeu_cau.php"
+    },
+    {
+      "passed": true,
+      "label": "Original action GET denied xoa_dang_ky.php"
+    },
+    {
+      "passed": true,
+      "label": "Original CSRF guard xoa_dang_ky.php"
+    },
+    {
+      "passed": true,
+      "label": "Invalid withdrawal follows original redirect"
+    },
+    {
+      "passed": true,
+      "label": "Real failed withdrawal flash visible, records unchanged"
+    },
+    {
+      "passed": true,
+      "label": "Asset hash workspace.css"
+    },
+    {
+      "passed": true,
+      "label": "Asset hash workspace-navigation.css"
+    },
+    {
+      "passed": true,
+      "label": "Asset hash sidebar.css"
+    },
+    {
+      "passed": true,
+      "label": "Asset hash sidebar.js"
+    },
+    {
+      "passed": true,
+      "label": "Asset hash student-dashboard.css"
+    },
+    {
+      "passed": true,
+      "label": "Asset hash student-dashboard-shared.css"
+    },
+    {
+      "passed": true,
+      "label": "Asset hash student-catalog.css"
+    },
+    {
+      "passed": true,
+      "label": "Asset hash internal-countdown.css"
+    },
+    {
+      "passed": true,
+      "label": "Asset hash account.js"
+    },
+    {
+      "passed": true,
+      "label": "Asset hash student-shell.js"
+    },
+    {
+      "passed": true,
+      "label": "Asset hash student-page.js"
+    },
+    {
+      "passed": true,
+      "label": "Asset hash student-production.css"
+    },
+    {
+      "passed": true,
+      "label": "Asset hash tokens.css"
+    },
+    {
+      "passed": true,
+      "label": "Asset hash landing.css"
+    },
+    {
+      "passed": true,
+      "label": "Asset hash refinement.css"
+    },
+    {
+      "passed": true,
+      "label": "Asset hash layout.css"
+    },
+    {
+      "passed": true,
+      "label": "Asset hash header.js"
+    },
+    {
+      "passed": true,
+      "label": "Asset hash theme.js"
+    },
+    {
+      "passed": true,
+      "label": "Asset hash production.css"
+    },
+    {
+      "passed": true,
+      "label": "Asset hash landing.js"
+    },
+    {
+      "passed": true,
+      "label": "Asset hash topic-layers.css"
+    },
+    {
+      "passed": true,
+      "label": "Asset hash academic-category.css"
+    },
+    {
+      "passed": true,
+      "label": "Asset hash topics.css"
+    },
+    {
+      "passed": true,
+      "label": "Asset hash filter-controls.css"
+    },
+    {
+      "passed": true,
+      "label": "Asset hash contextual-drawer.css"
+    },
+    {
+      "passed": true,
+      "label": "Asset hash topic-academic.css"
+    },
+    {
+      "passed": true,
+      "label": "Asset hash topic-section-navigation.js"
+    },
+    {
+      "passed": true,
+      "label": "Asset hash contextual-drawer.js"
+    },
+    {
+      "passed": true,
+      "label": "Asset hash topics.js"
+    },
+    {
+      "passed": true,
+      "label": "Asset hash lecturers.css"
+    },
+    {
+      "passed": true,
+      "label": "Asset hash lecturer-feedback.css"
+    },
+    {
+      "passed": true,
+      "label": "Asset hash lecturer-profile.css"
+    },
+    {
+      "passed": true,
+      "label": "Asset hash lecturer-profile.js"
+    },
+    {
+      "passed": true,
+      "label": "Asset hash lecturers.js"
+    },
+    {
+      "passed": true,
+      "label": "Asset hash change-password.css"
+    },
+    {
+      "passed": true,
+      "label": "Asset hash auth-theme.js"
+    },
+    {
+      "passed": true,
+      "label": "Asset hash change-password.js"
+    },
+    {
+      "passed": true,
+      "label": "Asset hash auth-controls.css"
+    },
+    {
+      "passed": true,
+      "label": "Asset hash authentication.css"
+    },
+    {
+      "passed": true,
+      "label": "Asset hash authentication.js"
+    },
+    {
+      "passed": true,
+      "label": "Asset hash password-support.css"
+    },
+    {
+      "passed": true,
+      "label": "Asset hash article.css"
+    },
+    {
+      "passed": true,
+      "label": "Asset hash announcement-list.css"
+    },
+    {
+      "passed": true,
+      "label": "Asset hash logo.png"
+    },
+    {
+      "passed": true,
+      "label": "Asset hash campus.png"
+    },
+    {
+      "passed": true,
+      "label": "Asset hash public.js"
+    },
+    {
+      "passed": true,
+      "label": "No demo adapter in production"
+    }
+  ]
+}

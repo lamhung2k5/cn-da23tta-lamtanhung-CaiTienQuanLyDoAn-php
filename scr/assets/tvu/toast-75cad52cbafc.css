@@ -1,0 +1,23 @@
+/* Soft coloured toast (and the inline flash message), shared by every workspace page. Built by toast.js. */
+#student-toast.topic-toast,.student-flash{--toast-tone:var(--success);border:1px solid color-mix(in srgb,var(--toast-tone) 55%,var(--surface));border-radius:10px;background:color-mix(in srgb,var(--toast-tone) 12%,var(--surface));color:var(--ink)}
+#student-toast.topic-toast[data-tone=error],.student-flash[role=alert]{--toast-tone:var(--danger)}
+#student-toast.topic-toast[data-tone=warning]{--toast-tone:var(--warning)}
+#student-toast.topic-toast[data-tone=info]{--toast-tone:var(--action)}
+#student-toast.topic-toast{display:flex;align-items:flex-start;gap:12px;box-sizing:border-box;width:max-content;min-width:min(280px,calc(100% - 32px));padding:12px 12px 12px 14px;box-shadow:0 8px 24px rgb(15 23 36 / 14%)}
+#student-toast.topic-toast[hidden]{display:none}
+.toast-icon{display:flex;flex:none;margin-top:1px;color:var(--toast-tone)}
+.toast-icon svg,.toast-close svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.toast-body{flex:1;min-width:0;align-self:center;overflow-wrap:anywhere;white-space:pre-line}
+.toast-title{display:block;font-weight:600}
+.toast-close{display:flex;flex:none;align-items:center;justify-content:center;width:32px;height:32px;margin:-5px -4px -5px 0;padding:0;border:0;border-radius:6px;background:transparent;color:var(--muted);cursor:pointer;transition:background-color .15s,color .15s}
+.toast-close svg{width:16px;height:16px}
+.toast-close:hover{background:color-mix(in srgb,var(--toast-tone) 16%,transparent);color:var(--ink)}
+.toast-close:focus-visible{outline:2px solid var(--action);outline-offset:1px}
+/* The unified close button replaces the ones two pages used to add themselves. */
+#student-toast .leader-toast-close,#student-toast [data-review-toast-close]{display:none}
+#student-toast .leader-toast-content{display:block}
+#student-toast.is-entering{animation:toast-in .2s ease-out}
+#student-toast.is-leaving{animation:toast-out .18s ease-in forwards}
+@keyframes toast-in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@keyframes toast-out{to{opacity:0;transform:translateY(8px)}}
+@media(prefers-reduced-motion:reduce){#student-toast.is-entering,#student-toast.is-leaving{animation:none}.toast-close{transition:none}}

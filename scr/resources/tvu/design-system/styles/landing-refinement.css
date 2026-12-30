@@ -1,0 +1,469 @@
+/* Institutional Header v2: normal-flow topline + persistent navbar. */
+header.navsurface {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  flex-shrink: 0;
+  box-shadow: none;
+  transition: box-shadow 180ms ease-out;
+}
+
+header.navsurface.is-sticky {
+  box-shadow: var(--shadow-sticky);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  header.navsurface {
+    transition: none;
+  }
+}
+
+html {
+  scroll-padding-top: calc(var(--navigation-height, 88px) + 16px);
+}
+
+.carousel #banner,
+.carousel .slide-outgoing {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.carousel .glass {
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 6px;
+  background: #152a40c9;
+  max-width: calc(100% - 16px);
+  right: 8px;
+  bottom: 8px;
+}
+.carousel .glass:hover,
+.carousel .glass:focus-within {
+  background: #152a40ed;
+}
+.carousel .glass[hidden],
+.carousel [hidden] {
+  display: none !important;
+}
+.glass button {
+  color: white;
+  display: grid;
+  place-items: center;
+  min-width: 30px;
+  height: 30px;
+  border-radius: 4px;
+  padding: 3px;
+}
+.glass button:hover,
+.glass button:focus-visible {
+  background: #ffffff30;
+}
+.glass svg {
+  width: 16px;
+  height: 16px;
+  stroke: currentColor;
+  fill: none;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.glass .dots {
+  display: flex;
+  gap: 0;
+}
+.glass .dots button {
+  min-width: 20px;
+  width: 20px;
+}
+.glass .dots i {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #ffffff70;
+}
+.glass .dots [aria-current="true"] i {
+  background: white;
+}
+.slide-progress {
+  width: 30px;
+  height: 3px;
+  background: #ffffff50;
+  border-radius: 3px;
+  overflow: hidden;
+}
+.slide-progress i {
+  display: block;
+  height: 100%;
+  width: 0;
+  background: white;
+}
+.slide-empty {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-content: center;
+  text-align: center;
+  background: #0c3277;
+  color: white;
+  padding: 10px;
+  gap: 5px;
+}
+.slide-empty strong {
+  font-size: clamp(12px, 2vw, 22px);
+}
+.slide-note {
+  z-index: 1;
+  position: absolute;
+  left: 8px;
+  bottom: 8px;
+  color: white;
+  background: #152a40bb;
+  padding: 3px 6px;
+  border-radius: 4px;
+  font-size: 10px;
+}
+.status.paused,
+.status.invalid {
+  color: var(--warning);
+}
+.status.missing {
+  color: var(--muted);
+}
+@media (max-width: 390px) {
+  .slide-progress {
+    width: 18px;
+  }
+  .glass button {
+    min-width: 27px;
+  }
+  .glass .dots button {
+    min-width: 17px;
+    width: 17px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .carousel #banner {
+    transition: none;
+  }
+}
+/* v3.5 UX refinement: responsive image frame, natural-flow editorial preview */
+.listbody {
+  position: static;
+  inset: auto;
+  overflow: visible;
+  max-height: none;
+  flex: 1 0 auto;
+  min-height: 0;
+}
+.listpanel {
+  overflow: visible;
+  min-height: 0;
+  flex: 1 0 auto;
+}
+.listpanel .newsfooter {
+  margin-top: auto;
+  min-height: 48px;
+}
+.listrow {
+  min-height: 76px;
+}
+.clockaction {
+  border-top: 1px solid var(--border);
+  min-height: 33px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 6px;
+  padding-top: 8px;
+  font-size: 12px;
+  color: var(--muted);
+  text-align: right;
+  line-height: 1.4;
+}
+.clockaction button {
+  color: var(--action);
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 24px;
+  text-align: right;
+}
+.clockaction button:hover {
+  text-decoration: underline;
+}
+.clockaction button svg {
+  width: 15px;
+  height: 15px;
+  flex: none;
+  stroke: currentColor;
+  fill: none;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+@media (min-width: 768px) and (max-width: 1023px) {
+  .carousel {
+    aspect-ratio: 3/1;
+  }
+}
+@media (min-width: 541px) and (max-width: 767px) {
+  .carousel {
+    aspect-ratio: 2.5/1;
+  }
+}
+@media (max-width: 540px) {
+  .carousel {
+    aspect-ratio: 16/7;
+  }
+  .listrow {
+    min-height: 82px;
+  }
+}
+@media (max-width: 850px) {
+  .listpanel {
+    flex: none;
+  }
+}
+@media (hover: none) {
+  .reveal {
+    visibility: visible;
+  }
+}
+
+/* Shared desktop rows: banner/countdowns, then announcements/calendar.
+   Keep the section wrappers so reading order and landmarks stay intact. */
+@media (min-width: 851px) {
+  .layout {
+    grid-template-rows: auto auto;
+    row-gap: 20px;
+  }
+
+  .layout > .left,
+  .layout > .right {
+    display: grid;
+    grid-template-rows: subgrid;
+    grid-row: 1 / span 2;
+    row-gap: 20px;
+  }
+
+  .layout > .left {
+    grid-column: 1;
+  }
+
+  .layout > .right {
+    grid-column: 2;
+  }
+
+  .layout .carousel {
+    aspect-ratio: auto;
+    min-height: 0;
+    align-self: stretch;
+  }
+
+  .layout .announcement-panel,
+  .layout .calendar {
+    align-self: stretch;
+  }
+
+  .layout .listpanel,
+  .layout .listbody {
+    flex: 1 0 auto;
+  }
+
+  /* Preview rows keep the same geometry for one through four items.
+     Spare space belongs below the list, never inside individual previews. */
+  .layout .listbody:not(:has(> .empty)) {
+    display: grid;
+    grid-auto-rows: max-content;
+    align-content: start;
+  }
+
+  .layout .listrow,
+  .layout.compact .listrow {
+    min-height: 112px;
+    padding: 12px 6px;
+  }
+
+  /* News count must not change the neighbouring calendar's geometry. */
+  .layout.compact {
+    --detail: 140px;
+    --calendar-row-min: 52px;
+  }
+
+  .layout.compact .calendar {
+    padding: 20px;
+    gap: 14px;
+  }
+
+  .layout.compact .day {
+    padding: 4px 5px;
+    gap: 3px;
+  }
+
+  .layout.compact .day span {
+    line-height: 20px;
+  }
+
+  .layout.compact .day i {
+    height: 6px;
+  }
+
+  .layout .listrow > span:nth-child(2) {
+    min-width: 0;
+  }
+
+  .layout .listrow .stripe {
+    align-self: center;
+    height: 48px;
+  }
+
+  /* Let the calendar absorb a taller news column without resizing its grid. */
+  .layout .calendar .detail {
+    flex: 1 0 var(--detail);
+  }
+}
+
+/* Editorial row styling only; retain the panel's height and anchored footer. */
+.listpanel {
+  container-type: inline-size;
+}
+
+.layout .listpanel .listbody {
+  padding: 16px;
+}
+
+/* Reserve the same four-track geometry at every count; render only real news. */
+@media (min-width: 851px) {
+  .layout .listpanel .listbody:has(> .listrow) {
+    display: grid;
+    grid-template-rows: repeat(4, minmax(min-content, 1fr));
+    grid-auto-rows: max-content;
+    align-content: stretch;
+  }
+}
+
+.layout .listpanel .listrow {
+  grid-template-columns: 4px minmax(0, 1fr) auto;
+  align-items: stretch;
+  align-content: stretch;
+  column-gap: 12px;
+  min-height: 88px;
+  padding: 18px 12px;
+  background-color: var(--surface);
+  color: var(--ink);
+  border-radius: 6px;
+  transition: background-color 160ms ease-out;
+}
+
+.layout .listpanel .listrow .stripe {
+  width: 4px;
+  height: auto;
+  max-height: none;
+  align-self: stretch;
+  border-radius: 999px;
+  background-color: var(--decorative-accent);
+}
+
+.layout .listpanel .listrow > span:nth-child(2) {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  gap: 8px;
+}
+
+.layout .listpanel .listrow strong {
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.4;
+  color: var(--ink);
+  transition: color 160ms ease-out;
+}
+
+.layout .listpanel .listrow .summary {
+  margin-top: 0;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.5;
+  color: var(--muted);
+}
+
+.layout .listpanel .listrow .dateaction {
+  min-width: 0;
+  font-size: 13px;
+  color: var(--muted);
+  justify-content: space-evenly;
+  gap: 8px;
+}
+
+.layout .listpanel .listrow .reveal {
+  visibility: visible;
+  opacity: 0;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--action);
+  transition: opacity 160ms ease-out;
+}
+
+.layout .listpanel .listrow:hover,
+.layout .listpanel .listrow:focus-visible {
+  background-color: var(--tile);
+}
+
+.layout .listpanel .listrow:hover strong,
+.layout .listpanel .listrow:focus-visible strong {
+  color: var(--action);
+}
+
+.layout .listpanel .listrow:hover .reveal,
+.layout .listpanel .listrow:focus-visible .reveal {
+  opacity: 1;
+}
+
+.layout .listpanel .listrow:focus-visible {
+  outline: 3px solid var(--action);
+  outline-offset: -3px;
+}
+
+.layout .listpanel .listrow:active {
+  background-color: var(--news-row-pressed);
+}
+
+@container (max-width: 540px) {
+  .layout .listpanel .listrow {
+    grid-template-columns: 4px minmax(0, 1fr);
+    row-gap: 8px;
+  }
+
+  .layout .listpanel .listrow .stripe {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  .layout .listpanel .listrow .dateaction {
+    grid-column: 2;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    white-space: normal;
+    text-align: left;
+  }
+}
+
+@media (hover: none) {
+  .layout .listpanel .listrow .reveal {
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .layout .listpanel .listrow,
+  .layout .listpanel .listrow strong,
+  .layout .listpanel .listrow .reveal {
+    transition: none;
+  }
+}

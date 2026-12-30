@@ -1,0 +1,9 @@
+<?php
+if(PHP_SAPI!=='cli')exit(1);require dirname(__DIR__,2).'/bootstrap.php';if(DB_HOST!=='qldt-lr-db-test'||DB_NAME!=='qldt_lr_test')throw new RuntimeException('Wrong test DB');$db=Database::getInstance()->getConnection();$op=$argv[1]??'state';
+if($op==='fail-read'){$db->exec('RENAME TABLE dang_ky_de_tai TO lr_unavailable');echo 'Test table unavailable';exit;}
+if($op==='restore-read'){$db->exec('RENAME TABLE lr_unavailable TO dang_ky_de_tai');echo 'Test table restored';exit;}
+if($op==='fail'){$db->exec("CREATE TRIGGER lr_notification_failure BEFORE INSERT ON thong_bao FOR EACH ROW SIGNAL SQLSTATE '45000' SET MESSAGE_TEXT='LR simulated notification failure'");echo 'Isolated trigger enabled';exit;}
+if($op==='restore'){$db->exec('DROP TRIGGER lr_notification_failure');echo 'Isolated trigger removed';exit;}
+foreach(json_decode(file_get_contents(__DIR__.'/protected-db.json'),true) as $table=>$hash)if(hash('sha256',json_encode($db->query('SELECT * FROM '.$table.' ORDER BY id')->fetchAll()))!==$hash)throw new RuntimeException('Protected fixture changed '.$table);
+foreach(json_decode(file_get_contents(__DIR__.'/protected-source.json'),true) as $file=>$hash)if(hash_file('sha256',dirname(__DIR__,2).'/'.$file)!==$hash)throw new RuntimeException('Protected source changed '.$file);
+$rows=[];foreach($db->query('SELECT id,trang_thai,ly_do_tu_choi FROM dang_ky_de_tai ORDER BY id') as $r)$rows[$r['id']]=['status'=>$r['trang_thai'],'reason'=>$r['ly_do_tu_choi']];$counters=(int)$db->query("SELECT COUNT(*) FROM de_tai dt WHERE dt.so_luong_da_dang_ky<>(SELECT COUNT(*) FROM dang_ky_de_tai dk WHERE dk.de_tai_id=dt.id AND dk.trang_thai='da_duyet')")->fetchColumn();echo json_encode(['registrations'=>$rows,'counterMismatches'=>$counters,'notifications'=>(int)$db->query('SELECT COUNT(*) FROM thong_bao')->fetchColumn(),'protected'=>true]);

@@ -1,0 +1,83 @@
+/* Production bindings for server-rendered anchors; component geometry stays native. */
+[hidden]{display:none!important}
+.dropdown a{display:block;text-align:left;padding:10px;width:100%;border-radius:5px}
+.dropdown a:hover{background:var(--tile)}
+.clockaction a{color:var(--action);font-weight:600;min-height:24px}
+.featured{color:white;display:flex;flex-direction:column;text-decoration:none;filter:none!important}
+.featured:hover .detail-link,.featured:focus-visible .detail-link{text-decoration:underline}
+.featured:focus-visible{outline:3px solid var(--action);outline-offset:3px}
+.newsfooter a{color:var(--action);font-weight:600}
+.service-card[aria-disabled=true]{cursor:default}
+.carousel:has(>img:only-child){min-height:180px}
+.carousel #banner{position:absolute;inset:0}
+@media(min-width:851px){
+ .rc1 .information-grid .news-section{display:flex;flex-direction:column;min-width:0}
+ .rc1 .information-grid .announcement-panel{flex:1}
+ .rc1 .information-grid .listpanel{flex:1}
+ .rc1 .information-grid .listpanel .listbody{flex:1}
+ .rc1 .information-grid .newsfooter{margin-top:auto}
+}
+/* Lịch trang chủ: mốc đồ án nổi hơn thanh đăng ký. */
+.days .day,.layout.compact .days .day{gap:2px;padding:2px 4px}
+.days .day i,.layout.compact .days .day i{height:3px;opacity:.45}
+.days .day[aria-pressed=true] i{opacity:.9}
+.day-marks{display:flex;justify-content:center;gap:3px;height:8px;flex:none}
+.day-marks em,.legend b{display:block;width:8px;height:8px;border-radius:50%;background:var(--track,var(--muted))}
+.day[aria-pressed=true] .day-marks em{box-shadow:0 0 0 1px #fff}
+.calendar .legend{gap:8px 14px}
+.legend i{height:4px}
+.legend .legend-shared i{display:none}
+.legend .legend-mark b{background:var(--ink)}
+.upcoming{border-top:1px solid var(--border);padding-top:12px;font-size:13px}
+.upcoming ul{list-style:none;margin:8px 0 0;padding:0;display:grid;gap:6px}
+.upcoming button{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;text-align:left;border-left:4px solid var(--track);border-radius:6px;padding:6px 10px}
+.upcoming button:hover{background:var(--tile)}
+.upcoming button span{min-width:0;display:grid}
+.upcoming small{font-size:12px;color:var(--muted)}
+.upcoming em{font-style:normal;font-weight:600;font-size:12px;white-space:nowrap;color:var(--warning)}
+/* Ảnh đầu trang chủ do Lãnh đạo quản lý. */
+.carousel.has-slides{position:relative;overflow:hidden;min-height:180px;touch-action:pan-y}
+.carousel .banner-slide{position:absolute;inset:0;display:block}
+.carousel .banner-slide img{width:100%;height:100%;object-fit:cover}
+.carousel .banner-controls{position:absolute;border-radius:8px}
+/* Trang trợ giúp: câu hỏi thường gặp dạng đóng/mở. */
+.info-faq details{border-bottom:1px solid var(--border);padding:12px 0}.info-faq summary{cursor:pointer;font-weight:600}.info-faq details p{margin:8px 0 0}
+/* Tiêu đề trang công khai cùng cỡ chữ và khoảng cách với trang sau đăng nhập. */
+body.rc1 .article-title-band{padding-block:20px}
+body.rc1 .article-title-band h1{margin:0;font-size:24px;line-height:1.3}
+body.rc1 .article-title-band .article-accent{margin-top:4px}
+body.rc1 .article-title-band .article-breadcrumb{margin-bottom:12px}
+/* Chuyên ngành dùng một màu xanh lá ở mọi nơi. */
+.calendar .legend span+span:not(.legend-shared):not(.legend-mark) i{background:var(--success)}
+.calendar .days .day i.b{background:var(--success)}
+.calendar .days .day[aria-pressed=true] i.b{background:var(--green)}
+/* Trang thông báo, kế hoạch: tiêu đề bắt đầu cùng vị trí với danh sách đề tài và giảng viên. */
+body.rc1.announcement-list-page .listing-container{max-width:1440px}
+/* Trang đọc bài: cả cột nằm giữa, nội dung căn đều trên màn rộng (pre-line vẫn giữ xuống dòng). */
+@media(min-width:651px){body.rc1.article-page .reading-content{text-align:justify;white-space:pre-line}}
+/* Danh sách thông báo trang chủ không có vạch trái, giống trang Thông báo. */
+.rc1 .layout .listpanel .listrow .stripe,.rc1 .listpanel .listrow .stripe{display:none}
+.rc1 .layout .listpanel .listrow,.rc1 .listpanel .listrow{grid-template-columns:minmax(0,1fr) auto}
+.rc1 .listpanel .listrow>span:nth-child(2){grid-column:1}
+.rc1 .listpanel .listrow>.dateaction{grid-column:2}
+@container (max-width:540px){.rc1 .layout .listpanel .listrow,.rc1 .listpanel .listrow{grid-template-columns:minmax(0,1fr)}.rc1 .layout .listpanel .listrow>.dateaction,.rc1 .listpanel .listrow>.dateaction{grid-column:1}}
+/* Dấu › đi kèm liên kết. */
+:is(.detail-link,.newsfooter a,.registration-link,.mile-register,.thesis-admin a,.pn-item-actions button) .topic-icon,a[href*="tab=dot-do-an"] .topic-icon{display:inline-block;width:16px;height:16px;vertical-align:-3px}
+.auth-feedback[data-kind=success]{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.auth-feedback-close{flex:none;width:32px;height:32px;margin:-4px -6px -4px 0;border:0;border-radius:6px;background:transparent;color:inherit;font-size:20px;line-height:1;cursor:pointer}
+/* Ngăn trượt: một cỡ chữ, một đầu trang, một chân trang cho mọi quyền. */
+body .topic-layer-host .topic-drawer:focus{outline:none}
+body .topic-layer-host .topic-drawer .topic-drawer-header{box-sizing:border-box;min-height:64px;padding:9px 24px}
+body .topic-layer-host .topic-drawer .topic-drawer-header h2{font-size:18px;line-height:1.4}
+body .topic-layer-host .topic-drawer .topic-drawer-close{border-radius:8px}
+body .topic-drawer .topic-drawer-body :is(.accounts-role-fields legend,.faculty-preview h3){margin:0;font-size:14px;line-height:1.7;font-weight:700;color:var(--muted)}
+body .topic-drawer .topic-drawer-body .tm-form-group{margin:0 0 16px;font-size:16px;line-height:1.5;font-weight:700;color:var(--action)}
+body .topic-drawer .topic-drawer-body .tm-form-group~.tm-form-group{margin-top:8px;padding-top:20px;border-top:1px solid var(--border)}
+body .topic-drawer .topic-drawer-body .tm-form-options label{font-weight:400}
+body .topic-drawer .topic-drawer-body :is(.auth-field>label,.tm-form-field>label,.tm-form-field>legend,.announcement-form label,.thesis-form label,.faculty-form .tm-form-field>label){font-size:14px;font-weight:600}
+body .topic-drawer .topic-drawer-body form :is(input[type=text],input[type=email],input[type=tel],input[type=number],input[type=date],input[type=password],input:not([type]),select,.tvu-combobox-trigger){box-sizing:border-box;height:44px;min-height:44px}
+.field-required,.required-mark{color:var(--danger)}
+body .topic-drawer .topic-drawer-body :is(.announcement-actions,.accounts-form-actions,.faculty-form-actions,.thesis-actions){position:sticky;bottom:-24px;z-index:3;display:flex;flex-wrap:wrap;justify-content:flex-end;gap:12px;margin:16px -24px -24px;padding:12px 24px;border-top:1px solid var(--border);background:var(--surface)}
+body .topic-drawer .topic-drawer-footer .tm-form-actions{justify-content:flex-end;gap:12px}
+body .topic-drawer .topic-drawer-footer .tm-form-actions>div{margin:0}
+@media(max-width:767px){body .topic-drawer .topic-drawer-body :is(.announcement-actions,.accounts-form-actions,.faculty-form-actions,.thesis-actions){bottom:-16px;margin:16px -16px -16px;padding:12px 16px}}

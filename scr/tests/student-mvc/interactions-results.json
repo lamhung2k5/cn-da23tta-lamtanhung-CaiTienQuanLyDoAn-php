@@ -1,0 +1,54 @@
+{
+  "passed": true,
+  "checks": 12,
+  "results": [
+    {
+      "passed": true,
+      "label": "Real account controls 1440"
+    },
+    {
+      "passed": true,
+      "label": "Account Escape focus 1440"
+    },
+    {
+      "passed": true,
+      "label": "Sidebar native overlay 1440"
+    },
+    {
+      "passed": true,
+      "label": "Sidebar close cleanup 1440"
+    },
+    {
+      "passed": true,
+      "label": "All Sidebar links are existing app routes 1440"
+    },
+    {
+      "passed": true,
+      "label": "Real account controls 390"
+    },
+    {
+      "passed": true,
+      "label": "Account Escape focus 390"
+    },
+    {
+      "passed": true,
+      "label": "Sidebar native overlay 390"
+    },
+    {
+      "passed": true,
+      "label": "Mobile Sidebar focus background 390"
+    },
+    {
+      "passed": true,
+      "label": "Sidebar close cleanup 390"
+    },
+    {
+      "passed": true,
+      "label": "All Sidebar links are existing app routes 390"
+    },
+    {
+      "passed": true,
+      "label": "No JS/network errors"
+    }
+  ]
+}

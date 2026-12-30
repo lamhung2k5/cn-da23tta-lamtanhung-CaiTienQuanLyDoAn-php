@@ -1,0 +1,59 @@
+/* Single source for the authenticated Header: brand/nav fit, account trigger and account panel. Override shell defaults only here. */
+.tvu-workspace-page #ias-header .brand{min-width:0}.tvu-workspace-page #ias-header #nav{min-width:0}
+
+/* Avatar: 36px inside the account panel; the trigger below enlarges it to 40px. */
+#ias-header .lecturer-avatar{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--soft);color:var(--action);flex:none}
+#ias-header .ias-account-trigger {
+  display:flex;
+  align-items:center;
+  justify-content:flex-start;
+  gap:12px;
+  min-width:200px;
+  max-width:300px;
+  min-height:48px;
+  padding:4px 12px;
+  border:0;
+  border-radius:8px;
+  background:transparent;
+  color:var(--ink);
+  cursor:pointer;
+  filter:none;
+  transition:background-color 180ms ease;
+}
+#ias-header .ias-account-trigger:is(:hover,[aria-expanded="true"]) {background:var(--soft)}
+#ias-header .ias-account-trigger:focus-visible {outline:3px solid var(--action);outline-offset:3px}
+#ias-header .ias-account-trigger > .lecturer-avatar {
+  display:inline-grid;place-items:center;width:40px;height:40px;
+  flex:0 0 40px;border-radius:50%;background:var(--soft);color:var(--action);
+}
+#ias-header .ias-account-trigger > .lecturer-avatar svg {width:20px;height:20px}
+#ias-header .ias-account-trigger > .ias-account-text {display:block;min-width:0;max-width:180px;margin-right:12px;text-align:left}
+#ias-header .ias-account-text :is(strong,small) {display:block;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+#ias-header .ias-account-trigger > svg {
+  width:18px;height:18px;flex:0 0 18px;margin-left:auto;
+  transition:transform 180ms ease;
+}
+#ias-header .ias-account-trigger[aria-expanded="true"] > svg {transform:rotate(180deg)}
+@media(min-width:651px) and (max-width:1300px) {
+  #ias-header .ias-account-trigger {max-width:240px}
+}
+@media(min-width:1101px) and (max-width:1200px) {
+  #ias-header .ias-account-trigger {max-width:200px}
+}
+@media(max-width:650px) {
+  #ias-header .ias-account-trigger {min-width:0;max-width:100%;gap:8px;padding:2px 8px;min-height:44px}
+  #ias-header .ias-account-trigger > .ias-account-text {display:none}
+}
+@media(prefers-reduced-motion:reduce) {
+  #ias-header .ias-account-trigger,#ias-header .ias-account-trigger > svg {transition:none}
+}
+
+#ias-header .ias-account-trigger:is(:hover,[aria-expanded="true"]) > .lecturer-avatar {background:var(--surface)}
+
+/* Account panel */
+.ias-account-actions a{border:0;background:transparent;color:var(--ink);width:100%;min-height:44px;display:flex;align-items:center;gap:12px;text-align:left;padding:10px 12px;border-radius:6px;text-decoration:none;line-height:24px}
+.ias-account-actions a:hover{background:var(--tile)}.ias-account-actions a>svg:first-child{width:20px;height:20px;flex:0 0 20px}.ias-account-actions a>span{min-width:0;overflow-wrap:anywhere}.ias-account-actions form{margin:0}.ias-account-actions .ias-enter-workspace{background:var(--soft);color:var(--action);font-weight:600}
+@media(max-width:650px){.ias-account-panel{max-width:calc(100vw - 32px)}}
+
+/* Input-capability mode also applies to touch tablets wider than the narrow breakpoint. */
+body:has(#ias-workspace[data-sidebar-mode="mobile"]) #ias-header .ias-menu-toggle{display:flex}

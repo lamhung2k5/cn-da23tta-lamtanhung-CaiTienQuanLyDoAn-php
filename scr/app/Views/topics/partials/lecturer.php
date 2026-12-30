@@ -1,0 +1,1 @@
+<span class="topic-academic-lecturer" aria-label="Giảng viên hướng dẫn: <?= e($vm['topic']['lecturer']) ?>"><svg class="topic-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="7" r="4"/><path d="M4 22v-4a8 8 0 0 1 16 0v4"/></svg><strong><?= e($vm['topic']['lecturer']) ?></strong></span>

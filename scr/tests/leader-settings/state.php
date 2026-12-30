@@ -1,0 +1,10 @@
+<?php
+if(PHP_SAPI!=='cli')exit(1);require dirname(__DIR__,2).'/bootstrap.php';if(DB_HOST!=='qldt-leader-settings-db-test'||DB_NAME!=='qldt_leader_settings_test')throw new RuntimeException('Wrong DB');$db=Database::getInstance()->getConnection();$op=$argv[1]??'check';
+if($op==='snapshot'){if(file_exists(__DIR__.'/registrations-before.json'))throw new RuntimeException('Refuse snapshot overwrite');file_put_contents(__DIR__.'/registrations-before.json',json_encode($db->query('SELECT * FROM dang_ky_de_tai ORDER BY id')->fetchAll()));exit;}
+if($op==='restore'){$db->beginTransaction();try{foreach(['cai_dat'=>'settings-before.json','dang_ky_de_tai'=>'registrations-before.json'] as $table=>$file){$rows=json_decode(file_get_contents(__DIR__.'/'.$file),true);if($table==='cai_dat'){$ids=array_column($rows,'id');$db->exec('DELETE FROM cai_dat WHERE id NOT IN ('.implode(',',array_map('intval',$ids)).')');}foreach($rows as $row){$id=$row['id'];unset($row['id']);$s=$db->prepare('UPDATE '.$table.' SET '.implode(',',array_map(fn($k)=>'`'.$k.'`=?',array_keys($row))).' WHERE id=?');$s->execute([...array_values($row),$id]);}}$db->commit();}catch(Throwable $e){$db->rollBack();throw $e;}exit;}
+if($op==='clear-pending'){$db->exec("UPDATE dang_ky_de_tai SET trang_thai='tu_choi' WHERE trang_thai='cho_duyet'");exit;}
+if($op==='fail-write'){$db->exec("CREATE TRIGGER settings_failure BEFORE UPDATE ON cai_dat FOR EACH ROW SIGNAL SQLSTATE '45000' SET MESSAGE_TEXT='Settings test failure'");exit;}
+if($op==='restore-write'){$db->exec('DROP TRIGGER settings_failure');exit;}
+if($op==='fail-read'){$db->exec('RENAME TABLE cai_dat TO settings_unavailable');exit;}
+if($op==='restore-read'){$db->exec('RENAME TABLE settings_unavailable TO cai_dat');exit;}
+foreach(json_decode(file_get_contents(__DIR__.'/protected-db.json'),true) as $table=>$hash)if(hash('sha256',json_encode($db->query('SELECT * FROM '.$table.' ORDER BY id')->fetchAll()))!==$hash)throw new RuntimeException('Protected DB changed '.$table);echo '{"protected":true}';

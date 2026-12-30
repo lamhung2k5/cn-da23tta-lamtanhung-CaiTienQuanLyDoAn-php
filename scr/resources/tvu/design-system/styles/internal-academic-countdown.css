@@ -1,0 +1,99 @@
+/* Shared AC3 component: Dashboard and Student Catalog. */
+/* Generated Landing Countdown rules; Internal variant has no action footer. */
+.academic-countdowns .clock{
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 15px;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.academic-countdowns .clockhead{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.academic-countdowns .clockhead strong{
+  font-size: 14px;
+  border-left: 4px solid var(--track);
+  padding-left: 8px;
+}
+.academic-countdowns .status{
+  font-size: 11px;
+  white-space: nowrap;
+  color: var(--success);
+}
+.academic-countdowns .status.upcoming{
+  color: var(--warning);
+}
+.academic-countdowns .digits{
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 5px;
+}
+.academic-countdowns .digit{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: var(--tile);
+  border-radius: 6px;
+  padding: 8px 2px 7px;
+}
+.academic-countdowns .digit b{
+  font:
+    700 24px/1.2 ui-monospace,
+    Consolas,
+    monospace;
+  color: var(--ink);
+  font-variant-numeric: tabular-nums;
+}
+.academic-countdowns .digit small{
+  font-size: 9px;
+  color: var(--muted);
+  margin-top: 5px;
+}
+.academic-countdowns .clockfoot{
+  display: flex;
+  justify-content: space-between;
+  gap: 4px;
+  flex-wrap: wrap;
+  font-size: 11px;
+  color: var(--muted);
+}
+.academic-countdowns .clockfoot time{
+  color: var(--ink);
+  font-weight: 500;
+}
+@media (max-width: 540px){.academic-countdowns .clock{
+    padding: 16px;
+  }
+.academic-countdowns .digit b{
+    font-size: 27px;
+  }
+}
+@media (min-width: 851px) and (max-width: 1050px){.academic-countdowns .clockhead{
+    min-height: 0;
+  }
+.academic-countdowns .digit b{
+    font-size: 26px;
+  }
+}
+.academic-countdowns .status.ended{
+  color: var(--muted);
+}
+
+.academic-countdowns .rc1 .clock{ flex:1; }
+
+.academic-countdowns .st-clock{gap:8px;flex:0 0 248px;width:248px;max-width:100%;padding:12px;border-radius:8px}
+.academic-countdowns .st-clock .clockhead{gap:8px}
+.academic-countdowns .st-clock .clockhead strong{font-size:13px}
+.academic-countdowns .st-clock .status{font-size:11px;white-space:nowrap}
+.academic-countdowns .st-clock .digits{gap:6px;margin-top:0}
+.academic-countdowns .st-clock .digit{padding:8px 2px}
+.academic-countdowns .st-clock .digit b{font:600 20px/1.2 ui-monospace,SFMono-Regular,Consolas,monospace;font-variant-numeric:tabular-nums}
+.academic-countdowns .st-clock .digit small{font-size:11px}
+.academic-countdowns .st-clock .clockfoot{margin-top:0;padding-top:0;border:0;font-size:11px;gap:6px}

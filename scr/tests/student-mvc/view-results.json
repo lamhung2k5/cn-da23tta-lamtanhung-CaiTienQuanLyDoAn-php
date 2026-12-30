@@ -1,0 +1,134 @@
+{
+    "passed": true,
+    "checks": 32,
+    "results": [
+        {
+            "passed": true,
+            "label": "Reject nonscalar\/invalid filters"
+        },
+        {
+            "passed": true,
+            "label": "Normalize supported GET controls"
+        },
+        {
+            "passed": true,
+            "label": "Academic links preserve all filter values"
+        },
+        {
+            "passed": true,
+            "label": "Display capacity follows existing LEAST(1, capacity) policy"
+        },
+        {
+            "passed": true,
+            "label": "TT2 uses verified backend CSV tokenizer"
+        },
+        {
+            "passed": true,
+            "label": "Escaped title"
+        },
+        {
+            "passed": true,
+            "label": "Escaped description"
+        },
+        {
+            "passed": true,
+            "label": "Escaped notes"
+        },
+        {
+            "passed": true,
+            "label": "Separate CSRF for follow and registration forms"
+        },
+        {
+            "passed": true,
+            "label": "Forms retain original mutation routes"
+        },
+        {
+            "passed": true,
+            "label": "TT2 max three technologies and +n"
+        },
+        {
+            "passed": true,
+            "label": "Backend blocked state disables registration: pending"
+        },
+        {
+            "passed": true,
+            "label": "Backend blocked state disables registration: registered"
+        },
+        {
+            "passed": true,
+            "label": "Backend blocked state disables registration: full"
+        },
+        {
+            "passed": true,
+            "label": "Backend blocked state disables registration: ineligible"
+        },
+        {
+            "passed": true,
+            "label": "Backend blocked state disables registration: pending_other"
+        },
+        {
+            "passed": true,
+            "label": "Backend blocked state disables registration: lecturer_full"
+        },
+        {
+            "passed": true,
+            "label": "Backend blocked state disables registration: closed"
+        },
+        {
+            "passed": true,
+            "label": "Backend blocked state disables registration: before"
+        },
+        {
+            "passed": true,
+            "label": "Backend blocked state disables registration: paused"
+        },
+        {
+            "passed": true,
+            "label": "Backend blocked state disables registration: unconfigured"
+        },
+        {
+            "passed": true,
+            "label": "Backend blocked state disables registration: unavailable"
+        },
+        {
+            "passed": true,
+            "label": "Follow restriction is enforced in view"
+        },
+        {
+            "passed": true,
+            "label": "Existing saved item can still be removed under restriction"
+        },
+        {
+            "passed": true,
+            "label": "Delete only rejected registration: cho_duyet"
+        },
+        {
+            "passed": true,
+            "label": "Delete only rejected registration: da_duyet"
+        },
+        {
+            "passed": true,
+            "label": "Delete only rejected registration: tu_choi"
+        },
+        {
+            "passed": true,
+            "label": "AC3 anatomy state before"
+        },
+        {
+            "passed": true,
+            "label": "AC3 anatomy state open"
+        },
+        {
+            "passed": true,
+            "label": "AC3 anatomy state closed"
+        },
+        {
+            "passed": true,
+            "label": "AC3 anatomy state paused"
+        },
+        {
+            "passed": true,
+            "label": "AC3 anatomy state unconfigured"
+        }
+    ]
+}

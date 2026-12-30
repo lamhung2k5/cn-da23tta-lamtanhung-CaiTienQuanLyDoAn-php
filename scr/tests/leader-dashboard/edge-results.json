@@ -1,0 +1,6 @@
+{
+  "passed": true,
+  "checks": 6,
+  "errors": [],
+  "expectedHttpErrors": 409
+}

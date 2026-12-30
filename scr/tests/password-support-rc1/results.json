@@ -1,0 +1,6 @@
+{
+    "passed": true,
+    "checks": 46,
+    "failures": [],
+    "method": "Read-only configured contacts, synthetic PHP View tests, URI validation and protected source hashes"
+}

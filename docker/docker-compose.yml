@@ -1,0 +1,58 @@
+# Chạy từ thư mục gốc của repo:  docker compose -f docker/docker-compose.yml up -d --build
+# Mật khẩu dưới đây chỉ dùng cho môi trường chạy thử trên máy cá nhân.
+name: qldt-doan
+services:
+  db:
+    image: mariadb:10.11
+    restart: unless-stopped
+    environment:
+      MARIADB_ROOT_PASSWORD: ${DB_ROOT_PASSWORD:-root_local_only}
+      MARIADB_DATABASE: qldt_database
+      MARIADB_USER: qldt_app
+      MARIADB_PASSWORD: ${DB_PASSWORD:-qldt_local_only}
+    command: ["--lower-case-table-names=1", "--character-set-server=utf8mb4", "--collation-server=utf8mb4_unicode_ci"]
+    volumes:
+      - db_data:/var/lib/mysql
+      # Tự nạp cấu trúc và dữ liệu thử ở lần khởi tạo đầu tiên
+      - ../scr/database/schema.sql:/docker-entrypoint-initdb.d/01_schema.sql:ro
+      - ../scr/database/seed.sql:/docker-entrypoint-initdb.d/02_seed.sql:ro
+      - ../setup/du_lieu_thu.sql:/docker-entrypoint-initdb.d/03_du_lieu_thu.sql:ro
+    healthcheck:
+      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
+      interval: 5s
+      timeout: 5s
+      retries: 40
+  web:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:${WEB_PORT:-8080}:80"
+    environment:
+      DB_HOST: db
+      DB_PORT: 3306
+      DB_NAME: qldt_database
+      DB_USER: qldt_app
+      DB_PASSWORD: ${DB_PASSWORD:-qldt_local_only}
+      APP_BASE_PATH: /
+    volumes:
+      - ../scr:/var/www/html
+      - vendor_data:/var/www/html/vendor
+    depends_on:
+      db:
+        condition: service_healthy
+  phpmyadmin:
+    image: phpmyadmin:5
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:${PMA_PORT:-8081}:80"
+    environment:
+      PMA_HOST: db
+      PMA_PORT: 3306
+    depends_on:
+      db:
+        condition: service_healthy
+volumes:
+  db_data:
+  vendor_data:

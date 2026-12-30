@@ -1,0 +1,8 @@
+<?php
+if(PHP_SAPI!=='cli')exit(1);require dirname(__DIR__,2).'/bootstrap.php';if(DB_HOST!=='qldt-leader-db-test'||DB_NAME!=='qldt_leader_test')throw new RuntimeException('Wrong DB');$db=Database::getInstance()->getConnection();$op=$argv[1]??'state';
+if($op==='fail-notification'){$db->exec("CREATE TRIGGER leader_notification_failure BEFORE INSERT ON thong_bao FOR EACH ROW SIGNAL SQLSTATE '45000' SET MESSAGE_TEXT='Leader simulated notification failure'");exit;}
+if($op==='restore-notification'){$db->exec('DROP TRIGGER leader_notification_failure');exit;}
+if($op==='fail-read'){$db->exec('RENAME TABLE de_tai TO leader_unavailable');exit;}
+if($op==='restore-read'){$db->exec('RENAME TABLE leader_unavailable TO de_tai');exit;}
+foreach(json_decode(file_get_contents(__DIR__.'/protected-source.json'),true) as $file=>$hash)if(hash_file('sha256',dirname(__DIR__,2).'/'.$file)!==$hash)throw new RuntimeException('Protected source changed '.$file);foreach(json_decode(file_get_contents(__DIR__.'/protected-db.json'),true) as $table=>$hash)if(hash('sha256',json_encode($db->query('SELECT * FROM '.$table.' ORDER BY id')->fetchAll()))!==$hash)throw new RuntimeException('Protected DB changed '.$table);
+$topics=[];foreach($db->query('SELECT id,trang_thai,ly_do_tu_choi FROM de_tai ORDER BY id') as $row)$topics[$row['id']]=['state'=>$row['trang_thai'],'reason'=>$row['ly_do_tu_choi']];echo json_encode(['topics'=>$topics,'history'=>$db->query('SELECT de_tai_id,nguoi_duyet_id,trang_thai_cu,trang_thai_moi,ly_do FROM lich_su_duyet_de_tai ORDER BY id')->fetchAll(),'notifications'=>(int)$db->query('SELECT COUNT(*) FROM thong_bao')->fetchColumn(),'protected'=>true]);

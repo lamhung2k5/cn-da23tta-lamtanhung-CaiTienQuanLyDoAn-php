@@ -1,0 +1,2 @@
+<?php $messages=['empty'=>['Chưa có thông tin giảng viên','Hiện chưa có hồ sơ giảng viên được công khai.'],'filtered'=>['Không có giảng viên phù hợp','Không tìm thấy giảng viên thuộc chức vụ đã chọn.'],'error'=>['Chưa thể tải danh sách giảng viên','Vui lòng thử lại sau.']]; $message=$messages[$vm['kind']]; ?>
+<div class="lecturer-feedback"><h2><?= e($message[0]) ?></h2><p><?= e($message[1]) ?></p><?php if ($vm['kind']==='filtered'): ?><button class="lecturer-reset-filter" data-lecturer-reset-filter type="button">Hiển thị tất cả</button><?php endif; ?></div>

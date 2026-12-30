@@ -1,0 +1,46 @@
+:root {
+  --navy: #0c3277;
+  --decorative-accent: #0c3277;
+  --news-row-pressed: color-mix(in srgb, var(--tile) 94%, #000);
+  --blue: #2865b0;
+  --green: #8dc63f;
+  --lime: #d3e64a;
+  --canvas: #f1f4f8;
+  --surface: #fff;
+  --border: #dce3ec;
+  --ink: #182b43;
+  --muted: #526174;
+  --tile: #f1f5fa;
+  --soft: #e5edf8;
+  --action: #2865b0;
+  --selected: #0c3277;
+  --footer: #0c3277;
+  --gap: 24px;
+  --radius: 12px;
+  --detail: 200px;
+  --success: #24734b;
+  --warning: #92600a;
+  --shadow-sticky: 0 4px 12px rgba(12, 50, 119, 0.10), 0 1px 3px rgba(15, 23, 42, 0.06);
+}
+[data-theme="dark"] {
+  color-scheme: dark;
+  --canvas: #0f1724;
+  --surface: #192434;
+  --border: #304057;
+  --ink: #e8edf5;
+  --muted: #b9c7d9;
+  --tile: #0f1724;
+  --soft: #253a55;
+  --action: #a4c5f5;
+  --selected: #304d73;
+  --footer: #101e32;
+  --blue: #659de3;
+  --green: #a4d65e;
+  --success: #91d8aa;
+  --warning: #f1cd80;
+  --shadow-sticky: 0 4px 12px rgba(0, 0, 0, 0.32), 0 1px 3px rgba(0, 0, 0, 0.18);
+}
+
+/* Shared semantic feedback and accessible form-control neutrals. */
+:root{--danger:#b42318;--placeholder:#67768a;--control-border:#67768a}
+[data-theme="dark"]{--danger:#ffb4ab;--placeholder:#a1b0c5;--control-border:#8193ac}

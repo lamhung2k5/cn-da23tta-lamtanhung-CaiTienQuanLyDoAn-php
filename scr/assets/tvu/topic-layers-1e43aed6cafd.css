@@ -1,0 +1,8 @@
+/* Opt-in foundation; existing Header remains at its approved layer 10. */
+.topic-system {
+ --layer-topic-filter:2; --layer-contextual-backdrop:6; --layer-contextual-drawer:7;
+ --layer-contextual-toast:11; --contextual-scrim:rgb(0 0 0 / 35%);
+ --topic-category-blue:var(--action); --topic-category-green:var(--success);
+ /* Map the existing Basic UI Danger button into opt-in semantic tokens. */
+ --topic-danger-surface:#b42318; --topic-on-danger:#fff;
+}

@@ -1,0 +1,2 @@
+<?php use App\Core\View; ?>
+<div class="lecturer-contact-item" data-contact="<?= e($vm['kind']) ?>"><dt><?= View::render('lecturers/partials/icon',['icon'=>$vm['icon'],'size'=>$vm['size'] ?? 16]) ?><span><?= e($vm['label']) ?></span></dt><dd<?= $vm['kind']==='email'?' class="lecturer-email"':'' ?>><?php if (!empty($vm['href'])): ?><a href="<?= e($vm['href']) ?>"><?= e($vm['value']) ?></a><?php else: ?><span><?= e($vm['value']) ?></span><?php endif; ?></dd></div>

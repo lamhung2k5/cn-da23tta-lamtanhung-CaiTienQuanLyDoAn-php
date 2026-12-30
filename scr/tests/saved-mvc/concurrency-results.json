@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "concurrentDistinctSaves": 10,
+  "concurrentDuplicateRequests": 8,
+  "duplicateRows": 1,
+  "obsoleteSettingAbsent": true
+}

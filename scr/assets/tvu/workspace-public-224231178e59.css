@@ -1,0 +1,15 @@
+﻿/* Public composition keeps document scrolling; role pages retain their existing shell. */
+.authenticated-site #authenticated-shell{min-width:0;--ias-header-bottom:0px}
+.authenticated-site #ias-main{min-width:0;display:flex;flex-direction:column}
+.authenticated-site #ias-main>main{flex:1}
+.authenticated-site .portal-sidebar{position:fixed;top:var(--ias-header-bottom);bottom:0;max-height:calc(100dvh - var(--ias-header-bottom))}
+.authenticated-site .sidebar-overlay{position:fixed;top:var(--ias-header-bottom);bottom:0}
+html:has(.authenticated-site .portal-sidebar.is-open){overflow-y:hidden;scrollbar-gutter:stable}
+.authenticated-site .ias-nav-label{display:flex;align-items:center;gap:8px}
+.authenticated-site .ias-nav-text{overflow:hidden;text-overflow:ellipsis}
+.authenticated-site .ias-saved-count{margin-left:auto;font-size:12px;color:var(--muted)}
+.authenticated-site #ias-main>footer{flex:none}
+.authenticated-site .skip-link{position:fixed;left:12px;top:-80px;z-index:30}
+.authenticated-site .skip-link:focus{top:8px;background:var(--surface);padding:10px}
+.authenticated-site.auth-page{display:block;min-height:100dvh;height:auto;overflow:visible}
+.authenticated-site.auth-page .auth-main{padding:32px 20px;min-height:calc(100dvh - var(--ias-header-height) - 80px)}

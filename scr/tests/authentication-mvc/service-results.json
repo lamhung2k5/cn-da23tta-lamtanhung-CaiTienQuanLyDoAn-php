@@ -1,0 +1,6 @@
+{
+    "passed": true,
+    "checks": 60,
+    "failures": [],
+    "method": "Hermetic service test with synthetic auth function doubles; no production credentials, DB or throttle touched"
+}

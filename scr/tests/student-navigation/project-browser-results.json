@@ -1,0 +1,2056 @@
+{
+  "passed": true,
+  "checks": 170,
+  "results": [
+    {
+      "passed": true,
+      "label": "Topic route false/1440/light/index.php",
+      "data": {
+        "topic": "http://127.0.0.1:8082/danh_sach_de_tai_cong_khai.php",
+        "topicLabel": "Tra cứu đề tài",
+        "calendar": "Kế hoạch",
+        "forms": [
+          {
+            "label": "Giảng viên",
+            "target": "",
+            "rel": ""
+          },
+          {
+            "label": "Sinh viên",
+            "target": "",
+            "rel": ""
+          }
+        ],
+        "resultsTarget": "",
+        "resultsRel": "",
+        "account": false,
+        "iframes": 0,
+        "headers": 1,
+        "overflow": null,
+        "current": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Calendar label false/1440/light/index.php"
+    },
+    {
+      "passed": true,
+      "label": "Appropriate form links false/1440/light/index.php"
+    },
+    {
+      "passed": true,
+      "label": "Header/session/geometry false/1440/light/index.php",
+      "data": {
+        "topic": "http://127.0.0.1:8082/danh_sach_de_tai_cong_khai.php",
+        "topicLabel": "Tra cứu đề tài",
+        "calendar": "Kế hoạch",
+        "forms": [
+          {
+            "label": "Giảng viên",
+            "target": "",
+            "rel": ""
+          },
+          {
+            "label": "Sinh viên",
+            "target": "",
+            "rel": ""
+          }
+        ],
+        "resultsTarget": "",
+        "resultsRel": "",
+        "account": false,
+        "iframes": 0,
+        "headers": 1,
+        "overflow": null,
+        "current": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Results new tab false/1440/light/index.php"
+    },
+    {
+      "passed": true,
+      "label": "Quick Services contextual route false/1440/light/index.php",
+      "data": {
+        "href": "http://127.0.0.1:8082/danh_sach_de_tai_cong_khai.php",
+        "label": "Danh sách đề tài",
+        "schedules": [
+          {
+            "type": "co_so_nganh",
+            "url": "http://127.0.0.1:8082/auth/login.php?context=co_so_nganh"
+          },
+          {
+            "type": "chuyen_nganh",
+            "url": "http://127.0.0.1:8082/auth/login.php?context=chuyen_nganh"
+          }
+        ],
+        "buttons": [
+          "http://127.0.0.1:8082/auth/login.php?context=co_so_nganh",
+          "http://127.0.0.1:8082/auth/login.php?context=chuyen_nganh"
+        ]
+      }
+    },
+    {
+      "passed": true,
+      "label": "Countdown both categories false/1440/light/index.php",
+      "data": [
+        {
+          "type": "co_so_nganh",
+          "url": "http://127.0.0.1:8082/auth/login.php?context=co_so_nganh"
+        },
+        {
+          "type": "chuyen_nganh",
+          "url": "http://127.0.0.1:8082/auth/login.php?context=chuyen_nganh"
+        }
+      ]
+    },
+    {
+      "passed": true,
+      "label": "Topic route false/1440/light/thong_bao_cong_khai.php",
+      "data": {
+        "topic": "http://127.0.0.1:8082/danh_sach_de_tai_cong_khai.php",
+        "topicLabel": "Tra cứu đề tài",
+        "calendar": "Kế hoạch",
+        "forms": [
+          {
+            "label": "Giảng viên",
+            "target": "",
+            "rel": ""
+          },
+          {
+            "label": "Sinh viên",
+            "target": "",
+            "rel": ""
+          }
+        ],
+        "resultsTarget": "",
+        "resultsRel": "",
+        "account": false,
+        "iframes": 0,
+        "headers": 1,
+        "overflow": null,
+        "current": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Calendar label false/1440/light/thong_bao_cong_khai.php"
+    },
+    {
+      "passed": true,
+      "label": "Appropriate form links false/1440/light/thong_bao_cong_khai.php"
+    },
+    {
+      "passed": true,
+      "label": "Header/session/geometry false/1440/light/thong_bao_cong_khai.php",
+      "data": {
+        "topic": "http://127.0.0.1:8082/danh_sach_de_tai_cong_khai.php",
+        "topicLabel": "Tra cứu đề tài",
+        "calendar": "Kế hoạch",
+        "forms": [
+          {
+            "label": "Giảng viên",
+            "target": "",
+            "rel": ""
+          },
+          {
+            "label": "Sinh viên",
+            "target": "",
+            "rel": ""
+          }
+        ],
+        "resultsTarget": "",
+        "resultsRel": "",
+        "account": false,
+        "iframes": 0,
+        "headers": 1,
+        "overflow": null,
+        "current": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Results new tab false/1440/light/thong_bao_cong_khai.php"
+    },
+    {
+      "passed": true,
+      "label": "Topic route false/1440/dark/index.php",
+      "data": {
+        "topic": "http://127.0.0.1:8082/danh_sach_de_tai_cong_khai.php",
+        "topicLabel": "Tra cứu đề tài",
+        "calendar": "Kế hoạch",
+        "forms": [
+          {
+            "label": "Giảng viên",
+            "target": "",
+            "rel": ""
+          },
+          {
+            "label": "Sinh viên",
+            "target": "",
+            "rel": ""
+          }
+        ],
+        "resultsTarget": "",
+        "resultsRel": "",
+        "account": false,
+        "iframes": 0,
+        "headers": 1,
+        "overflow": null,
+        "current": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Calendar label false/1440/dark/index.php"
+    },
+    {
+      "passed": true,
+      "label": "Appropriate form links false/1440/dark/index.php"
+    },
+    {
+      "passed": true,
+      "label": "Header/session/geometry false/1440/dark/index.php",
+      "data": {
+        "topic": "http://127.0.0.1:8082/danh_sach_de_tai_cong_khai.php",
+        "topicLabel": "Tra cứu đề tài",
+        "calendar": "Kế hoạch",
+        "forms": [
+          {
+            "label": "Giảng viên",
+            "target": "",
+            "rel": ""
+          },
+          {
+            "label": "Sinh viên",
+            "target": "",
+            "rel": ""
+          }
+        ],
+        "resultsTarget": "",
+        "resultsRel": "",
+        "account": false,
+        "iframes": 0,
+        "headers": 1,
+        "overflow": null,
+        "current": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Results new tab false/1440/dark/index.php"
+    },
+    {
+      "passed": true,
+      "label": "Quick Services contextual route false/1440/dark/index.php",
+      "data": {
+        "href": "http://127.0.0.1:8082/danh_sach_de_tai_cong_khai.php",
+        "label": "Danh sách đề tài",
+        "schedules": [
+          {
+            "type": "co_so_nganh",
+            "url": "http://127.0.0.1:8082/auth/login.php?context=co_so_nganh"
+          },
+          {
+            "type": "chuyen_nganh",
+            "url": "http://127.0.0.1:8082/auth/login.php?context=chuyen_nganh"
+          }
+        ],
+        "buttons": [
+          "http://127.0.0.1:8082/auth/login.php?context=co_so_nganh",
+          "http://127.0.0.1:8082/auth/login.php?context=chuyen_nganh"
+        ]
+      }
+    },
+    {
+      "passed": true,
+      "label": "Countdown both categories false/1440/dark/index.php",
+      "data": [
+        {
+          "type": "co_so_nganh",
+          "url": "http://127.0.0.1:8082/auth/login.php?context=co_so_nganh"
+        },
+        {
+          "type": "chuyen_nganh",
+          "url": "http://127.0.0.1:8082/auth/login.php?context=chuyen_nganh"
+        }
+      ]
+    },
+    {
+      "passed": true,
+      "label": "Topic route false/1440/dark/thong_bao_cong_khai.php",
+      "data": {
+        "topic": "http://127.0.0.1:8082/danh_sach_de_tai_cong_khai.php",
+        "topicLabel": "Tra cứu đề tài",
+        "calendar": "Kế hoạch",
+        "forms": [
+          {
+            "label": "Giảng viên",
+            "target": "",
+            "rel": ""
+          },
+          {
+            "label": "Sinh viên",
+            "target": "",
+            "rel": ""
+          }
+        ],
+        "resultsTarget": "",
+        "resultsRel": "",
+        "account": false,
+        "iframes": 0,
+        "headers": 1,
+        "overflow": null,
+        "current": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Calendar label false/1440/dark/thong_bao_cong_khai.php"
+    },
+    {
+      "passed": true,
+      "label": "Appropriate form links false/1440/dark/thong_bao_cong_khai.php"
+    },
+    {
+      "passed": true,
+      "label": "Header/session/geometry false/1440/dark/thong_bao_cong_khai.php",
+      "data": {
+        "topic": "http://127.0.0.1:8082/danh_sach_de_tai_cong_khai.php",
+        "topicLabel": "Tra cứu đề tài",
+        "calendar": "Kế hoạch",
+        "forms": [
+          {
+            "label": "Giảng viên",
+            "target": "",
+            "rel": ""
+          },
+          {
+            "label": "Sinh viên",
+            "target": "",
+            "rel": ""
+          }
+        ],
+        "resultsTarget": "",
+        "resultsRel": "",
+        "account": false,
+        "iframes": 0,
+        "headers": 1,
+        "overflow": null,
+        "current": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Results new tab false/1440/dark/thong_bao_cong_khai.php"
+    },
+    {
+      "passed": true,
+      "label": "Topic route false/390/light/index.php",
+      "data": {
+        "topic": "http://127.0.0.1:8082/danh_sach_de_tai_cong_khai.php",
+        "topicLabel": "Tra cứu đề tài",
+        "calendar": "Kế hoạch",
+        "forms": [
+          {
+            "label": "Giảng viên",
+            "target": "",
+            "rel": ""
+          },
+          {
+            "label": "Sinh viên",
+            "target": "",
+            "rel": ""
+          }
+        ],
+        "resultsTarget": "",
+        "resultsRel": "",
+        "account": false,
+        "iframes": 0,
+        "headers": 1,
+        "overflow": null,
+        "current": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Calendar label false/390/light/index.php"
+    },
+    {
+      "passed": true,
+      "label": "Appropriate form links false/390/light/index.php"
+    },
+    {
+      "passed": true,
+      "label": "Header/session/geometry false/390/light/index.php",
+      "data": {
+        "topic": "http://127.0.0.1:8082/danh_sach_de_tai_cong_khai.php",
+        "topicLabel": "Tra cứu đề tài",
+        "calendar": "Kế hoạch",
+        "forms": [
+          {
+            "label": "Giảng viên",
+            "target": "",
+            "rel": ""
+          },
+          {
+            "label": "Sinh viên",
+            "target": "",
+            "rel": ""
+          }
+        ],
+        "resultsTarget": "",
+        "resultsRel": "",
+        "account": false,
+        "iframes": 0,
+        "headers": 1,
+        "overflow": null,
+        "current": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Results new tab false/390/light/index.php"
+    },
+    {
+      "passed": true,
+      "label": "Quick Services contextual route false/390/light/index.php",
+      "data": {
+        "href": "http://127.0.0.1:8082/danh_sach_de_tai_cong_khai.php",
+        "label": "Danh sách đề tài",
+        "schedules": [
+          {
+            "type": "co_so_nganh",
+            "url": "http://127.0.0.1:8082/auth/login.php?context=co_so_nganh"
+          },
+          {
+            "type": "chuyen_nganh",
+            "url": "http://127.0.0.1:8082/auth/login.php?context=chuyen_nganh"
+          }
+        ],
+        "buttons": [
+          "http://127.0.0.1:8082/auth/login.php?context=co_so_nganh",
+          "http://127.0.0.1:8082/auth/login.php?context=chuyen_nganh"
+        ]
+      }
+    },
+    {
+      "passed": true,
+      "label": "Countdown both categories false/390/light/index.php",
+      "data": [
+        {
+          "type": "co_so_nganh",
+          "url": "http://127.0.0.1:8082/auth/login.php?context=co_so_nganh"
+        },
+        {
+          "type": "chuyen_nganh",
+          "url": "http://127.0.0.1:8082/auth/login.php?context=chuyen_nganh"
+        }
+      ]
+    },
+    {
+      "passed": true,
+      "label": "Topic route false/390/light/thong_bao_cong_khai.php",
+      "data": {
+        "topic": "http://127.0.0.1:8082/danh_sach_de_tai_cong_khai.php",
+        "topicLabel": "Tra cứu đề tài",
+        "calendar": "Kế hoạch",
+        "forms": [
+          {
+            "label": "Giảng viên",
+            "target": "",
+            "rel": ""
+          },
+          {
+            "label": "Sinh viên",
+            "target": "",
+            "rel": ""
+          }
+        ],
+        "resultsTarget": "",
+        "resultsRel": "",
+        "account": false,
+        "iframes": 0,
+        "headers": 1,
+        "overflow": null,
+        "current": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Calendar label false/390/light/thong_bao_cong_khai.php"
+    },
+    {
+      "passed": true,
+      "label": "Appropriate form links false/390/light/thong_bao_cong_khai.php"
+    },
+    {
+      "passed": true,
+      "label": "Header/session/geometry false/390/light/thong_bao_cong_khai.php",
+      "data": {
+        "topic": "http://127.0.0.1:8082/danh_sach_de_tai_cong_khai.php",
+        "topicLabel": "Tra cứu đề tài",
+        "calendar": "Kế hoạch",
+        "forms": [
+          {
+            "label": "Giảng viên",
+            "target": "",
+            "rel": ""
+          },
+          {
+            "label": "Sinh viên",
+            "target": "",
+            "rel": ""
+          }
+        ],
+        "resultsTarget": "",
+        "resultsRel": "",
+        "account": false,
+        "iframes": 0,
+        "headers": 1,
+        "overflow": null,
+        "current": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Results new tab false/390/light/thong_bao_cong_khai.php"
+    },
+    {
+      "passed": true,
+      "label": "Topic route false/390/dark/index.php",
+      "data": {
+        "topic": "http://127.0.0.1:8082/danh_sach_de_tai_cong_khai.php",
+        "topicLabel": "Tra cứu đề tài",
+        "calendar": "Kế hoạch",
+        "forms": [
+          {
+            "label": "Giảng viên",
+            "target": "",
+            "rel": ""
+          },
+          {
+            "label": "Sinh viên",
+            "target": "",
+            "rel": ""
+          }
+        ],
+        "resultsTarget": "",
+        "resultsRel": "",
+        "account": false,
+        "iframes": 0,
+        "headers": 1,
+        "overflow": null,
+        "current": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Calendar label false/390/dark/index.php"
+    },
+    {
+      "passed": true,
+      "label": "Appropriate form links false/390/dark/index.php"
+    },
+    {
+      "passed": true,
+      "label": "Header/session/geometry false/390/dark/index.php",
+      "data": {
+        "topic": "http://127.0.0.1:8082/danh_sach_de_tai_cong_khai.php",
+        "topicLabel": "Tra cứu đề tài",
+        "calendar": "Kế hoạch",
+        "forms": [
+          {
+            "label": "Giảng viên",
+            "target": "",
+            "rel": ""
+          },
+          {
+            "label": "Sinh viên",
+            "target": "",
+            "rel": ""
+          }
+        ],
+        "resultsTarget": "",
+        "resultsRel": "",
+        "account": false,
+        "iframes": 0,
+        "headers": 1,
+        "overflow": null,
+        "current": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Results new tab false/390/dark/index.php"
+    },
+    {
+      "passed": true,
+      "label": "Quick Services contextual route false/390/dark/index.php",
+      "data": {
+        "href": "http://127.0.0.1:8082/danh_sach_de_tai_cong_khai.php",
+        "label": "Danh sách đề tài",
+        "schedules": [
+          {
+            "type": "co_so_nganh",
+            "url": "http://127.0.0.1:8082/auth/login.php?context=co_so_nganh"
+          },
+          {
+            "type": "chuyen_nganh",
+            "url": "http://127.0.0.1:8082/auth/login.php?context=chuyen_nganh"
+          }
+        ],
+        "buttons": [
+          "http://127.0.0.1:8082/auth/login.php?context=co_so_nganh",
+          "http://127.0.0.1:8082/auth/login.php?context=chuyen_nganh"
+        ]
+      }
+    },
+    {
+      "passed": true,
+      "label": "Countdown both categories false/390/dark/index.php",
+      "data": [
+        {
+          "type": "co_so_nganh",
+          "url": "http://127.0.0.1:8082/auth/login.php?context=co_so_nganh"
+        },
+        {
+          "type": "chuyen_nganh",
+          "url": "http://127.0.0.1:8082/auth/login.php?context=chuyen_nganh"
+        }
+      ]
+    },
+    {
+      "passed": true,
+      "label": "Topic route false/390/dark/thong_bao_cong_khai.php",
+      "data": {
+        "topic": "http://127.0.0.1:8082/danh_sach_de_tai_cong_khai.php",
+        "topicLabel": "Tra cứu đề tài",
+        "calendar": "Kế hoạch",
+        "forms": [
+          {
+            "label": "Giảng viên",
+            "target": "",
+            "rel": ""
+          },
+          {
+            "label": "Sinh viên",
+            "target": "",
+            "rel": ""
+          }
+        ],
+        "resultsTarget": "",
+        "resultsRel": "",
+        "account": false,
+        "iframes": 0,
+        "headers": 1,
+        "overflow": null,
+        "current": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Calendar label false/390/dark/thong_bao_cong_khai.php"
+    },
+    {
+      "passed": true,
+      "label": "Appropriate form links false/390/dark/thong_bao_cong_khai.php"
+    },
+    {
+      "passed": true,
+      "label": "Header/session/geometry false/390/dark/thong_bao_cong_khai.php",
+      "data": {
+        "topic": "http://127.0.0.1:8082/danh_sach_de_tai_cong_khai.php",
+        "topicLabel": "Tra cứu đề tài",
+        "calendar": "Kế hoạch",
+        "forms": [
+          {
+            "label": "Giảng viên",
+            "target": "",
+            "rel": ""
+          },
+          {
+            "label": "Sinh viên",
+            "target": "",
+            "rel": ""
+          }
+        ],
+        "resultsTarget": "",
+        "resultsRel": "",
+        "account": false,
+        "iframes": 0,
+        "headers": 1,
+        "overflow": null,
+        "current": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Results new tab false/390/dark/thong_bao_cong_khai.php"
+    },
+    {
+      "passed": true,
+      "label": "Topic route true/1440/light/sinh_vien/dashboard.php",
+      "data": {
+        "topic": "http://127.0.0.1:8082/sinh_vien/danh_sach_de_tai.php",
+        "topicLabel": "Đề tài có thể đăng ký",
+        "calendar": "Lịch đăng ký",
+        "forms": [
+          {
+            "label": "Biểu mẫu sinh viên",
+            "target": "_blank",
+            "rel": "noopener noreferrer"
+          }
+        ],
+        "resultsTarget": "_blank",
+        "resultsRel": "noopener noreferrer",
+        "account": true,
+        "iframes": 0,
+        "headers": 1,
+        "overflow": false,
+        "current": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Calendar label true/1440/light/sinh_vien/dashboard.php"
+    },
+    {
+      "passed": true,
+      "label": "Appropriate form links true/1440/light/sinh_vien/dashboard.php"
+    },
+    {
+      "passed": true,
+      "label": "Header/session/geometry true/1440/light/sinh_vien/dashboard.php",
+      "data": {
+        "topic": "http://127.0.0.1:8082/sinh_vien/danh_sach_de_tai.php",
+        "topicLabel": "Đề tài có thể đăng ký",
+        "calendar": "Lịch đăng ký",
+        "forms": [
+          {
+            "label": "Biểu mẫu sinh viên",
+            "target": "_blank",
+            "rel": "noopener noreferrer"
+          }
+        ],
+        "resultsTarget": "_blank",
+        "resultsRel": "noopener noreferrer",
+        "account": true,
+        "iframes": 0,
+        "headers": 1,
+        "overflow": false,
+        "current": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Results new tab true/1440/light/sinh_vien/dashboard.php"
+    },
+    {
+      "passed": true,
+      "label": "Topic route true/1440/light/sinh_vien/danh_sach_de_tai.php",
+      "data": {
+        "topic": "http://127.0.0.1:8082/sinh_vien/danh_sach_de_tai.php",
+        "topicLabel": "Đề tài có thể đăng ký",
+        "calendar": "Lịch đăng ký",
+        "forms": [
+          {
+            "label": "Biểu mẫu sinh viên",
+            "target": "_blank",
+            "rel": "noopener noreferrer"
+          }
+        ],
+        "resultsTarget": "_blank",
+        "resultsRel": "noopener noreferrer",
+        "account": true,
+        "iframes": 0,
+        "headers": 1,
+        "overflow": false,
+        "current": true
+      }
+    },
+    {
+      "passed": true,
+      "label": "Calendar label true/1440/light/sinh_vien/danh_sach_de_tai.php"
+    },
+    {
+      "passed": true,
+      "label": "Appropriate form links true/1440/light/sinh_vien/danh_sach_de_tai.php"
+    },
+    {
+      "passed": true,
+      "label": "Header/session/geometry true/1440/light/sinh_vien/danh_sach_de_tai.php",
+      "data": {
+        "topic": "http://127.0.0.1:8082/sinh_vien/danh_sach_de_tai.php",
+        "topicLabel": "Đề tài có thể đăng ký",
+        "calendar": "Lịch đăng ký",
+        "forms": [
+          {
+            "label": "Biểu mẫu sinh viên",
+            "target": "_blank",
+            "rel": "noopener noreferrer"
+          }
+        ],
+        "resultsTarget": "_blank",
+        "resultsRel": "noopener noreferrer",
+        "account": true,
+        "iframes": 0,
+        "headers": 1,
+        "overflow": false,
+        "current": true
+      }
+    },
+    {
+      "passed": true,
+      "label": "Results new tab true/1440/light/sinh_vien/danh_sach_de_tai.php"
+    },
+    {
+      "passed": true,
+      "label": "Catalog active dropdown true/1440/light/sinh_vien/danh_sach_de_tai.php"
+    },
+    {
+      "passed": true,
+      "label": "Topic route true/1440/light/index.php?view=public",
+      "data": {
+        "topic": "http://127.0.0.1:8082/sinh_vien/danh_sach_de_tai.php",
+        "topicLabel": "Đề tài có thể đăng ký",
+        "calendar": "Lịch đăng ký",
+        "forms": [
+          {
+            "label": "Biểu mẫu sinh viên",
+            "target": "_blank",
+            "rel": "noopener noreferrer"
+          }
+        ],
+        "resultsTarget": "_blank",
+        "resultsRel": "noopener noreferrer",
+        "account": true,
+        "iframes": 0,
+        "headers": 1,
+        "overflow": null,
+        "current": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Calendar label true/1440/light/index.php?view=public"
+    },
+    {
+      "passed": true,
+      "label": "Appropriate form links true/1440/light/index.php?view=public"
+    },
+    {
+      "passed": true,
+      "label": "Header/session/geometry true/1440/light/index.php?view=public",
+      "data": {
+        "topic": "http://127.0.0.1:8082/sinh_vien/danh_sach_de_tai.php",
+        "topicLabel": "Đề tài có thể đăng ký",
+        "calendar": "Lịch đăng ký",
+        "forms": [
+          {
+            "label": "Biểu mẫu sinh viên",
+            "target": "_blank",
+            "rel": "noopener noreferrer"
+          }
+        ],
+        "resultsTarget": "_blank",
+        "resultsRel": "noopener noreferrer",
+        "account": true,
+        "iframes": 0,
+        "headers": 1,
+        "overflow": null,
+        "current": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Results new tab true/1440/light/index.php?view=public"
+    },
+    {
+      "passed": true,
+      "label": "Quick Services contextual route true/1440/light/index.php?view=public",
+      "data": {
+        "href": "http://127.0.0.1:8082/sinh_vien/danh_sach_de_tai.php",
+        "label": "Đề tài có thể đăng ký",
+        "schedules": [
+          {
+            "type": "co_so_nganh",
+            "url": "http://127.0.0.1:8082/sinh_vien/danh_sach_de_tai.php?loai=co_so_nganh"
+          },
+          {
+            "type": "chuyen_nganh",
+            "url": "http://127.0.0.1:8082/sinh_vien/danh_sach_de_tai.php?loai=chuyen_nganh"
+          }
+        ],
+        "buttons": [
+          "http://127.0.0.1:8082/sinh_vien/danh_sach_de_tai.php?loai=co_so_nganh",
+          "http://127.0.0.1:8082/sinh_vien/danh_sach_de_tai.php?loai=chuyen_nganh"
+        ]
+      }
+    },
+    {
+      "passed": true,
+      "label": "Countdown both categories true/1440/light/index.php?view=public",
+      "data": [
+        {
+          "type": "co_so_nganh",
+          "url": "http://127.0.0.1:8082/sinh_vien/danh_sach_de_tai.php?loai=co_so_nganh"
+        },
+        {
+          "type": "chuyen_nganh",
+          "url": "http://127.0.0.1:8082/sinh_vien/danh_sach_de_tai.php?loai=chuyen_nganh"
+        }
+      ]
+    },
+    {
+      "passed": true,
+      "label": "Calendar active section true/1440/light/index.php?view=public"
+    },
+    {
+      "passed": true,
+      "label": "Topic route true/1440/light/thong_bao_cong_khai.php",
+      "data": {
+        "topic": "http://127.0.0.1:8082/sinh_vien/danh_sach_de_tai.php",
+        "topicLabel": "Đề tài có thể đăng ký",
+        "calendar": "Lịch đăng ký",
+        "forms": [
+          {
+            "label": "Biểu mẫu sinh viên",
+            "target": "_blank",
+            "rel": "noopener noreferrer"
+          }
+        ],
+        "resultsTarget": "_blank",
+        "resultsRel": "noopener noreferrer",
+        "account": true,
+        "iframes": 0,
+        "headers": 1,
+        "overflow": null,
+        "current": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Calendar label true/1440/light/thong_bao_cong_khai.php"
+    },
+    {
+      "passed": true,
+      "label": "Appropriate form links true/1440/light/thong_bao_cong_khai.php"
+    },
+    {
+      "passed": true,
+      "label": "Header/session/geometry true/1440/light/thong_bao_cong_khai.php",
+      "data": {
+        "topic": "http://127.0.0.1:8082/sinh_vien/danh_sach_de_tai.php",
+        "topicLabel": "Đề tài có thể đăng ký",
+        "calendar": "Lịch đăng ký",
+        "forms": [
+          {
+            "label": "Biểu mẫu sinh viên",
+            "target": "_blank",
+            "rel": "noopener noreferrer"
+          }
+        ],
+        "resultsTarget": "_blank",
+        "resultsRel": "noopener noreferrer",
+        "account": true,
+        "iframes": 0,
+        "headers": 1,
+        "overflow": null,
+        "current": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Results new tab true/1440/light/thong_bao_cong_khai.php"
+    },
+    {
+      "passed": true,
+      "label": "Topic route true/1440/light/khoa_cntt.php",
+      "data": {
+        "topic": "http://127.0.0.1:8082/sinh_vien/danh_sach_de_tai.php",
+        "topicLabel": "Đề tài có thể đăng ký",
+        "calendar": "Lịch đăng ký",
+        "forms": [
+          {
+            "label": "Biểu mẫu sinh viên",
+            "target": "_blank",
+            "rel": "noopener noreferrer"
+          }
+        ],
+        "resultsTarget": "_blank",
+        "resultsRel": "noopener noreferrer",
+        "account": true,
+        "iframes": 0,
+        "headers": 1,
+        "overflow": null,
+        "current": true
+      }
+    },
+    {
+      "passed": true,
+      "label": "Calendar label true/1440/light/khoa_cntt.php"
+    },
+    {
+      "passed": true,
+      "label": "Appropriate form links true/1440/light/khoa_cntt.php"
+    },
+    {
+      "passed": true,
+      "label": "Header/session/geometry true/1440/light/khoa_cntt.php",
+      "data": {
+        "topic": "http://127.0.0.1:8082/sinh_vien/danh_sach_de_tai.php",
+        "topicLabel": "Đề tài có thể đăng ký",
+        "calendar": "Lịch đăng ký",
+        "forms": [
+          {
+            "label": "Biểu mẫu sinh viên",
+            "target": "_blank",
+            "rel": "noopener noreferrer"
+          }
+        ],
+        "resultsTarget": "_blank",
+        "resultsRel": "noopener noreferrer",
+        "account": true,
+        "iframes": 0,
+        "headers": 1,
+        "overflow": null,
+        "current": true
+      }
+    },
+    {
+      "passed": true,
+      "label": "Results new tab true/1440/light/khoa_cntt.php"
+    },
+    {
+      "passed": true,
+      "label": "Topic route true/1440/dark/sinh_vien/dashboard.php",
+      "data": {
+        "topic": "http://127.0.0.1:8082/sinh_vien/danh_sach_de_tai.php",
+        "topicLabel": "Đề tài có thể đăng ký",
+        "calendar": "Lịch đăng ký",
+        "forms": [
+          {
+            "label": "Biểu mẫu sinh viên",
+            "target": "_blank",
+            "rel": "noopener noreferrer"
+          }
+        ],
+        "resultsTarget": "_blank",
+        "resultsRel": "noopener noreferrer",
+        "account": true,
+        "iframes": 0,
+        "headers": 1,
+        "overflow": false,
+        "current": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Calendar label true/1440/dark/sinh_vien/dashboard.php"
+    },
+    {
+      "passed": true,
+      "label": "Appropriate form links true/1440/dark/sinh_vien/dashboard.php"
+    },
+    {
+      "passed": true,
+      "label": "Header/session/geometry true/1440/dark/sinh_vien/dashboard.php",
+      "data": {
+        "topic": "http://127.0.0.1:8082/sinh_vien/danh_sach_de_tai.php",
+        "topicLabel": "Đề tài có thể đăng ký",
+        "calendar": "Lịch đăng ký",
+        "forms": [
+          {
+            "label": "Biểu mẫu sinh viên",
+            "target": "_blank",
+            "rel": "noopener noreferrer"
+          }
+        ],
+        "resultsTarget": "_blank",
+        "resultsRel": "noopener noreferrer",
+        "account": true,
+        "iframes": 0,
+        "headers": 1,
+        "overflow": false,
+        "current": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Results new tab true/1440/dark/sinh_vien/dashboard.php"
+    },
+    {
+      "passed": true,
+      "label": "Topic route true/1440/dark/sinh_vien/danh_sach_de_tai.php",
+      "data": {
+        "topic": "http://127.0.0.1:8082/sinh_vien/danh_sach_de_tai.php",
+        "topicLabel": "Đề tài có thể đăng ký",
+        "calendar": "Lịch đăng ký",
+        "forms": [
+          {
+            "label": "Biểu mẫu sinh viên",
+            "target": "_blank",
+            "rel": "noopener noreferrer"
+          }
+        ],
+        "resultsTarget": "_blank",
+        "resultsRel": "noopener noreferrer",
+        "account": true,
+        "iframes": 0,
+        "headers": 1,
+        "overflow": false,
+        "current": true
+      }
+    },
+    {
+      "passed": true,
+      "label": "Calendar label true/1440/dark/sinh_vien/danh_sach_de_tai.php"
+    },
+    {
+      "passed": true,
+      "label": "Appropriate form links true/1440/dark/sinh_vien/danh_sach_de_tai.php"
+    },
+    {
+      "passed": true,
+      "label": "Header/session/geometry true/1440/dark/sinh_vien/danh_sach_de_tai.php",
+      "data": {
+        "topic": "http://127.0.0.1:8082/sinh_vien/danh_sach_de_tai.php",
+        "topicLabel": "Đề tài có thể đăng ký",
+        "calendar": "Lịch đăng ký",
+        "forms": [
+          {
+            "label": "Biểu mẫu sinh viên",
+            "target": "_blank",
+            "rel": "noopener noreferrer"
+          }
+        ],
+        "resultsTarget": "_blank",
+        "resultsRel": "noopener noreferrer",
+        "account": true,
+        "iframes": 0,
+        "headers": 1,
+        "overflow": false,
+        "current": true
+      }
+    },
+    {
+      "passed": true,
+      "label": "Results new tab true/1440/dark/sinh_vien/danh_sach_de_tai.php"
+    },
+    {
+      "passed": true,
+      "label": "Catalog active dropdown true/1440/dark/sinh_vien/danh_sach_de_tai.php"
+    },
+    {
+      "passed": true,
+      "label": "Topic route true/1440/dark/index.php?view=public",
+      "data": {
+        "topic": "http://127.0.0.1:8082/sinh_vien/danh_sach_de_tai.php",
+        "topicLabel": "Đề tài có thể đăng ký",
+        "calendar": "Lịch đăng ký",
+        "forms": [
+          {
+            "label": "Biểu mẫu sinh viên",
+            "target": "_blank",
+            "rel": "noopener noreferrer"
+          }
+        ],
+        "resultsTarget": "_blank",
+        "resultsRel": "noopener noreferrer",
+        "account": true,
+        "iframes": 0,
+        "headers": 1,
+        "overflow": null,
+        "current": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Calendar label true/1440/dark/index.php?view=public"
+    },
+    {
+      "passed": true,
+      "label": "Appropriate form links true/1440/dark/index.php?view=public"
+    },
+    {
+      "passed": true,
+      "label": "Header/session/geometry true/1440/dark/index.php?view=public",
+      "data": {
+        "topic": "http://127.0.0.1:8082/sinh_vien/danh_sach_de_tai.php",
+        "topicLabel": "Đề tài có thể đăng ký",
+        "calendar": "Lịch đăng ký",
+        "forms": [
+          {
+            "label": "Biểu mẫu sinh viên",
+            "target": "_blank",
+            "rel": "noopener noreferrer"
+          }
+        ],
+        "resultsTarget": "_blank",
+        "resultsRel": "noopener noreferrer",
+        "account": true,
+        "iframes": 0,
+        "headers": 1,
+        "overflow": null,
+        "current": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Results new tab true/1440/dark/index.php?view=public"
+    },
+    {
+      "passed": true,
+      "label": "Quick Services contextual route true/1440/dark/index.php?view=public",
+      "data": {
+        "href": "http://127.0.0.1:8082/sinh_vien/danh_sach_de_tai.php",
+        "label": "Đề tài có thể đăng ký",
+        "schedules": [
+          {
+            "type": "co_so_nganh",
+            "url": "http://127.0.0.1:8082/sinh_vien/danh_sach_de_tai.php?loai=co_so_nganh"
+          },
+          {
+            "type": "chuyen_nganh",
+            "url": "http://127.0.0.1:8082/sinh_vien/danh_sach_de_tai.php?loai=chuyen_nganh"
+          }
+        ],
+        "buttons": [
+          "http://127.0.0.1:8082/sinh_vien/danh_sach_de_tai.php?loai=co_so_nganh",
+          "http://127.0.0.1:8082/sinh_vien/danh_sach_de_tai.php?loai=chuyen_nganh"
+        ]
+      }
+    },
+    {
+      "passed": true,
+      "label": "Countdown both categories true/1440/dark/index.php?view=public",
+      "data": [
+        {
+          "type": "co_so_nganh",
+          "url": "http://127.0.0.1:8082/sinh_vien/danh_sach_de_tai.php?loai=co_so_nganh"
+        },
+        {
+          "type": "chuyen_nganh",
+          "url": "http://127.0.0.1:8082/sinh_vien/danh_sach_de_tai.php?loai=chuyen_nganh"
+        }
+      ]
+    },
+    {
+      "passed": true,
+      "label": "Calendar active section true/1440/dark/index.php?view=public"
+    },
+    {
+      "passed": true,
+      "label": "Topic route true/1440/dark/thong_bao_cong_khai.php",
+      "data": {
+        "topic": "http://127.0.0.1:8082/sinh_vien/danh_sach_de_tai.php",
+        "topicLabel": "Đề tài có thể đăng ký",
+        "calendar": "Lịch đăng ký",
+        "forms": [
+          {
+            "label": "Biểu mẫu sinh viên",
+            "target": "_blank",
+            "rel": "noopener noreferrer"
+          }
+        ],
+        "resultsTarget": "_blank",
+        "resultsRel": "noopener noreferrer",
+        "account": true,
+        "iframes": 0,
+        "headers": 1,
+        "overflow": null,
+        "current": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Calendar label true/1440/dark/thong_bao_cong_khai.php"
+    },
+    {
+      "passed": true,
+      "label": "Appropriate form links true/1440/dark/thong_bao_cong_khai.php"
+    },
+    {
+      "passed": true,
+      "label": "Header/session/geometry true/1440/dark/thong_bao_cong_khai.php",
+      "data": {
+        "topic": "http://127.0.0.1:8082/sinh_vien/danh_sach_de_tai.php",
+        "topicLabel": "Đề tài có thể đăng ký",
+        "calendar": "Lịch đăng ký",
+        "forms": [
+          {
+            "label": "Biểu mẫu sinh viên",
+            "target": "_blank",
+            "rel": "noopener noreferrer"
+          }
+        ],
+        "resultsTarget": "_blank",
+        "resultsRel": "noopener noreferrer",
+        "account": true,
+        "iframes": 0,
+        "headers": 1,
+        "overflow": null,
+        "current": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Results new tab true/1440/dark/thong_bao_cong_khai.php"
+    },
+    {
+      "passed": true,
+      "label": "Topic route true/1440/dark/khoa_cntt.php",
+      "data": {
+        "topic": "http://127.0.0.1:8082/sinh_vien/danh_sach_de_tai.php",
+        "topicLabel": "Đề tài có thể đăng ký",
+        "calendar": "Lịch đăng ký",
+        "forms": [
+          {
+            "label": "Biểu mẫu sinh viên",
+            "target": "_blank",
+            "rel": "noopener noreferrer"
+          }
+        ],
+        "resultsTarget": "_blank",
+        "resultsRel": "noopener noreferrer",
+        "account": true,
+        "iframes": 0,
+        "headers": 1,
+        "overflow": null,
+        "current": true
+      }
+    },
+    {
+      "passed": true,
+      "label": "Calendar label true/1440/dark/khoa_cntt.php"
+    },
+    {
+      "passed": true,
+      "label": "Appropriate form links true/1440/dark/khoa_cntt.php"
+    },
+    {
+      "passed": true,
+      "label": "Header/session/geometry true/1440/dark/khoa_cntt.php",
+      "data": {
+        "topic": "http://127.0.0.1:8082/sinh_vien/danh_sach_de_tai.php",
+        "topicLabel": "Đề tài có thể đăng ký",
+        "calendar": "Lịch đăng ký",
+        "forms": [
+          {
+            "label": "Biểu mẫu sinh viên",
+            "target": "_blank",
+            "rel": "noopener noreferrer"
+          }
+        ],
+        "resultsTarget": "_blank",
+        "resultsRel": "noopener noreferrer",
+        "account": true,
+        "iframes": 0,
+        "headers": 1,
+        "overflow": null,
+        "current": true
+      }
+    },
+    {
+      "passed": true,
+      "label": "Results new tab true/1440/dark/khoa_cntt.php"
+    },
+    {
+      "passed": true,
+      "label": "Topic route true/390/light/sinh_vien/dashboard.php",
+      "data": {
+        "topic": "http://127.0.0.1:8082/sinh_vien/danh_sach_de_tai.php",
+        "topicLabel": "Đề tài có thể đăng ký",
+        "calendar": "Lịch đăng ký",
+        "forms": [
+          {
+            "label": "Biểu mẫu sinh viên",
+            "target": "_blank",
+            "rel": "noopener noreferrer"
+          }
+        ],
+        "resultsTarget": "_blank",
+        "resultsRel": "noopener noreferrer",
+        "account": true,
+        "iframes": 0,
+        "headers": 1,
+        "overflow": false,
+        "current": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Calendar label true/390/light/sinh_vien/dashboard.php"
+    },
+    {
+      "passed": true,
+      "label": "Appropriate form links true/390/light/sinh_vien/dashboard.php"
+    },
+    {
+      "passed": true,
+      "label": "Header/session/geometry true/390/light/sinh_vien/dashboard.php",
+      "data": {
+        "topic": "http://127.0.0.1:8082/sinh_vien/danh_sach_de_tai.php",
+        "topicLabel": "Đề tài có thể đăng ký",
+        "calendar": "Lịch đăng ký",
+        "forms": [
+          {
+            "label": "Biểu mẫu sinh viên",
+            "target": "_blank",
+            "rel": "noopener noreferrer"
+          }
+        ],
+        "resultsTarget": "_blank",
+        "resultsRel": "noopener noreferrer",
+        "account": true,
+        "iframes": 0,
+        "headers": 1,
+        "overflow": false,
+        "current": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Results new tab true/390/light/sinh_vien/dashboard.php"
+    },
+    {
+      "passed": true,
+      "label": "Topic route true/390/light/sinh_vien/danh_sach_de_tai.php",
+      "data": {
+        "topic": "http://127.0.0.1:8082/sinh_vien/danh_sach_de_tai.php",
+        "topicLabel": "Đề tài có thể đăng ký",
+        "calendar": "Lịch đăng ký",
+        "forms": [
+          {
+            "label": "Biểu mẫu sinh viên",
+            "target": "_blank",
+            "rel": "noopener noreferrer"
+          }
+        ],
+        "resultsTarget": "_blank",
+        "resultsRel": "noopener noreferrer",
+        "account": true,
+        "iframes": 0,
+        "headers": 1,
+        "overflow": false,
+        "current": true
+      }
+    },
+    {
+      "passed": true,
+      "label": "Calendar label true/390/light/sinh_vien/danh_sach_de_tai.php"
+    },
+    {
+      "passed": true,
+      "label": "Appropriate form links true/390/light/sinh_vien/danh_sach_de_tai.php"
+    },
+    {
+      "passed": true,
+      "label": "Header/session/geometry true/390/light/sinh_vien/danh_sach_de_tai.php",
+      "data": {
+        "topic": "http://127.0.0.1:8082/sinh_vien/danh_sach_de_tai.php",
+        "topicLabel": "Đề tài có thể đăng ký",
+        "calendar": "Lịch đăng ký",
+        "forms": [
+          {
+            "label": "Biểu mẫu sinh viên",
+            "target": "_blank",
+            "rel": "noopener noreferrer"
+          }
+        ],
+        "resultsTarget": "_blank",
+        "resultsRel": "noopener noreferrer",
+        "account": true,
+        "iframes": 0,
+        "headers": 1,
+        "overflow": false,
+        "current": true
+      }
+    },
+    {
+      "passed": true,
+      "label": "Results new tab true/390/light/sinh_vien/danh_sach_de_tai.php"
+    },
+    {
+      "passed": true,
+      "label": "Catalog active dropdown true/390/light/sinh_vien/danh_sach_de_tai.php"
+    },
+    {
+      "passed": true,
+      "label": "Topic route true/390/light/index.php?view=public",
+      "data": {
+        "topic": "http://127.0.0.1:8082/sinh_vien/danh_sach_de_tai.php",
+        "topicLabel": "Đề tài có thể đăng ký",
+        "calendar": "Lịch đăng ký",
+        "forms": [
+          {
+            "label": "Biểu mẫu sinh viên",
+            "target": "_blank",
+            "rel": "noopener noreferrer"
+          }
+        ],
+        "resultsTarget": "_blank",
+        "resultsRel": "noopener noreferrer",
+        "account": true,
+        "iframes": 0,
+        "headers": 1,
+        "overflow": null,
+        "current": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Calendar label true/390/light/index.php?view=public"
+    },
+    {
+      "passed": true,
+      "label": "Appropriate form links true/390/light/index.php?view=public"
+    },
+    {
+      "passed": true,
+      "label": "Header/session/geometry true/390/light/index.php?view=public",
+      "data": {
+        "topic": "http://127.0.0.1:8082/sinh_vien/danh_sach_de_tai.php",
+        "topicLabel": "Đề tài có thể đăng ký",
+        "calendar": "Lịch đăng ký",
+        "forms": [
+          {
+            "label": "Biểu mẫu sinh viên",
+            "target": "_blank",
+            "rel": "noopener noreferrer"
+          }
+        ],
+        "resultsTarget": "_blank",
+        "resultsRel": "noopener noreferrer",
+        "account": true,
+        "iframes": 0,
+        "headers": 1,
+        "overflow": null,
+        "current": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Results new tab true/390/light/index.php?view=public"
+    },
+    {
+      "passed": true,
+      "label": "Quick Services contextual route true/390/light/index.php?view=public",
+      "data": {
+        "href": "http://127.0.0.1:8082/sinh_vien/danh_sach_de_tai.php",
+        "label": "Đề tài có thể đăng ký",
+        "schedules": [
+          {
+            "type": "co_so_nganh",
+            "url": "http://127.0.0.1:8082/sinh_vien/danh_sach_de_tai.php?loai=co_so_nganh"
+          },
+          {
+            "type": "chuyen_nganh",
+            "url": "http://127.0.0.1:8082/sinh_vien/danh_sach_de_tai.php?loai=chuyen_nganh"
+          }
+        ],
+        "buttons": [
+          "http://127.0.0.1:8082/sinh_vien/danh_sach_de_tai.php?loai=co_so_nganh",
+          "http://127.0.0.1:8082/sinh_vien/danh_sach_de_tai.php?loai=chuyen_nganh"
+        ]
+      }
+    },
+    {
+      "passed": true,
+      "label": "Countdown both categories true/390/light/index.php?view=public",
+      "data": [
+        {
+          "type": "co_so_nganh",
+          "url": "http://127.0.0.1:8082/sinh_vien/danh_sach_de_tai.php?loai=co_so_nganh"
+        },
+        {
+          "type": "chuyen_nganh",
+          "url": "http://127.0.0.1:8082/sinh_vien/danh_sach_de_tai.php?loai=chuyen_nganh"
+        }
+      ]
+    },
+    {
+      "passed": true,
+      "label": "Calendar active section true/390/light/index.php?view=public"
+    },
+    {
+      "passed": true,
+      "label": "Topic route true/390/light/thong_bao_cong_khai.php",
+      "data": {
+        "topic": "http://127.0.0.1:8082/sinh_vien/danh_sach_de_tai.php",
+        "topicLabel": "Đề tài có thể đăng ký",
+        "calendar": "Lịch đăng ký",
+        "forms": [
+          {
+            "label": "Biểu mẫu sinh viên",
+            "target": "_blank",
+            "rel": "noopener noreferrer"
+          }
+        ],
+        "resultsTarget": "_blank",
+        "resultsRel": "noopener noreferrer",
+        "account": true,
+        "iframes": 0,
+        "headers": 1,
+        "overflow": null,
+        "current": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Calendar label true/390/light/thong_bao_cong_khai.php"
+    },
+    {
+      "passed": true,
+      "label": "Appropriate form links true/390/light/thong_bao_cong_khai.php"
+    },
+    {
+      "passed": true,
+      "label": "Header/session/geometry true/390/light/thong_bao_cong_khai.php",
+      "data": {
+        "topic": "http://127.0.0.1:8082/sinh_vien/danh_sach_de_tai.php",
+        "topicLabel": "Đề tài có thể đăng ký",
+        "calendar": "Lịch đăng ký",
+        "forms": [
+          {
+            "label": "Biểu mẫu sinh viên",
+            "target": "_blank",
+            "rel": "noopener noreferrer"
+          }
+        ],
+        "resultsTarget": "_blank",
+        "resultsRel": "noopener noreferrer",
+        "account": true,
+        "iframes": 0,
+        "headers": 1,
+        "overflow": null,
+        "current": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Results new tab true/390/light/thong_bao_cong_khai.php"
+    },
+    {
+      "passed": true,
+      "label": "Topic route true/390/light/khoa_cntt.php",
+      "data": {
+        "topic": "http://127.0.0.1:8082/sinh_vien/danh_sach_de_tai.php",
+        "topicLabel": "Đề tài có thể đăng ký",
+        "calendar": "Lịch đăng ký",
+        "forms": [
+          {
+            "label": "Biểu mẫu sinh viên",
+            "target": "_blank",
+            "rel": "noopener noreferrer"
+          }
+        ],
+        "resultsTarget": "_blank",
+        "resultsRel": "noopener noreferrer",
+        "account": true,
+        "iframes": 0,
+        "headers": 1,
+        "overflow": null,
+        "current": true
+      }
+    },
+    {
+      "passed": true,
+      "label": "Calendar label true/390/light/khoa_cntt.php"
+    },
+    {
+      "passed": true,
+      "label": "Appropriate form links true/390/light/khoa_cntt.php"
+    },
+    {
+      "passed": true,
+      "label": "Header/session/geometry true/390/light/khoa_cntt.php",
+      "data": {
+        "topic": "http://127.0.0.1:8082/sinh_vien/danh_sach_de_tai.php",
+        "topicLabel": "Đề tài có thể đăng ký",
+        "calendar": "Lịch đăng ký",
+        "forms": [
+          {
+            "label": "Biểu mẫu sinh viên",
+            "target": "_blank",
+            "rel": "noopener noreferrer"
+          }
+        ],
+        "resultsTarget": "_blank",
+        "resultsRel": "noopener noreferrer",
+        "account": true,
+        "iframes": 0,
+        "headers": 1,
+        "overflow": null,
+        "current": true
+      }
+    },
+    {
+      "passed": true,
+      "label": "Results new tab true/390/light/khoa_cntt.php"
+    },
+    {
+      "passed": true,
+      "label": "Topic route true/390/dark/sinh_vien/dashboard.php",
+      "data": {
+        "topic": "http://127.0.0.1:8082/sinh_vien/danh_sach_de_tai.php",
+        "topicLabel": "Đề tài có thể đăng ký",
+        "calendar": "Lịch đăng ký",
+        "forms": [
+          {
+            "label": "Biểu mẫu sinh viên",
+            "target": "_blank",
+            "rel": "noopener noreferrer"
+          }
+        ],
+        "resultsTarget": "_blank",
+        "resultsRel": "noopener noreferrer",
+        "account": true,
+        "iframes": 0,
+        "headers": 1,
+        "overflow": false,
+        "current": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Calendar label true/390/dark/sinh_vien/dashboard.php"
+    },
+    {
+      "passed": true,
+      "label": "Appropriate form links true/390/dark/sinh_vien/dashboard.php"
+    },
+    {
+      "passed": true,
+      "label": "Header/session/geometry true/390/dark/sinh_vien/dashboard.php",
+      "data": {
+        "topic": "http://127.0.0.1:8082/sinh_vien/danh_sach_de_tai.php",
+        "topicLabel": "Đề tài có thể đăng ký",
+        "calendar": "Lịch đăng ký",
+        "forms": [
+          {
+            "label": "Biểu mẫu sinh viên",
+            "target": "_blank",
+            "rel": "noopener noreferrer"
+          }
+        ],
+        "resultsTarget": "_blank",
+        "resultsRel": "noopener noreferrer",
+        "account": true,
+        "iframes": 0,
+        "headers": 1,
+        "overflow": false,
+        "current": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Results new tab true/390/dark/sinh_vien/dashboard.php"
+    },
+    {
+      "passed": true,
+      "label": "Topic route true/390/dark/sinh_vien/danh_sach_de_tai.php",
+      "data": {
+        "topic": "http://127.0.0.1:8082/sinh_vien/danh_sach_de_tai.php",
+        "topicLabel": "Đề tài có thể đăng ký",
+        "calendar": "Lịch đăng ký",
+        "forms": [
+          {
+            "label": "Biểu mẫu sinh viên",
+            "target": "_blank",
+            "rel": "noopener noreferrer"
+          }
+        ],
+        "resultsTarget": "_blank",
+        "resultsRel": "noopener noreferrer",
+        "account": true,
+        "iframes": 0,
+        "headers": 1,
+        "overflow": false,
+        "current": true
+      }
+    },
+    {
+      "passed": true,
+      "label": "Calendar label true/390/dark/sinh_vien/danh_sach_de_tai.php"
+    },
+    {
+      "passed": true,
+      "label": "Appropriate form links true/390/dark/sinh_vien/danh_sach_de_tai.php"
+    },
+    {
+      "passed": true,
+      "label": "Header/session/geometry true/390/dark/sinh_vien/danh_sach_de_tai.php",
+      "data": {
+        "topic": "http://127.0.0.1:8082/sinh_vien/danh_sach_de_tai.php",
+        "topicLabel": "Đề tài có thể đăng ký",
+        "calendar": "Lịch đăng ký",
+        "forms": [
+          {
+            "label": "Biểu mẫu sinh viên",
+            "target": "_blank",
+            "rel": "noopener noreferrer"
+          }
+        ],
+        "resultsTarget": "_blank",
+        "resultsRel": "noopener noreferrer",
+        "account": true,
+        "iframes": 0,
+        "headers": 1,
+        "overflow": false,
+        "current": true
+      }
+    },
+    {
+      "passed": true,
+      "label": "Results new tab true/390/dark/sinh_vien/danh_sach_de_tai.php"
+    },
+    {
+      "passed": true,
+      "label": "Catalog active dropdown true/390/dark/sinh_vien/danh_sach_de_tai.php"
+    },
+    {
+      "passed": true,
+      "label": "Topic route true/390/dark/index.php?view=public",
+      "data": {
+        "topic": "http://127.0.0.1:8082/sinh_vien/danh_sach_de_tai.php",
+        "topicLabel": "Đề tài có thể đăng ký",
+        "calendar": "Lịch đăng ký",
+        "forms": [
+          {
+            "label": "Biểu mẫu sinh viên",
+            "target": "_blank",
+            "rel": "noopener noreferrer"
+          }
+        ],
+        "resultsTarget": "_blank",
+        "resultsRel": "noopener noreferrer",
+        "account": true,
+        "iframes": 0,
+        "headers": 1,
+        "overflow": null,
+        "current": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Calendar label true/390/dark/index.php?view=public"
+    },
+    {
+      "passed": true,
+      "label": "Appropriate form links true/390/dark/index.php?view=public"
+    },
+    {
+      "passed": true,
+      "label": "Header/session/geometry true/390/dark/index.php?view=public",
+      "data": {
+        "topic": "http://127.0.0.1:8082/sinh_vien/danh_sach_de_tai.php",
+        "topicLabel": "Đề tài có thể đăng ký",
+        "calendar": "Lịch đăng ký",
+        "forms": [
+          {
+            "label": "Biểu mẫu sinh viên",
+            "target": "_blank",
+            "rel": "noopener noreferrer"
+          }
+        ],
+        "resultsTarget": "_blank",
+        "resultsRel": "noopener noreferrer",
+        "account": true,
+        "iframes": 0,
+        "headers": 1,
+        "overflow": null,
+        "current": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Results new tab true/390/dark/index.php?view=public"
+    },
+    {
+      "passed": true,
+      "label": "Quick Services contextual route true/390/dark/index.php?view=public",
+      "data": {
+        "href": "http://127.0.0.1:8082/sinh_vien/danh_sach_de_tai.php",
+        "label": "Đề tài có thể đăng ký",
+        "schedules": [
+          {
+            "type": "co_so_nganh",
+            "url": "http://127.0.0.1:8082/sinh_vien/danh_sach_de_tai.php?loai=co_so_nganh"
+          },
+          {
+            "type": "chuyen_nganh",
+            "url": "http://127.0.0.1:8082/sinh_vien/danh_sach_de_tai.php?loai=chuyen_nganh"
+          }
+        ],
+        "buttons": [
+          "http://127.0.0.1:8082/sinh_vien/danh_sach_de_tai.php?loai=co_so_nganh",
+          "http://127.0.0.1:8082/sinh_vien/danh_sach_de_tai.php?loai=chuyen_nganh"
+        ]
+      }
+    },
+    {
+      "passed": true,
+      "label": "Countdown both categories true/390/dark/index.php?view=public",
+      "data": [
+        {
+          "type": "co_so_nganh",
+          "url": "http://127.0.0.1:8082/sinh_vien/danh_sach_de_tai.php?loai=co_so_nganh"
+        },
+        {
+          "type": "chuyen_nganh",
+          "url": "http://127.0.0.1:8082/sinh_vien/danh_sach_de_tai.php?loai=chuyen_nganh"
+        }
+      ]
+    },
+    {
+      "passed": true,
+      "label": "Calendar active section true/390/dark/index.php?view=public"
+    },
+    {
+      "passed": true,
+      "label": "Topic route true/390/dark/thong_bao_cong_khai.php",
+      "data": {
+        "topic": "http://127.0.0.1:8082/sinh_vien/danh_sach_de_tai.php",
+        "topicLabel": "Đề tài có thể đăng ký",
+        "calendar": "Lịch đăng ký",
+        "forms": [
+          {
+            "label": "Biểu mẫu sinh viên",
+            "target": "_blank",
+            "rel": "noopener noreferrer"
+          }
+        ],
+        "resultsTarget": "_blank",
+        "resultsRel": "noopener noreferrer",
+        "account": true,
+        "iframes": 0,
+        "headers": 1,
+        "overflow": null,
+        "current": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Calendar label true/390/dark/thong_bao_cong_khai.php"
+    },
+    {
+      "passed": true,
+      "label": "Appropriate form links true/390/dark/thong_bao_cong_khai.php"
+    },
+    {
+      "passed": true,
+      "label": "Header/session/geometry true/390/dark/thong_bao_cong_khai.php",
+      "data": {
+        "topic": "http://127.0.0.1:8082/sinh_vien/danh_sach_de_tai.php",
+        "topicLabel": "Đề tài có thể đăng ký",
+        "calendar": "Lịch đăng ký",
+        "forms": [
+          {
+            "label": "Biểu mẫu sinh viên",
+            "target": "_blank",
+            "rel": "noopener noreferrer"
+          }
+        ],
+        "resultsTarget": "_blank",
+        "resultsRel": "noopener noreferrer",
+        "account": true,
+        "iframes": 0,
+        "headers": 1,
+        "overflow": null,
+        "current": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "Results new tab true/390/dark/thong_bao_cong_khai.php"
+    },
+    {
+      "passed": true,
+      "label": "Topic route true/390/dark/khoa_cntt.php",
+      "data": {
+        "topic": "http://127.0.0.1:8082/sinh_vien/danh_sach_de_tai.php",
+        "topicLabel": "Đề tài có thể đăng ký",
+        "calendar": "Lịch đăng ký",
+        "forms": [
+          {
+            "label": "Biểu mẫu sinh viên",
+            "target": "_blank",
+            "rel": "noopener noreferrer"
+          }
+        ],
+        "resultsTarget": "_blank",
+        "resultsRel": "noopener noreferrer",
+        "account": true,
+        "iframes": 0,
+        "headers": 1,
+        "overflow": null,
+        "current": true
+      }
+    },
+    {
+      "passed": true,
+      "label": "Calendar label true/390/dark/khoa_cntt.php"
+    },
+    {
+      "passed": true,
+      "label": "Appropriate form links true/390/dark/khoa_cntt.php"
+    },
+    {
+      "passed": true,
+      "label": "Header/session/geometry true/390/dark/khoa_cntt.php",
+      "data": {
+        "topic": "http://127.0.0.1:8082/sinh_vien/danh_sach_de_tai.php",
+        "topicLabel": "Đề tài có thể đăng ký",
+        "calendar": "Lịch đăng ký",
+        "forms": [
+          {
+            "label": "Biểu mẫu sinh viên",
+            "target": "_blank",
+            "rel": "noopener noreferrer"
+          }
+        ],
+        "resultsTarget": "_blank",
+        "resultsRel": "noopener noreferrer",
+        "account": true,
+        "iframes": 0,
+        "headers": 1,
+        "overflow": null,
+        "current": true
+      }
+    },
+    {
+      "passed": true,
+      "label": "Results new tab true/390/dark/khoa_cntt.php"
+    },
+    {
+      "passed": true,
+      "label": "Real registration CTA available co_so_nganh"
+    },
+    {
+      "passed": true,
+      "label": "Landing CTA enters matching student category co_so_nganh"
+    },
+    {
+      "passed": true,
+      "label": "Real registration CTA available chuyen_nganh"
+    },
+    {
+      "passed": true,
+      "label": "Landing CTA enters matching student category chuyen_nganh"
+    },
+    {
+      "passed": true,
+      "label": "No browser errors",
+      "data": []
+    },
+    {
+      "passed": true,
+      "label": "No failed resources",
+      "data": []
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+    "passed": true,
+    "checks": 91,
+    "failures": [],
+    "method": "Escaped PHP Views + read-only support settings + protected authentication helper hashes"
+}

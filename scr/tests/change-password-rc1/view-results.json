@@ -1,0 +1,13 @@
+{
+    "passed": false,
+    "checks": 60,
+    "failures": [
+        "No demo adapter\/business menu",
+        "No demo adapter\/business menu",
+        "No demo adapter\/business menu",
+        "No demo adapter\/business menu",
+        "No demo adapter\/business menu",
+        "No demo adapter\/business menu"
+    ],
+    "method": "Isolated PHP View rendering; session is synthetic and never authenticated to HTTP"
+}

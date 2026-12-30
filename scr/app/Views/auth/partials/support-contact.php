@@ -1,0 +1,2 @@
+<?php use App\Core\View; ?>
+<?php if ($vm['contacts']): ?><section class="support-contact-panel" aria-labelledby="support-contact-title"><h2 id="support-contact-title">Thông tin liên hệ hỗ trợ</h2><dl class="support-contact-grid<?= count($vm['contacts'])===1?' is-single':'' ?>"><?php foreach ($vm['contacts'] as $item) echo View::render('lecturers/partials/contact-item',$item); ?></dl></section><?php else: ?><p class="support-contact-empty" role="status">Thông tin liên hệ hỗ trợ hiện chưa được công bố.</p><?php endif; ?>

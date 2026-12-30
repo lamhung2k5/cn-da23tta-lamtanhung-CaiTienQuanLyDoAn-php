@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "checks": 58,
+  "printLimitation": "Edge CDP reports Printing is not available; print media CSS and explicit print handler verified, PDF file not generated",
+  "errors": [],
+  "failedRequests": []
+}

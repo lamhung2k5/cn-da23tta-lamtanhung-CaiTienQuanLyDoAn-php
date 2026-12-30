@@ -1,0 +1,17 @@
+﻿/* POST actions adapt the existing editorial notification item without changing public GET links. */
+.personal-notifications .pn-toolbar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.personal-notifications .topic-tabs{display:flex;gap:24px;flex-wrap:wrap}
+.personal-notifications .pn-tab{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:10px 0;border-bottom:3px solid transparent;color:var(--muted);text-decoration:none}
+.personal-notifications .pn-tab[aria-current=page]{border-color:var(--action);color:var(--action);font-weight:600}
+.personal-notifications form{margin:0}.personal-notifications .pn-count{color:var(--muted);font-size:14px;margin:20px 0 16px}
+.personal-notifications .pn-list{padding:0;overflow:hidden}
+.personal-notifications .pn-item-content{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;padding:24px 24px 12px}
+.personal-notifications .announcement-list-copy p{white-space:pre-line;overflow-wrap:anywhere}
+.personal-notifications .personal-notice h2{overflow-wrap:anywhere}
+.personal-notifications .personal-notice.is-unread{background:var(--soft);border-left:3px solid var(--action)}
+.personal-notifications .pn-item-actions{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:0 24px 20px;background:transparent;color:var(--ink);border:0}
+.personal-notifications .pn-status{font-size:13px;color:var(--muted)}.personal-notifications .pn-unread{font-weight:600;color:var(--action)}
+.personal-notifications button{font:inherit;cursor:pointer}.personal-notifications .pn-item-actions button{border:0;background:transparent;min-height:44px;padding:4px 0;color:var(--action)}
+.personal-notifications .pn-toolbar .topic-button{min-height:44px;padding:10px 16px}
+@media(max-width:650px){.personal-notifications .pn-item-content{grid-template-columns:minmax(0,1fr);gap:8px;padding:16px 16px 8px}.personal-notifications .pn-item-actions{padding:0 16px 12px}.personal-notifications .pn-toolbar{align-items:flex-start}.personal-notifications .pn-toolbar>form{width:100%}}
+.personal-notifications .pn-tone{display:inline-flex;vertical-align:middle;color:var(--action)}.personal-notifications .pn-tone[data-tone=success]{color:var(--success)}.personal-notifications .pn-tone[data-tone=warning]{color:var(--warning)}.personal-notifications .pn-tone[data-tone=danger]{color:var(--danger)}

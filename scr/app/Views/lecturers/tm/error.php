@@ -1,0 +1,1 @@
+<section class="tm-page-error" role="alert"><h1>Không thể mở Quản lý đề tài</h1><p><?= e($vm['message']) ?></p><a class="topic-button" href="<?= e($vm['backHref']) ?>">Quay lại</a><a class="topic-link" href="<?= e($vm['retryHref']) ?>">Thử lại</a></section>

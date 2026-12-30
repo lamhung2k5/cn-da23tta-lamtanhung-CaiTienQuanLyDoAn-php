@@ -1,0 +1,7 @@
+<?php
+$s=$vm['schedule'];$state=['before'=>'upcoming','closed'=>'ended','unconfigured'=>'missing'][$s['state']]??$s['state'];
+$start=$s['open']?strtotime($s['open']):false;$end=$s['close']?strtotime($s['close']):false;$valid=$start!==false&&$end!==false&&$end>=$start;
+$running=in_array($s['state'],['before','open'],true);$now=strtotime($vm['serverNow']);$remaining=$running&&$valid?max(0,($s['state']==='before'?$start:$end)-$now):0;
+$values=[intdiv($remaining,86400),intdiv($remaining,3600)%24,intdiv($remaining,60)%60,$remaining%60];$boundary=$s['state']==='before'?$s['open']:$s['close'];
+?>
+<section class="clock st-clock topic-academic" data-category="<?= e($s['category']) ?>" data-clock-state="<?= e($state) ?>" data-student-schedule="<?= e($s['category']) ?>" style="--track:var(--academic-solid-surface)" aria-label="<?= e($s['name']) ?>"><div class="clockhead"><strong><?= e($s['name']) ?></strong><span class="status <?= e($state) ?>"><?= e($s['label']) ?></span></div><div class="digits"><?php foreach($values as $i=>$value): ?><div class="digit"><b><?= $running||$s['state']==='closed'?e(str_pad((string)$value,2,'0',STR_PAD_LEFT)):'—' ?></b><small><?= ['Ngày','Giờ','Phút','Giây'][$i] ?></small></div><?php endforeach; ?></div><div class="clockfoot"><span><?= $s['state']==='before'?'Bắt đầu:':($valid?'Kết thúc:':'Thời gian:') ?></span><time <?= $valid?'datetime="'.e($boundary).'"':'' ?>><?= $valid?e(date('H:i d/m/Y',strtotime($boundary))):'—' ?></time></div></section>

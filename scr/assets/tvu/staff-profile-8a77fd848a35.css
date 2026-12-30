@@ -1,0 +1,2 @@
+/* Role fields share the student profile composition, identity and controls. */
+.staff-profile .sp-details dd{overflow-wrap:anywhere}.staff-profile-note{color:var(--muted);line-height:1.65}.staff-profile-message{margin-bottom:20px}.staff-profile-message[hidden]{display:none!important}.staff-profile [aria-busy=true]{cursor:progress}.staff-profile button:disabled{opacity:.6}.staff-profile .sp-details dl>div{min-width:0}

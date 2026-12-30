@@ -1,0 +1,18 @@
+<?php
+if(PHP_SAPI!=='cli')exit(1);require dirname(__DIR__,2).'/bootstrap.php';
+use App\ViewModels\PersonalNotificationViewModel as VM;use App\ViewModels\PaginationViewModel as Pager;use App\Core\View;
+$checks=0;function verify($ok,$label){global $checks;if(!$ok)throw new RuntimeException($label);$checks++;}
+foreach(['sinh_vien/de_tai_cua_toi.php','chi_tiet_thong_bao.php?id=12','sinh_vien/danh_sach_de_tai.php?search=some%20text','./profile.php',BASE_URL.'profile.php'] as $link)verify(VM::destination($link)!==null,'Safe destination');
+foreach([null,'','//external.test/x.php','https://external.test/x.php','javascript:alert(1)','../profile.php','%2e%2e/profile.php',"profile.php?x=%0d%0aHeader:x",'profile.php?x=%5c','/../profile.php'] as $link){verify(VM::destination($link)===null,'Unsafe destination rejected');}
+verify(VM::filters(['filter'=>['unread'],'page'=>['2']])===['filter'=>'all','page'=>1],'Malformed filters');verify(VM::filters(['filter'=>'unread','page'=>'-7'])===['filter'=>'unread','page'=>1],'Negative page');
+$pager=Pager::create(2,3,BASE_URL.'thong_bao.php?filter=unread');verify(str_contains($pager['previous'],'filter=unread&page=1')&&str_contains($pager['next'],'filter=unread&page=3'),'Paging keeps filter');verify(str_contains(Pager::create(2,3,BASE_URL.'thong_bao_cong_khai.php')['previous'],'?page=1'),'Public paging retained');
+$f=['filter'=>'unread','page'=>2];$row=['id'=>88,'tieu_de'=>'<script>private</script>','noi_dung'=>"First\nSecond <img src=x>",'loai'=>'warning','link'=>'profile.php','da_doc'=>0,'created_at'=>'2026-12-13 09:00:00'];
+foreach([0,1] as $read){$row['da_doc']=$read;$item=VM::item($row,$f);$h=View::render('partials/announcement-item',$item);verify(!str_contains($h,'<script>private')&&!str_contains($h,'<img src=x>'),'Escaped content');verify(substr_count($h,'name="csrf_token"')===1,'One CSRF in read form');verify(str_contains($h,'name="action" value="mark_read"'),'Read via POST');verify(str_contains($h,'name="filter" value="unread"')&&str_contains($h,'name="page" value="2"'),'Preserve context');}
+$row['link']=null;$h=View::render('partials/announcement-item',VM::item($row,$f));verify(!str_contains($h,'<form'),'Read item without destination has no mutation');
+$h=View::render('partials/announcement-item',['href'=>BASE_URL.'chi_tiet_thong_bao.php?id=1','title'=>'Public','summary'=>'Summary','datetime'=>'2026-12-13','date'=>'13/12/2026']);verify(str_contains($h,'<a href=')&&!str_contains($h,'<form')&&!str_contains($h,'personal-notice'),'Public component stays GET');
+$root=dirname(__DIR__,2);
+$source=file_get_contents($root.'/thong_bao.php');verify(str_contains($source,'PersonalNotificationController')&&!str_contains($source,'includes/header.php'),'All roles dispatch through MVC');
+verify(str_contains(file_get_contents($root.'/app/Services/PersonalNotificationService.php'),'ROLE_GIANG_VIEN')&&str_contains(file_get_contents($root.'/app/Services/PersonalNotificationService.php'),'ROLE_LANH_DAO'),'Three roles supported');
+verify(VM::mode(ROLE_LANH_DAO,ROLE_GIANG_VIEN)===ROLE_GIANG_VIEN,'Leader teaching context');verify(VM::mode(ROLE_GIANG_VIEN,ROLE_LANH_DAO)===ROLE_GIANG_VIEN,'Teacher cannot change role');verify(VM::mode(ROLE_SINH_VIEN,ROLE_LANH_DAO)==='','Student URLs retained');verify(str_contains(VM::url('unread',3,ROLE_GIANG_VIEN),'mode=giang_vien'),'Context URL');
+$baseline=json_decode(file_get_contents(dirname(__DIR__).'/saved-mvc/protected-source.json'),true);verify(hash_file('sha256',$root.'/models/ThongBaoModel.php')===$baseline['models/ThongBaoModel.php'],'Notification generation unchanged');
+file_put_contents(__DIR__.'/unit-results.json',json_encode(['passed'=>true,'checks'=>$checks],JSON_PRETTY_PRINT));echo "$checks notification checks passed\n";

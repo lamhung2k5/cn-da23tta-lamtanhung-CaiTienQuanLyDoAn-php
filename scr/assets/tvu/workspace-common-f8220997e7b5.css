@@ -1,0 +1,98 @@
+/* Rules every role needs (workspace layout, and public pages while signed in). Loaded before student-production.css. */
+.tvu-workspace-page .ias-content{padding:0}
+.student-dashboard .sd-profile-action a{display:flex;align-items:center;justify-content:flex-end;gap:6px;min-height:44px;color:var(--action);font-size:14px;text-decoration:none}.sd-actions form{margin:0}.sd-actions button{background:transparent;border:0}
+.student-flash{margin:16px 24px;padding:12px 16px;border:1px solid var(--border);border-left:4px solid var(--action);background:var(--surface);border-radius:8px;color:var(--ink)}
+#student-confirm .topic-button{min-height:44px;padding:8px 16px;border:1px solid var(--border);border-radius:8px;background:var(--surface);color:var(--ink)}#student-confirm .topic-primary{background:var(--action);color:var(--surface)}#student-confirm .topic-button:disabled{opacity:.6;cursor:wait}
+.tvu-workspace-page .topic-layer-host{z-index:var(--layer-contextual-backdrop)}.tvu-workspace-page .skip-link{position:fixed;left:12px;top:-80px;z-index:30}.tvu-workspace-page .skip-link:focus{top:8px;background:var(--surface);padding:10px}
+@media(max-width:650px){.student-flash{margin:12px 16px}}
+
+/* Public footer rules must not paint the Dashboard profile action slot. */
+.tvu-workspace-page .sd-profile-action{background:transparent;color:inherit;padding:16px 0 0;border:0}
+.tvu-workspace-page .ias-footer{background:var(--surface);color:var(--muted)}
+
+/* Content column shared by Student pages and the notification list of every role. */
+.student-my-topics-content{max-width:1200px;margin-inline:auto;padding:24px}
+@media(max-width:1100px){.student-my-topics-content{padding:20px}}
+@media(max-width:650px){.student-my-topics-content{padding:16px}}
+/* Section tabs stay under the header while the page scrolls. The bar is a sibling of the title band,
+   so it sticks for the whole page and not only while the title is on screen. */
+.tm-tabs-bar{position:sticky;top:var(--ias-header-height);z-index:4;min-width:0;padding:0 24px;background:var(--soft);border-bottom:1px solid var(--border)}
+.tvu-workspace-page .tm-title-band:has(+.tm-tabs-bar){padding-bottom:24px}
+.tvu-workspace-page .tm-tabs-bar>:is(.tm-academic-tabs,.settings-tabs,.topic-tabs){margin:0;border-bottom:0}
+.tvu-workspace-page #ias-shell:has(.tm-tabs-bar){scroll-padding-top:calc(var(--ias-header-height) + 64px)}
+.personal-notifications .tm-tabs-bar.pn-toolbar{margin:0;padding-block:0}.personal-notifications .pn-toolbar .topic-tabs{margin:0}.personal-notifications .pn-toolbar .pn-tab{min-height:52px}.personal-notifications .pn-toolbar form{margin:4px 0}
+@media(max-width:1000px){.tm-tabs-bar{padding:0 20px}}
+@media(max-width:650px){.tm-tabs-bar{padding:0 16px}}
+/* One primary colour on pages and in dialogs (dark theme keeps its own). */
+.tvu-workspace-page .topic-primary:not(:disabled):not(.tm-danger):not(.topic-danger):not([data-theme=dark] *){background:var(--navy);border-color:var(--navy);color:var(--surface)}
+.tvu-workspace-page .topic-primary:not(:disabled):not(.tm-danger):not(.topic-danger):not([data-theme=dark] *):hover{filter:brightness(1.15)}
+.tvu-workspace-page .export-actions .topic-button:disabled{background:var(--tile);border-color:var(--border);color:var(--muted)}
+/* Text boxes and selects share one visible border. Focus and error colours stay as they are. */
+.tvu-workspace-page :is(main,dialog,[role=dialog]) :is(input:not([type=checkbox]):not([type=radio]):not([type=file]),select,textarea,.tvu-combobox-trigger):not(:focus):not([aria-invalid=true]){border-color:var(--control-border)}
+/* Row actions look like the other buttons; the ones that lock or delete are outlined in red. */
+.tvu-workspace-page :is(.accounts-row-actions,.announcement-actions,.thesis-actions,.approved-view,.faculty-row-actions,.leader-review-row-actions) .topic-link{display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;min-height:36px;padding:6px 12px;border:1px solid var(--border);border-radius:8px;background:var(--surface);color:var(--action);font-size:14px;line-height:1.4;text-decoration:none;white-space:nowrap;cursor:pointer}
+.tvu-workspace-page :is(.accounts-row-actions,.announcement-actions,.thesis-actions,.approved-view,.faculty-row-actions,.leader-review-row-actions) .topic-link:hover:not(:disabled){background:var(--soft)}
+.tvu-workspace-page :is(.accounts-row-actions,.announcement-actions,.thesis-actions) .topic-link.is-danger{border-color:var(--danger);color:var(--danger)}
+.tvu-workspace-page :is(.accounts-row-actions,.announcement-actions,.thesis-actions){gap:8px}
+/* The confirm dialog styles its button by id, so the shared primary colour is repeated for it. */
+.tvu-workspace-page #student-confirm .topic-primary:not(:disabled):not(.tm-danger):not(.topic-danger):not([data-theme=dark] *){background:var(--navy);border-color:var(--navy);color:var(--surface)}
+/* On phones the stuck bar stays one row high and scrolls sideways, whatever grid a page used before. */
+@media(max-width:650px){.tvu-workspace-page #ias-shell .tm-tabs-bar>:is(.tm-academic-tabs,.settings-tabs){display:flex;gap:20px;overflow-x:auto}.tvu-workspace-page #ias-shell .tm-tabs-bar>:is(.tm-academic-tabs,.settings-tabs)>a{flex:none;min-height:52px;white-space:nowrap}}
+/* Wide enough for the longest menu name. */
+.tvu-workspace-page .ias-shell .portal-sidebar.is-open,.tvu-workspace-page .ias-shell .portal-body[data-sidebar-mode=mobile] .portal-sidebar{width:272px}
+/* Nhãn form đậm, nội dung người dùng nhập giữ nét thường. */
+.tvu-workspace-page label :is(input,select,textarea,.tvu-combobox-trigger){font-weight:400}
+/* Mọi trang dùng một kiểu tiêu đề: chữ 24px, cách trên và dưới 20px (trang công khai: production.css). */
+.tvu-workspace-page .ias-content :is(.article-title-band,.tm-title-band,.st-title-band){padding:20px 24px;--article-accent-gap:4px}
+.tvu-workspace-page .ias-content :is(.article-title-band,.tm-title-band,.st-title-band) h1{margin:0;font-size:24px;line-height:1.3}
+.tvu-workspace-page .ias-content :is(.article-title-band,.tm-title-band,.st-title-band) .article-accent{margin-top:4px}
+.tvu-workspace-page .ias-content :is(.article-title-band,.tm-title-band,.st-title-band) :is(.tm-title-row,.sd-title){min-height:40px}
+.tvu-workspace-page .ias-content :is(.article-title-band,.tm-title-band,.st-title-band) .tm-title-row{flex-direction:row;align-items:center;flex-wrap:wrap;gap:8px 16px}
+.tvu-workspace-page .ias-content .tm-title-band:has(.tm-academic-tabs,.topic-tabs){padding-bottom:0}
+.tvu-workspace-page .ias-content .tm-title-band:has(.tm-academic-tabs,.topic-tabs) .tm-title-row{margin-bottom:8px}
+.tvu-workspace-page .ias-content :is(.article-title-band,.tm-title-band,.st-title-band):has(+.tm-tabs-bar){padding-bottom:8px}
+@media(max-width:650px){.tvu-workspace-page .ias-content :is(.article-title-band,.tm-title-band,.st-title-band){padding:16px}}
+/* Một chiều cao cho nút và ô nhập (nút trong dòng bảng vẫn nhỏ hơn; màn hình cảm ứng giữ 44px). */
+.tvu-workspace-page #ias-shell .ias-content .topic-button{box-sizing:border-box;min-height:40px;padding-top:6px;padding-bottom:6px}
+.tvu-workspace-page #ias-shell .ias-content :not(.auth-card,.auth-field,.password-field) > :is(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=hidden]),select,.tvu-combobox-trigger){box-sizing:border-box;min-height:40px}
+@media(pointer:coarse){.tvu-workspace-page #ias-shell .ias-content .topic-button{min-height:44px}}
+/* Trạng thái trống: cùng một khung, chữ và khoảng cách. */
+.tvu-workspace-page #ias-shell .ias-content :is(.sd-empty,.tm-empty,.topic-empty){box-sizing:border-box;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;min-height:160px;padding:32px 16px;text-align:center;color:var(--muted)}
+.tvu-workspace-page #ias-shell .ias-content :is(.sd-empty,.tm-empty,.topic-empty) :is(h2,h3,p){margin:0;font-size:16px;font-weight:600;line-height:1.5;color:var(--ink)}
+.tvu-workspace-page #ias-shell .ias-content :is(.tm-empty,.topic-empty){border:1px solid var(--border);border-radius:12px;background:var(--surface)}
+.tvu-workspace-page #ias-shell .ias-content .admin-panel .tm-empty{border-width:1px 0 0;border-radius:0}
+.tvu-workspace-page #ias-shell .ias-content .tm-page-error{max-width:640px;margin:24px auto;padding:32px 24px;border:1px solid var(--border);border-radius:12px;background:var(--surface);text-align:center}
+.tvu-workspace-page #ias-shell .ias-content .tm-page-error h1{margin:0 0 8px;font-size:20px}
+.tvu-workspace-page #ias-shell .ias-content .tm-page-error .topic-link{margin-left:12px}
+/* Nội dung hồ sơ, thông báo, đề tài trải hết ngang để thẳng lề với tiêu đề. */
+.tvu-workspace-page #ias-shell .ias-content .student-my-topics-content,.tvu-workspace-page #ias-shell .ias-content .student-profile .sp-grid{max-width:none;margin-inline:0}
+
+/* Hộp xác nhận dùng chung cho mọi quyền. */
+#student-confirm .topic-confirm-heading{padding:16px 56px 16px 24px;font-size:18px;line-height:1.5}
+#student-confirm .confirm-close{position:absolute;top:10px;right:12px;width:40px;height:40px;border:0;border-radius:8px;background:transparent;color:var(--ink);font-size:26px;line-height:1;cursor:pointer}
+#student-confirm .confirm-close:hover{background:color-mix(in srgb,var(--action) 14%,transparent)}
+#student-confirm .topic-confirm-content{padding:20px 24px}
+#student-confirm .confirm-subject{display:grid;gap:4px;margin-top:12px;padding:12px 16px;border-left:3px solid var(--action);border-radius:8px;background:var(--tile);overflow-wrap:anywhere}
+#student-confirm .confirm-subject strong{font-size:15px;line-height:1.5}
+#student-confirm .confirm-subject span{color:var(--muted);font-size:13px}
+#student-confirm .confirm-note{margin-top:12px;color:var(--muted);font-size:13px}
+#student-confirm #workspace-confirm-reason-field{margin:16px 0 0;padding:0;border:0;box-shadow:none;max-width:none;background:transparent}
+#student-confirm #workspace-confirm-reason-field label{display:block;margin-bottom:8px;font-size:14px;font-weight:600}
+#student-confirm .topic-confirm-actions{padding:14px 24px;gap:12px}
+#student-confirm .topic-confirm-actions .topic-button{min-width:96px;cursor:pointer;transition:background-color .15s,border-color .15s,color .15s,transform .05s}
+#student-confirm .topic-confirm-actions #student-confirm-cancel:not(:disabled):hover{border-color:var(--action);background:var(--soft);color:var(--action)}
+#student-confirm .topic-confirm-actions #student-confirm-submit:not(:disabled):hover{background:var(--action)!important;border-color:var(--action)!important;filter:none!important}
+#student-confirm .topic-confirm-actions #student-confirm-submit.is-danger{background:var(--danger)!important;border-color:var(--danger)!important;color:var(--surface)!important}
+#student-confirm .topic-confirm-actions #student-confirm-submit.is-danger:not(:disabled):hover{background:color-mix(in srgb,var(--danger) 80%,#000)!important;border-color:color-mix(in srgb,var(--danger) 80%,#000)!important}
+#student-confirm .topic-confirm-actions .topic-button:not(:disabled):active{transform:translateY(1px)}
+#student-confirm :is(.topic-button,.confirm-close):focus-visible{outline:2px solid var(--action);outline-offset:2px}
+/* Hộp xác nhận theo màu hệ đào tạo, cùng màu với đầu ngăn chi tiết. Thao tác không hoàn tác vẫn đỏ. */
+#student-confirm[data-category=co_so_nganh]{--hat:#2865b0}
+#student-confirm[data-category=chuyen_nganh]{--hat:#24734b}
+#student-confirm[data-category] .topic-confirm-heading{background:var(--hat);color:#fff}
+#student-confirm[data-category] .confirm-close{color:#fff}
+#student-confirm[data-category] .confirm-close:hover{background:rgb(255 255 255 / 18%)}
+#student-confirm[data-category] .confirm-subject{border-left-color:var(--hat);background:color-mix(in srgb,var(--hat) 8%,var(--surface))}
+#student-confirm[data-category] .topic-confirm-actions #student-confirm-cancel:not(:disabled):hover{border-color:var(--hat);background:color-mix(in srgb,var(--hat) 8%,var(--surface));color:var(--ink)}
+#student-confirm[data-category] .topic-confirm-actions #student-confirm-submit:not(.is-danger){background:var(--hat)!important;border-color:var(--hat)!important;color:#fff!important}
+#student-confirm[data-category] .topic-confirm-actions #student-confirm-submit:not(.is-danger):not(:disabled):hover{background:color-mix(in srgb,var(--hat) 82%,#000)!important;border-color:color-mix(in srgb,var(--hat) 82%,#000)!important}

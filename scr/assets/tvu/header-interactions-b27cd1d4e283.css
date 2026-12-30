@@ -1,0 +1,130 @@
+/* Compact shared public/authenticated Header. Topbar and content are untouched. */
+@media(min-width:651px) {
+  header.navsurface > .wrap.nav {min-height:76px;gap:24px}
+  header.navsurface .brand img {width:48px;height:48px}
+  header.navsurface .brand {gap:10px}
+  header.navsurface .brand strong {font-size:17px}
+  header.navsurface .brand small {font-size:10.5px}
+  header.navsurface #nav {font-size:13px}
+  header.navsurface .login {font-size:13px;padding:8px 16px}
+}
+@media(min-width:1101px) {
+  header.navsurface #nav {gap:clamp(16px,1.5vw,24px)}
+}
+@media(min-width:1101px) and (max-width:1300px) {
+  header.navsurface > .wrap.nav {gap:16px}
+  header.navsurface .brand strong {font-size:16px}
+  header.navsurface #nav {gap:16px}
+}
+@media(min-width:1101px) and (max-width:1200px) {
+  header.navsurface > .wrap.nav,header.navsurface #nav {gap:12px}
+}
+@media(min-width:651px) and (max-width:1100px) {
+  header.navsurface > .wrap.nav {min-height:68px;gap:16px}
+  header.navsurface .brand img {width:44px;height:44px}
+  header.navsurface .brand strong {font-size:16px}
+}
+@media(max-width:650px) {
+  header.navsurface > .wrap.nav {min-height:60px}
+  #ias-header > .wrap.nav {padding-block:6px}
+}
+header.navsurface #nav > a,
+header.navsurface #nav > details > summary,
+header.navsurface #nav .dropdown > a {
+  background-color:transparent;
+  filter:none;
+  transition:color 180ms ease,text-decoration-color 180ms ease;
+}
+/* Hover markers share the active marker's bottom edge without changing layout. */
+header.navsurface #nav > a,
+header.navsurface #nav > details {position:relative}
+header.navsurface #nav > a::before,
+header.navsurface #nav > details::before {
+  content:"";
+  position:absolute;
+  left:0;
+  right:0;
+  bottom:0;
+  height:4px;
+  background:var(--action);
+  opacity:0;
+  pointer-events:none;
+  transition:opacity 180ms ease;
+}
+header.navsurface #nav > a:not(.active):not([aria-current="page"]):hover::before,
+header.navsurface #nav > details:not(:has(> summary.active)):has(> summary:hover)::before,
+header.navsurface #nav > details[open]:not(:has(> summary.active))::before {opacity:1}
+header.navsurface #nav > a,
+header.navsurface #nav > details > summary,
+header.navsurface #nav .header-nav-label > span:first-child {text-decoration:none}
+/* Submenu links retain text underlines; they are not on the Navbar's lower edge. */
+header.navsurface #nav .dropdown > a {
+  text-decoration-line:underline;
+  text-decoration-color:transparent;
+  text-decoration-thickness:2px;
+  text-underline-offset:6px;
+  transition:color 180ms ease,text-decoration-color 180ms ease;
+}
+header.navsurface #nav > a:hover,
+header.navsurface #nav > details > summary:hover,
+header.navsurface #nav > details[open] > summary,
+header.navsurface #nav .dropdown > a:hover {
+  background-color:transparent;
+  color:var(--action);
+  text-decoration-color:var(--action);
+  filter:none;
+}
+header.navsurface #nav .nav-chevron {color:inherit}
+/* Keep utility feedback neutral and preserve the A9/A7 account component. */
+header.navsurface :is(#theme,#menu,#ias-menu,.ias-notification-trigger) {
+  border-radius:8px;
+  filter:none;
+  transition:background-color 180ms ease,color 180ms ease;
+}
+header.navsurface :is(#theme,#menu,#ias-menu,.ias-notification-trigger):hover,
+header.navsurface :is(#menu,#ias-menu)[aria-expanded="true"] {
+  background-color:var(--tile);
+  filter:none;
+}
+/* A centered circular paint layer preserves even the smaller non-square mobile hitbox. */
+header.navsurface :is(#theme,.ias-notification-trigger) {
+  position:relative;
+  isolation:isolate;
+  border-radius:50%;
+}
+header.navsurface :is(#theme,.ias-notification-trigger):hover {
+  background-color:transparent;
+  color:var(--action);
+}
+header.navsurface :is(#theme,.ias-notification-trigger)::before {
+  content:"";
+  position:absolute;
+  inset:0;
+  margin:auto;
+  width:100%;
+  height:auto;
+  aspect-ratio:1;
+  max-height:100%;
+  border-radius:50%;
+  background-color:transparent;
+  pointer-events:none;
+  z-index:-1;
+  transition:background-color 180ms ease;
+}
+header.navsurface :is(#theme,.ias-notification-trigger):hover::before {background-color:var(--tile)}
+header.navsurface #nav :is(a,summary):focus-visible,
+header.navsurface :is(#theme,#menu,#ias-menu,.ias-notification-trigger):focus-visible {
+  outline:3px solid var(--action);
+  outline-offset:3px;
+}
+@media(prefers-reduced-motion:reduce) {
+  header.navsurface #nav > a,
+  header.navsurface #nav > details > summary,
+  header.navsurface #nav .dropdown > a,
+  header.navsurface #nav .nav-chevron,
+  header.navsurface #nav > a::before,
+  header.navsurface #nav > details::before,
+  header.navsurface #nav .header-nav-label > span:first-child,
+  header.navsurface :is(#theme,#menu,#ias-menu,.ias-notification-trigger),
+  header.navsurface :is(#theme,.ias-notification-trigger)::before {transition:none}
+}

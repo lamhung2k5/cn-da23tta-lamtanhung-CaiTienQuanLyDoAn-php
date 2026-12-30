@@ -1,0 +1,27 @@
+/* Academic classification is independent of institutional/semantic status colors. */
+.topic-system {
+ --academic-csn-medium-surface:#b9d4f4;--academic-csn-medium-foreground:#153f76;
+ --academic-cn-medium-surface:#bce2cc;--academic-cn-medium-foreground:#184f35;
+ --academic-csn-solid-surface:#2865b0;--academic-csn-solid-foreground:#fff;
+ --academic-cn-solid-surface:#24734b;--academic-cn-solid-foreground:#fff;
+ --academic-csn-active-foreground:#2865b0;--academic-cn-active-foreground:#24734b;
+ --academic-header-separator:rgb(255 255 255 / 40%);
+ --topic-neutral-tag-surface:#edf1f5;
+ --topic-drawer-shadow:-4px 0 16px rgb(15 23 42 / 8%);
+ --institutional-topic-title:var(--ink);
+}
+[data-theme=dark] .topic-system {
+ --topic-neutral-tag-surface:#253246;
+ --topic-drawer-shadow:-4px 0 16px rgb(0 0 0 / 24%);
+ --academic-csn-medium-surface:#31577e;--academic-csn-medium-foreground:#fff;
+ --academic-cn-medium-surface:#2c604c;--academic-cn-medium-foreground:#fff;
+ --academic-csn-active-foreground:#a4c5f5;--academic-cn-active-foreground:#91d8aa;
+}
+.topic-academic[data-category=co_so_nganh] {
+ --academic-medium-surface:var(--academic-csn-medium-surface);--academic-medium-foreground:var(--academic-csn-medium-foreground);
+ --academic-solid-surface:var(--academic-csn-solid-surface);--academic-solid-foreground:var(--academic-csn-solid-foreground);--academic-active-foreground:var(--academic-csn-active-foreground);
+}
+.topic-academic[data-category=chuyen_nganh] {
+ --academic-medium-surface:var(--academic-cn-medium-surface);--academic-medium-foreground:var(--academic-cn-medium-foreground);
+ --academic-solid-surface:var(--academic-cn-solid-surface);--academic-solid-foreground:var(--academic-cn-solid-foreground);--academic-active-foreground:var(--academic-cn-active-foreground);
+}

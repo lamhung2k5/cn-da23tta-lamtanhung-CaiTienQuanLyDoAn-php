@@ -1,0 +1,3 @@
+﻿email,ho_ten,mat_khau,ma_sinh_vien,lop
+rollback-first@example.test,Dòng thứ nhất,ImportFixture!234,OK_IMPORT_FIRST,CNTT26
+rollback-second@example.test,Dòng thứ hai,ImportFixture!234,FAIL_IMPORT_SECOND,CNTT26

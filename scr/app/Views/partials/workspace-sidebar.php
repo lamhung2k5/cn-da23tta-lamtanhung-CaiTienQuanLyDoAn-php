@@ -1,0 +1,11 @@
+<?php use App\ViewModels\StudentPortalViewModel as UI;$navigation=$vm['workspaceNavigation']; ?>
+<aside class="portal-sidebar" id="portal-sidebar" aria-label="<?= e('Điều hướng '.$navigation['label']) ?>"><div class="sidebar-mobile-heading"><span><?= e('Khu vực '.$navigation['label']) ?></span><button type="button" data-sidebar-close aria-label="Đóng điều hướng"><?= UI::icon('close') ?></button></div><nav aria-label="<?= e('Chức năng '.$navigation['label']) ?>">
+<?php $group=''; foreach($navigation['items'] as $item): $next=$item['group']??''; if($next!==$group): $group=$next; ?><div class="ias-nav-group" role="presentation"><?php if($next!=='-'): ?><span><?= e($next) ?></span><?php endif; ?></div><?php endif; ?><a href="<?= e($item['href']) ?>" data-sidebar-item="<?= e($item['id']) ?>" aria-label="<?= e($item['label']) ?>" title="<?= e($item['label']) ?>" <?= $item['current']?'aria-current="page"':'' ?>><?= UI::icon($item['icon']) ?><span class="ias-nav-label"><span class="ias-nav-text"><?= e($item['label']) ?></span><?php if($item['count']!==null): ?><span class="ias-saved-count" aria-hidden="true"><?= e($item['count']) ?></span><?php endif; ?></span></a><?php endforeach; ?>
+<?php // Điện thoại chỉ có một nút menu: liên kết chung của đầu trang nằm ở đây.
+$site=\App\ViewModels\SessionNavigationViewModel::site($vm);
+$siteLinks=array_merge([['label'=>'Trang chủ','href'=>$site['landingHref']],['label'=>'Thông báo chung','href'=>$site['announcementsHref']],['label'=>$site['calendarLabel'],'href'=>$site['calendarHref']]],
+    $site['student']?[['label'=>'Kế hoạch','href'=>$site['planHref']]]:[],$site['lookup'],
+    array_map(static fn($form)=>$site['student']?$form:['label'=>'Biểu mẫu '.mb_strtolower($form['label'])]+$form,$site['forms']));
+// Bỏ liên kết đã có sẵn trong các mục chức năng phía trên.
+$siteLinks=array_filter($siteLinks,static fn($link)=>!in_array($link['href'],array_column($navigation['items'],'href'),true)); ?>
+<div class="sidebar-site" role="group" aria-label="Trang chung"><div class="sidebar-site-heading">Trang chung</div><?php foreach($siteLinks as $link): ?><a href="<?= e($link['href']) ?>"<?= !empty($link['newTab'])?' target="_blank" rel="noopener noreferrer"':'' ?>><?= e($link['label']) ?></a><?php endforeach; ?></div></nav></aside>

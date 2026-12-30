@@ -1,0 +1,2 @@
+<?php if(PHP_SAPI!=='cli')exit(1);use App\ViewModels\StudentPortalViewModel as UI; ?>
+<section class="ld-stats" aria-label="Thống kê giảng viên"><?php foreach($vm['stats'] as $s): ?><div class="sd-surface ld-stat"><div class="ld-stat-heading"><?= UI::icon($s['icon']) ?><h2><?= e($s['label']) ?></h2></div><strong><?= e($s['value']) ?></strong><span><?= e($s['detail']) ?></span></div><?php endforeach; ?></section>

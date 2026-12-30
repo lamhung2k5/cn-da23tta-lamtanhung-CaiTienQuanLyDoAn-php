@@ -1,0 +1,42 @@
+/* Rules every role needs (workspace layout, and public pages while signed in). Loaded before student-production.css. */
+.tvu-workspace-page .ias-content{padding:0}
+.student-dashboard .sd-profile-action a{display:flex;align-items:center;justify-content:flex-end;gap:6px;min-height:44px;color:var(--action);font-size:14px;text-decoration:none}.sd-actions form{margin:0}.sd-actions button{background:transparent;border:0}
+.student-flash{margin:16px 24px;padding:12px 16px;border:1px solid var(--border);border-left:4px solid var(--action);background:var(--surface);border-radius:8px;color:var(--ink)}
+#student-confirm .topic-button{min-height:44px;padding:8px 16px;border:1px solid var(--border);border-radius:8px;background:var(--surface);color:var(--ink)}#student-confirm .topic-primary{background:var(--action);color:var(--surface)}#student-confirm .topic-button:disabled{opacity:.6;cursor:wait}
+.tvu-workspace-page .topic-layer-host{z-index:var(--layer-contextual-backdrop)}.tvu-workspace-page .skip-link{position:fixed;left:12px;top:-80px;z-index:30}.tvu-workspace-page .skip-link:focus{top:8px;background:var(--surface);padding:10px}
+@media(max-width:650px){.student-flash{margin:12px 16px}}
+
+/* Public footer rules must not paint the Dashboard profile action slot. */
+.tvu-workspace-page .sd-profile-action{background:transparent;color:inherit;padding:16px 0 0;border:0}
+.tvu-workspace-page .ias-footer{background:var(--surface);color:var(--muted)}
+
+/* Content column shared by Student pages and the notification list of every role. */
+.student-my-topics-content{max-width:1200px;margin-inline:auto;padding:24px}
+@media(max-width:1100px){.student-my-topics-content{padding:20px}}
+@media(max-width:650px){.student-my-topics-content{padding:16px}}
+/* Section tabs stay under the header while the page scrolls. The bar is a sibling of the title band,
+   so it sticks for the whole page and not only while the title is on screen. */
+.tm-tabs-bar{position:sticky;top:var(--ias-header-height);z-index:4;min-width:0;padding:0 24px;background:var(--soft);border-bottom:1px solid var(--border)}
+.tvu-workspace-page .tm-title-band:has(+.tm-tabs-bar){padding-bottom:24px}
+.tvu-workspace-page .tm-tabs-bar>:is(.tm-academic-tabs,.settings-tabs,.topic-tabs){margin:0;border-bottom:0}
+.tvu-workspace-page #ias-shell:has(.tm-tabs-bar){scroll-padding-top:calc(var(--ias-header-height) + 64px)}
+.personal-notifications .tm-tabs-bar.pn-toolbar{margin:0;padding-block:0}.personal-notifications .pn-toolbar .topic-tabs{margin:0}.personal-notifications .pn-toolbar .pn-tab{min-height:52px}.personal-notifications .pn-toolbar form{margin:4px 0}
+@media(max-width:1000px){.tm-tabs-bar{padding:0 20px}}
+@media(max-width:650px){.tm-tabs-bar{padding:0 16px}}
+/* One primary colour on pages and in dialogs (dark theme keeps its own). */
+.tvu-workspace-page .topic-primary:not(:disabled):not(.tm-danger):not(.topic-danger):not([data-theme=dark] *){background:var(--navy);border-color:var(--navy);color:var(--surface)}
+.tvu-workspace-page .topic-primary:not(:disabled):not(.tm-danger):not(.topic-danger):not([data-theme=dark] *):hover{filter:brightness(1.15)}
+.tvu-workspace-page .export-actions .topic-button:disabled{background:var(--tile);border-color:var(--border);color:var(--muted)}
+/* Text boxes and selects share one visible border. Focus and error colours stay as they are. */
+.tvu-workspace-page :is(main,dialog,[role=dialog]) :is(input:not([type=checkbox]):not([type=radio]):not([type=file]),select,textarea,.tvu-combobox-trigger):not(:focus):not([aria-invalid=true]){border-color:var(--control-border)}
+/* Row actions look like the other buttons; the ones that lock or delete are outlined in red. */
+.tvu-workspace-page :is(.accounts-row-actions,.announcement-actions,.thesis-actions,.approved-view,.faculty-row-actions,.leader-review-row-actions) .topic-link{display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;min-height:36px;padding:6px 12px;border:1px solid var(--border);border-radius:8px;background:var(--surface);color:var(--action);font-size:14px;line-height:1.4;text-decoration:none;white-space:nowrap;cursor:pointer}
+.tvu-workspace-page :is(.accounts-row-actions,.announcement-actions,.thesis-actions,.approved-view,.faculty-row-actions,.leader-review-row-actions) .topic-link:hover:not(:disabled){background:var(--soft)}
+.tvu-workspace-page :is(.accounts-row-actions,.announcement-actions,.thesis-actions) .topic-link.is-danger{border-color:var(--danger);color:var(--danger)}
+.tvu-workspace-page :is(.accounts-row-actions,.announcement-actions,.thesis-actions){gap:8px}
+/* The confirm dialog styles its button by id, so the shared primary colour is repeated for it. */
+.tvu-workspace-page #student-confirm .topic-primary:not(:disabled):not(.tm-danger):not(.topic-danger):not([data-theme=dark] *){background:var(--navy);border-color:var(--navy);color:var(--surface)}
+/* On phones the stuck bar stays one row high and scrolls sideways, whatever grid a page used before. */
+@media(max-width:650px){.tvu-workspace-page #ias-shell .tm-tabs-bar>:is(.tm-academic-tabs,.settings-tabs){display:flex;gap:20px;overflow-x:auto}.tvu-workspace-page #ias-shell .tm-tabs-bar>:is(.tm-academic-tabs,.settings-tabs)>a{flex:none;min-height:52px;white-space:nowrap}}
+/* Wide enough for the longest menu name. */
+.tvu-workspace-page .ias-shell .portal-sidebar.is-open,.tvu-workspace-page .ias-shell .portal-body[data-sidebar-mode=mobile] .portal-sidebar{width:272px}

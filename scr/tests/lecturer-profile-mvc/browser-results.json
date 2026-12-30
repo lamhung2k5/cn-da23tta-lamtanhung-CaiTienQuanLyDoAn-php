@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "checks": 243,
+  "failures": [],
+  "limitations": [
+    "Real HTTP public profiles and isolated synthetic PHP views; no database writes.",
+    "Emulated viewports only; no physical devices or screen reader tested."
+  ]
+}

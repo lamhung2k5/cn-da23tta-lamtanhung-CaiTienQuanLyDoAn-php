@@ -1,0 +1,2 @@
+<?php
+if(PHP_SAPI!=='cli')exit(1);require dirname(__DIR__,2).'/bootstrap.php';if(DB_HOST!=='qldt-ls-db-test'||DB_NAME!=='qldt_ls_test')throw new RuntimeException('Wrong test DB');$db=Database::getInstance()->getConnection();$op=$argv[1]??'';if($op==='fail'){$db->exec('RENAME TABLE dang_ky_de_tai TO ls_registration_unavailable');}elseif($op==='restore'){$db->exec('RENAME TABLE ls_registration_unavailable TO dang_ky_de_tai');}else throw new RuntimeException('Unknown test command');echo 'Isolated test table '.($op==='fail'?'unavailable':'restored')."\n";

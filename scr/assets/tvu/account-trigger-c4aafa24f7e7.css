@@ -1,0 +1,45 @@
+/* Shared authenticated Header account trigger. Override shell defaults only here. */
+#ias-header .ias-account-trigger {
+  display:flex;
+  align-items:center;
+  justify-content:flex-start;
+  gap:12px;
+  min-width:200px;
+  max-width:300px;
+  min-height:48px;
+  padding:4px 12px;
+  border:0;
+  border-radius:8px;
+  background:transparent;
+  color:var(--ink);
+  cursor:pointer;
+  filter:none;
+  transition:background-color 180ms ease;
+}
+#ias-header .ias-account-trigger:is(:hover,[aria-expanded="true"]) {background:var(--soft)}
+#ias-header .ias-account-trigger:focus-visible {outline:3px solid var(--action);outline-offset:3px}
+#ias-header .ias-account-trigger > .lecturer-avatar {
+  display:inline-grid;place-items:center;width:40px;height:40px;
+  flex:0 0 40px;border-radius:50%;background:var(--soft);color:var(--action);
+}
+#ias-header .ias-account-trigger > .lecturer-avatar svg {width:20px;height:20px}
+#ias-header .ias-account-trigger > .ias-account-text {display:block;min-width:0;max-width:180px;margin-right:12px;text-align:left}
+#ias-header .ias-account-text :is(strong,small) {display:block;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+#ias-header .ias-account-trigger > svg {
+  width:18px;height:18px;flex:0 0 18px;margin-left:auto;
+  margin-inline-start:auto;
+  transition:transform 180ms ease;
+}
+#ias-header .ias-account-trigger[aria-expanded="true"] > svg {transform:rotate(180deg)}
+@media(max-width:650px) {
+  #ias-header .ias-account-trigger {min-width:0;max-width:100%;gap:8px;padding:2px 8px;min-height:44px}
+  #ias-header .ias-account-trigger > .lecturer-avatar {width:40px;height:40px;flex-basis:40px}
+  #ias-header .ias-account-trigger > .ias-account-text {display:none}
+}
+@media(prefers-reduced-motion:reduce) {
+  #ias-header .ias-account-trigger,#ias-header .ias-account-trigger > svg {transition:none}
+}
+
+/* Global button hover brightness washes this solid background out in light mode. */
+#ias-header .ias-account-trigger:hover {filter:none}
+#ias-header .ias-account-trigger:is(:hover,[aria-expanded="true"]) > .lecturer-avatar {background:var(--surface)}

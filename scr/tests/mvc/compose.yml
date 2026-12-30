@@ -1,0 +1,37 @@
+name: qldt-mvc-test
+services:
+  db:
+    image: mariadb:10.11
+    environment:
+      MARIADB_ROOT_PASSWORD: MvcTestOnly2026
+      MARIADB_DATABASE: qldt_mvc_test
+      MARIADB_USER: qldt_test
+      MARIADB_PASSWORD: MvcTestOnly2026
+    tmpfs: [/var/lib/mysql]
+    volumes:
+      - ../../database/schema.sql:/docker-entrypoint-initdb.d/01-schema.sql:ro
+      - ../../database/seed.sql:/docker-entrypoint-initdb.d/02-seed.sql:ro
+    healthcheck:
+      test: [CMD, healthcheck.sh, --connect, --innodb_initialized]
+      interval: 2s
+      timeout: 3s
+      retries: 40
+  web:
+    image: qldt-local-web
+    environment:
+      DB_HOST: db
+      DB_PORT: 3306
+      DB_NAME: qldt_mvc_test
+      DB_USER: qldt_test
+      DB_PASSWORD: MvcTestOnly2026
+      APP_BASE_PATH: /
+      MVC_TEST_MODE: '1'
+    ports: ['127.0.0.1:8098:80']
+    volumes:
+      - ../..:/var/www/html:ro
+      - /var/www/html/vendor
+      - ../../../docker/apache.conf:/etc/apache2/sites-available/000-default.conf:ro
+    tmpfs: [/var/www/html/storage]
+    depends_on:
+      db:
+        condition: service_healthy

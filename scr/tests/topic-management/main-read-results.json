@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "checks": 6,
+  "scope": "GET only; no topic mutation on port8082",
+  "errors": [],
+  "failedRequests": []
+}

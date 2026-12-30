@@ -1,0 +1,31 @@
+/* Server-rendered anchors/forms adapt the approved IAS2/SD40.1/STC4 components. */
+.tvu-workspace-page .ias-content{padding:0}.tvu-workspace-page #ias-header .brand{min-width:0}.tvu-workspace-page #ias-header #nav{min-width:0}
+#ias-header .lecturer-avatar{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--soft);color:var(--action);flex:none}
+.ias-account-actions a{border:0;background:transparent;color:var(--ink);width:100%;min-height:44px;display:flex;align-items:center;gap:12px;text-align:left;padding:10px 12px;border-radius:6px;text-decoration:none;line-height:24px}
+.ias-account-actions a:hover{background:var(--tile)}.ias-account-actions a>svg:first-child{width:20px;height:20px;flex:0 0 20px}.ias-account-actions a>span{min-width:0;overflow-wrap:anywhere}.ias-account-actions form{margin:0}.ias-account-actions .ias-enter-workspace{background:var(--soft);color:var(--action);font-weight:600}
+.student-dashboard .sd-profile-action a{display:flex;align-items:center;justify-content:flex-end;gap:6px;min-height:44px;color:var(--action);font-size:14px;text-decoration:none}.sd-actions form{margin:0}.sd-actions button{background:transparent;border:0}
+.st-actions form{margin:0;display:flex}.st-actions .st-follow{min-height:40px}.student-follow-reason{font-size:13px;color:var(--muted);margin:0 0 8px}.student-flash{margin:16px 24px;padding:12px 16px;border:1px solid var(--border);border-left:4px solid var(--action);background:var(--surface);border-radius:8px;color:var(--ink)}
+.student-topic-catalog .st-category-link{display:flex;align-items:center;min-height:44px;border-bottom:3px solid transparent;padding:10px 0;color:var(--muted);font-size:15px;font-weight:500;text-decoration:none;white-space:nowrap}
+.student-topic-catalog .st-category-link[aria-current=page]{color:var(--academic-solid-surface);border-bottom-color:var(--academic-solid-surface);font-weight:600}.student-topic-catalog .st-category-link:focus-visible{outline:2px solid var(--action);outline-offset:3px}.student-topic-catalog .st-tabs{gap:20px}
+.student-topic-catalog .st-detail{text-decoration:none}.student-topic-catalog .st-register:disabled{cursor:not-allowed}.student-topic-catalog .st-follow:disabled{opacity:.6;cursor:not-allowed}.student-topic-catalog .st-filter a{font-size:14px}.student-topic-catalog .st-filter select{width:100%}
+#student-confirm .topic-button{min-height:44px;padding:8px 16px;border:1px solid var(--border);border-radius:8px;background:var(--surface);color:var(--ink)}#student-confirm .topic-primary{background:var(--action);color:var(--surface)}#student-confirm .topic-button:disabled{opacity:.6;cursor:wait}
+.tvu-workspace-page .topic-layer-host{z-index:var(--layer-contextual-backdrop)}.tvu-workspace-page .skip-link{position:fixed;left:12px;top:-80px;z-index:30}.tvu-workspace-page .skip-link:focus{top:8px;background:var(--surface);padding:10px}
+@media(max-width:1023px){.tvu-workspace-page .st-filter:not(.is-mobile-open){display:none}.tvu-workspace-page .st-filter.is-mobile-open{display:block}}
+@media(max-width:650px){.student-flash{margin:12px 16px}.ias-account-panel{max-width:calc(100vw - 32px)}}
+
+/* Public footer rules must not paint the Dashboard profile action slot. */
+.tvu-workspace-page .sd-profile-action{background:transparent;color:inherit;padding:16px 0 0;border:0}
+.tvu-workspace-page .ias-footer{background:var(--surface);color:var(--muted)}
+
+/* Full registration-card composition reuses the Dashboard card and status/action primitives. */
+.student-my-topics-content{max-width:1200px;margin-inline:auto;padding:24px}
+.student-registration-toolbar{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-bottom:16px}.student-registration-toolbar p{margin:0;color:var(--muted);font-size:14px}
+.student-registration-note{font-size:14px;line-height:1.6;color:var(--muted);margin:16px 0 0}
+.student-registration-reason{border-left:3px solid var(--danger);padding-left:12px;margin-top:16px;font-size:14px;line-height:1.6;overflow-wrap:anywhere}.student-registration-reason>strong{color:var(--danger);font-weight:600}.student-registration-reason p{margin:6px 0 0;white-space:pre-wrap}
+.student-my-topics .sd-empty h2{font-size:18px;margin:16px 0}.student-my-topics .sd-registration-list{gap:16px}
+@media(max-width:1100px){.student-my-topics-content{padding:20px}}
+@media(max-width:650px){.student-my-topics-content{padding:16px}.student-my-topics .sd-actions{align-items:flex-start}.student-my-topics .sd-actions a,.student-my-topics .sd-actions form{max-width:100%}}
+
+.student-saved-topics .student-my-topics-content{max-width:1200px;margin-inline:auto;padding:24px}.student-saved-topics .topic-tabs{display:flex;gap:24px;flex-wrap:wrap}.student-saved-topics .st-category-link[data-category=""][aria-current="page"]{color:var(--action);border-bottom:3px solid currentColor}.student-saved-topics .topic-list{display:grid;gap:20px}@media(max-width:640px){.student-saved-topics .student-my-topics-content{padding:16px}.student-saved-topics .topic-tabs{gap:16px}}
+/* Input-capability mode also applies to touch tablets wider than the narrow breakpoint. */
+body:has(#ias-workspace[data-sidebar-mode="mobile"]) #ias-header .ias-menu-toggle{display:flex}

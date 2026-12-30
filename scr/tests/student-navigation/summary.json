@@ -1,0 +1,35 @@
+{
+  "passed": true,
+  "checks": 346,
+  "reports": [
+    {
+      "name": "ViewModel / vai trò",
+      "checks": 58,
+      "passed": true
+    },
+    {
+      "name": "Dự án / Browser",
+      "checks": 170,
+      "passed": true
+    },
+    {
+      "name": "Demo / Browser",
+      "checks": 118,
+      "passed": true
+    }
+  ],
+  "sources": {
+    "WebsiteQuanLyDoAn/app/ViewModels/SessionNavigationViewModel.php": "671ec6b05eeaa60f98a1b0d193fac2fe16cb3461aeba2744b7ce5280ef2aaac5",
+    "WebsiteQuanLyDoAn/app/ViewModels/LandingViewModel.php": "d8ad8ae4ec653de7dd90eb7b46ea7908a372d6ee9d4a69ee6ceb9b4023b45785",
+    "WebsiteQuanLyDoAn/app/Views/partials/public-header.php": "e82171211dfe2450f28514cf3b1e8af85d620ff5cab28133e67cdb313be4e9be",
+    "WebsiteQuanLyDoAn/app/Views/partials/navigation-dropdown.php": "f6841c278cae4f19aac44dc2aed60310e4c11fffea4ec94d1c517646e93d5c5a",
+    "WebsiteQuanLyDoAn/app/Views/home/sections/quick-services.php": "117e74dd313781739d3f6a3a4c0f61970dea697f0139d1dcaafd8e9faebdf472",
+    "WebsiteQuanLyDoAn/app/Views/partials/service-card.php": "2ae12aff5f67a338a78f3c8ada24879157ebaa559e0bf6d1788f49c4fd20be3f",
+    "WebsiteQuanLyDoAn/resources/tvu/account.js": "050830010260f9acb425f6b7e2a9006d3e857b155fad58e8a0a728a1596f443f",
+    "WebsiteQuanLyDoAn/config/tvu-assets.json": "041f81af9603e74f94784acb0a319d334ab88c5ac6295be1b025007d61e75919",
+    "TVU-Design-System-v1.0/scripts/contextual-navigation.mjs": "d60cf7f8a6a3a87b5c9dd21461f48736a6a2cbbf2c7c2f662b6821b29a3b6253",
+    "TVU-Design-System-v1.0/scripts/unified-navigation-runtime.js": "b5bc2f7de88d774154fa46c8b67239c2a8e040f24fe7b97dee3af47847a3e580",
+    "TVU-Design-System-v1.0/scripts/student-demo-navigation.js": "005054cb0a244c08145295472de394f6bd22a69a9d8b247ef8053114955ef8f4",
+    "TVU-Design-System-v1.0/scripts/ias-public-embed.js": "01ab23cff4924d831edb8542ae5096875afc79fa4921ab45e46b378042a2e23d"
+  }
+}

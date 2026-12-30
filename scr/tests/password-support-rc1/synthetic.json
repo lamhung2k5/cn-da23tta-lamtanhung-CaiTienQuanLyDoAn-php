@@ -1,0 +1,29 @@
+{
+  "synthetic": true,
+  "scenarios": {
+    "full": {
+      "email": "support@example.test",
+      "phone": "+84 294 000 000"
+    },
+    "no-email": {
+      "email": "",
+      "phone": "+84 294 000 000"
+    },
+    "no-phone": {
+      "email": "support@example.test",
+      "phone": ""
+    },
+    "empty": {
+      "email": "",
+      "phone": ""
+    },
+    "long": {
+      "email": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa@bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb.ccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc.example.test",
+      "phone": "+84 294 000 000"
+    },
+    "invalid": {
+      "email": "invalid-email",
+      "phone": "tel:invalid"
+    }
+  }
+}

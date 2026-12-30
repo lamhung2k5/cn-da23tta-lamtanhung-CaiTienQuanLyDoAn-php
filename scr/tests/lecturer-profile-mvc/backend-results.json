@@ -1,0 +1,8 @@
+{
+    "passed": true,
+    "checks": 30,
+    "failures": [],
+    "publicCount": 3,
+    "hiddenId": 112,
+    "method": "Read-only DB parity + isolated synthetic PHP View rendering, no DB writes"
+}

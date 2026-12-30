@@ -1,0 +1,70 @@
+{
+  "passed": true,
+  "checks": 688,
+  "protectedFiles": 29,
+  "screenshots": [
+    "danh_sach_de_tai-1440-dark.png",
+    "danh_sach_de_tai-1440-light.png",
+    "danh_sach_de_tai-390-dark.png",
+    "danh_sach_de_tai-390-light.png",
+    "danh_sach_de_tai-drawer-1440.png",
+    "danh_sach_de_tai-drawer-390.png",
+    "dashboard-1440-dark.png",
+    "dashboard-1440-light.png",
+    "dashboard-390-dark.png",
+    "dashboard-390-light.png",
+    "dashboard-drawer-1440.png",
+    "dashboard-drawer-390.png"
+  ],
+  "reports": [
+    {
+      "name": "Browser",
+      "checks": 258,
+      "report": "student-mvc/browser-results.json",
+      "passed": true
+    },
+    {
+      "name": "View",
+      "checks": 32,
+      "report": "student-mvc/view-results.json",
+      "passed": true
+    },
+    {
+      "name": "Boundary",
+      "checks": 90,
+      "report": "student-mvc/boundary-results.json",
+      "passed": true
+    },
+    {
+      "name": "Interactions",
+      "checks": 12,
+      "report": "student-mvc/interactions-results.json",
+      "passed": true
+    },
+    {
+      "name": "Authentication",
+      "checks": 6,
+      "report": "student-mvc/auth-results.json",
+      "passed": true
+    },
+    {
+      "name": "PHP lint",
+      "checks": 74,
+      "report": "student-mvc/lint-results.json",
+      "passed": true
+    },
+    {
+      "name": "Topic backend",
+      "checks": 69,
+      "report": "topic-mvc/backend-results.json",
+      "passed": true
+    },
+    {
+      "name": "Lecturer backend",
+      "checks": 147,
+      "report": "lecturer-mvc/backend-results.json",
+      "passed": true
+    }
+  ],
+  "mutations": "No successful registration/follow/delete on the existing DB; temporary review session logged out through original POST+CSRF endpoint."
+}

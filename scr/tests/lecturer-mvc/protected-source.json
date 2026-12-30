@@ -1,0 +1,13 @@
+{
+  "models/GiangVienModel.php": "88fcc6611adc975c49706763eabd348a3463888320f8515e8178136a9f5c09dc",
+  "giang_vien_chi_tiet_v2.php": "2a0aa5e1f907bc795d15542706d98ba1e34535c88427d77e113d9e4a17b8637f",
+  "includes/public_faculty_detail_data.php": "b468ea35b1ded72663fae453e2ca339fc81c14cb1f896c958c89d6606f5313c8",
+  "includes/public_faculty_grid.php": "3b0f4e48cb758631453ce97f9a3bb6cb03e665bf6f266c83805a6624dbacbf9a",
+  "lanh_dao/gioi_thieu_giang_vien.php": "a1e123f301af290975ae5dae80901b9959f50067e9acbdb26c771be1f0b8c904",
+  "lanh_dao/xu_ly_gioi_thieu_giang_vien.php": "cd5208696ca555237e3b98878758948f1ebdc406706493f30b4d53e4d8947a16",
+  "helpers/RegistrationPolicy.php": "ead2d1b232f42825cbf27fdd8a288ee7e9721b720176d62dda2525ef3efdaa80",
+  "models/RegistrationWorkflow.php": "84bdc24d3aea78a585c6b670ab51a93e3b231ac7822feb5851917de14b861628",
+  "app/Views/topics/partials/card.php": "6d840b27f19be22b6999b378a35a77322f574cd0d2c53f42ef3361ad26bcb299",
+  "app/Views/topics/partials/document.php": "d2fdfd56011f7c6a44cb2a94d172a8018e8da93349b6f2ff81ad52052f71a3e6",
+  "resources/tvu/topics.js": "81a8d775a9ad1f61ddd14046d6228ece1d600142592193b8b0b7d5afcae1f49f"
+}

@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "checks": 314,
+  "failures": [],
+  "scope": "Production read-only MVC catalog with actual local DB, no writes",
+  "limitations": [
+    "No physical iOS/screen reader run."
+  ]
+}

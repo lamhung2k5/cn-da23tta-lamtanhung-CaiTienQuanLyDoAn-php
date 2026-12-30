@@ -1,0 +1,62 @@
+{
+    "passed": true,
+    "checks": 14,
+    "results": [
+        {
+            "passed": true,
+            "label": "Own pending\/approved\/rejected records all retained"
+        },
+        {
+            "passed": true,
+            "label": "Schedule\/mode outage does not block existing registrations"
+        },
+        {
+            "passed": true,
+            "label": "Student profile owner, not request ID, scopes query"
+        },
+        {
+            "passed": true,
+            "label": "Parameterized owner join"
+        },
+        {
+            "passed": true,
+            "label": "Reason belongs to registration, not topic"
+        },
+        {
+            "passed": true,
+            "label": "Newest registration first, deterministic tie-break"
+        },
+        {
+            "passed": true,
+            "label": "Pending can withdraw, cannot delete"
+        },
+        {
+            "passed": true,
+            "label": "Approved has no withdrawal\/delete"
+        },
+        {
+            "passed": true,
+            "label": "Rejected can delete, cannot withdraw"
+        },
+        {
+            "passed": true,
+            "label": "Rejection reason mapped"
+        },
+        {
+            "passed": true,
+            "label": "All own topics available to shared Drawer"
+        },
+        {
+            "passed": true,
+            "label": "Approved same category suppresses alternate suggestion without reason-text guessing"
+        },
+        {
+            "passed": true,
+            "label": "Pending same category suppresses alternate suggestion"
+        },
+        {
+            "passed": true,
+            "label": "Genuine empty state"
+        }
+    ]
+}

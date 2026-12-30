@@ -1,0 +1,40 @@
+/* Shared public/authenticated Header states; geometry stays in the approved shell. */
+header.navsurface #nav > a,
+header.navsurface #nav > details > summary,
+header.navsurface #nav .dropdown > a {
+  border-radius:8px;
+  filter:none;
+  transition:background-color 180ms ease,color 180ms ease;
+}
+header.navsurface #nav > a:hover,
+header.navsurface #nav > details > summary:hover,
+header.navsurface #nav > details[open] > summary,
+header.navsurface #nav .dropdown > a:hover {
+  background-color:var(--soft);
+  color:var(--action);
+  filter:none;
+}
+header.navsurface #nav .nav-chevron {color:inherit}
+/* Keep utility feedback neutral and preserve the A9/A7 account component. */
+header.navsurface :is(#theme,#menu,#ias-menu,.ias-notification-trigger) {
+  border-radius:8px;
+  filter:none;
+  transition:background-color 180ms ease,color 180ms ease;
+}
+header.navsurface :is(#theme,#menu,#ias-menu,.ias-notification-trigger):hover,
+header.navsurface :is(#menu,#ias-menu)[aria-expanded="true"] {
+  background-color:var(--tile);
+  filter:none;
+}
+header.navsurface #nav :is(a,summary):focus-visible,
+header.navsurface :is(#theme,#menu,#ias-menu,.ias-notification-trigger):focus-visible {
+  outline:3px solid var(--action);
+  outline-offset:3px;
+}
+@media(prefers-reduced-motion:reduce) {
+  header.navsurface #nav > a,
+  header.navsurface #nav > details > summary,
+  header.navsurface #nav .dropdown > a,
+  header.navsurface #nav .nav-chevron,
+  header.navsurface :is(#theme,#menu,#ias-menu,.ias-notification-trigger) {transition:none}
+}

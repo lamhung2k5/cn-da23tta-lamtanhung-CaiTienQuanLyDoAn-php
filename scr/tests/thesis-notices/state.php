@@ -1,0 +1,3 @@
+<?php
+if(PHP_SAPI!=='cli')exit(1);require dirname(__DIR__,2).'/bootstrap.php';if(DB_NAME!=='qldt_thesis_notices_test'||DB_HOST!=='qldt-thesis-notices-db-test')throw new RuntimeException('Wrong test DB');$db=Database::getInstance()->getConnection();$op=$argv[1]??'';
+if($op==='fail-write')$db->exec("CREATE TRIGGER thesis_test_fail_update BEFORE UPDATE ON thong_bao_do_an_timeline FOR EACH ROW SIGNAL SQLSTATE '45000' SET MESSAGE_TEXT='thesis_test_write_failure'");elseif($op==='restore-write')$db->exec('DROP TRIGGER IF EXISTS thesis_test_fail_update');else throw new RuntimeException('Unknown operation');

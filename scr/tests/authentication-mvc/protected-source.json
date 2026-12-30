@@ -1,0 +1,12 @@
+{
+  "helpers/security.php": "6c648eedc0eaf2655cf4f0d7b81bb8d43f93ed4d1b988a37a4a2688c40fd7513",
+  "helpers/functions.php": "0da9bb113e443c2510fea01eba5184d2067d94aa2172e5f4bbc94c9c9e22493e",
+  "helpers/PasswordSupport.php": "9832794e1bac9d2a60eb2910e828bf4d2452805a8796414f6af6ea07b097c44b",
+  "models/NguoiDungModel.php": "2f3abc3933bbddd219d324425518b7dce3f2420f7a2a1c063c435fee1a581bb2",
+  "change_password.php": "3ac6a52d666be975bbe350b7a79c3cba48ede6fc48c9a98d9f4ef56727366cda",
+  "auth/forgot_password.php": "fe11688aca4a4cbdd5f3237246433adb6df4209faaf12da5bff1281bbf732e4c",
+  "auth/login_sinh_vien.php": "fca5e68da6df56e35b010ab05f85455198c9324ea9b3fb674b3d262d0a00c57d",
+  "auth/login_giang_vien.php": "a50b1b65c1feec9149f86bd089630a0a6cbcb8b12f267e34c5a504b84545b5e7",
+  "auth/login_lanh_dao.php": "3e31f9cec044f357fa4dad2f5e8ec1de8b736eabebee5cf69be88d8752821561",
+  "app/Views/announcements/detail.php": "d0c1cf77d032b87a3a5bee389e93bc84b915e23756efc333f0bd2bd5ae6648c9"
+}

@@ -1,0 +1,25 @@
+<?php
+if(PHP_SAPI!=='cli')exit(1);$db=null;for($i=0;$i<30;$i++){try{$db=new PDO('mysql:host=qldt-tm-db-test;charset=utf8mb4','root','',[PDO::ATTR_ERRMODE=>PDO::ERRMODE_EXCEPTION,PDO::ATTR_DEFAULT_FETCH_MODE=>PDO::FETCH_ASSOC]);break;}catch(PDOException $e){usleep(500000);}}if(!$db)throw new RuntimeException('DB not ready');
+if($db->query("SELECT COUNT(*) FROM information_schema.SCHEMATA WHERE SCHEMA_NAME='qldt_tm_test'")->fetchColumn())throw new RuntimeException('Refuse overwrite');$db->exec('CREATE DATABASE qldt_tm_test CHARACTER SET utf8mb4');$db->exec('USE qldt_tm_test');$root=dirname(__DIR__,2);foreach(['schema.sql','seed.sql'] as $file)$db->exec(file_get_contents($root.'/database/'.$file));foreach(glob($root.'/database/migrations/*.sql') as $file)$db->exec(file_get_contents($file));
+$db->exec('DELETE FROM dang_ky_de_tai');
+// Give the existing leadership fixture a teaching profile; the second leader has none.
+$db->exec("INSERT INTO giang_vien(nguoi_dung_id,ma_giang_vien,khoa,gioi_han_sv_csn,gioi_han_sv_cn) VALUES (5,'LEADER_TEACHER','Fixture',10,10)");
+$stmt=$db->prepare("INSERT INTO nguoi_dung(id,email,mat_khau,ho_ten,vai_tro_id,trang_thai) SELECT ?,?,mat_khau,?,?,'active' FROM nguoi_dung WHERE id=3");
+$stmt->execute([8,'leader-empty@example.test','Leader without teaching profile',3]);$db->exec("INSERT INTO lanh_dao(nguoi_dung_id,ma_lanh_dao) VALUES (8,'EMPTY_LEADER')");
+for($i=10;$i<=24;$i++){$stmt->execute([$i,'student'.$i.'@example.test','Student '.$i,1]);$s=$db->prepare("INSERT INTO sinh_vien(id,nguoi_dung_id,ma_sinh_vien,lop) VALUES (?,?,?,'Fixture class')");$s->execute([$i,$i,'ST'.$i]);}
+$topic=$db->prepare("INSERT INTO de_tai(id,ma_de_tai,ten_de_tai,tieu_de,mo_ta,giang_vien_id,he_dao_tao,so_luong_sv,trang_thai,created_at) VALUES (?,?,?,?,?,?,?,1,?,?)");
+for($i=7;$i<=12;$i++)$topic->execute([$i,'LD_'.$i,'Topic '.$i,'Topic '.$i,'Owner-only description '.$i,1,$i%2?'co_so_nganh':'chuyen_nganh',$i===12?'tu_choi':'da_duyet','2026-12-15 09:00:00']);
+$topic->execute([13,'FOREIGN_PRIVATE','Foreign title','FOREIGN_PRIVATE_TITLE','FOREIGN_PRIVATE_CONTENT',2,'co_so_nganh','nhap','2026-12-15 09:00:00']);
+$topic->execute([14,'LEADER_PRIVATE','Leader title','LEADER_OWN_TITLE','LEADER_OWN_CONTENT',3,'chuyen_nganh','nhap','2026-12-15 09:00:00']);
+$pending=$db->prepare("INSERT INTO dang_ky_de_tai(id,sinh_vien_id,de_tai_id,trang_thai,ngay_dang_ky) VALUES (?,?,?,'cho_duyet','2026-12-15 09:00:00')");
+foreach([[10,10,1],[11,11,1],[12,12,2],[13,13,7],[14,14,8],[15,15,9],[16,16,10],[17,17,11],[18,18,12],[19,19,5],[20,1,1],[21,20,1]] as $row)$pending->execute($row);
+// Student 1 already has an accepted CSN with another lecturer and is excluded from the actionable queue.
+$db->exec("INSERT INTO dang_ky_de_tai(sinh_vien_id,de_tai_id,trang_thai) VALUES (1,5,'da_duyet'),(21,7,'da_duyet')");
+$db->exec("UPDATE de_tai dt SET so_luong_da_dang_ky=(SELECT COUNT(*) FROM dang_ky_de_tai d WHERE d.de_tai_id=dt.id AND d.trang_thai='da_duyet')");
+$db->exec("UPDATE cai_dat SET value='manual' WHERE key_name='dang_ky_csn_co_che'");$db->exec("UPDATE cai_dat SET value='direct' WHERE key_name='dang_ky_cn_co_che'");
+// Snapshot account/config/foreign-topic data; decision tests may only change registration-related state.
+$hashes=[];foreach(['nguoi_dung','sinh_vien','giang_vien','lanh_dao','cai_dat'] as $table)$hashes[$table]=hash('sha256',json_encode($db->query('SELECT * FROM '.$table.' ORDER BY id')->fetchAll()));file_put_contents(__DIR__.'/protected-db.json',json_encode($hashes));echo "TM fixture ready\n";
+
+$topic=$db->prepare("INSERT INTO de_tai(id,ma_de_tai,ten_de_tai,tieu_de,mo_ta,giang_vien_id,he_dao_tao,so_luong_sv,trang_thai,created_at) VALUES (?,?,?,?,?,1,?,1,?,?)");
+for($i=30;$i<57;$i++)$topic->execute([$i,'TM_'.$i,'Topic '.$i,'Topic '.$i,'Description '.$i,$i%2?'co_so_nganh':'chuyen_nganh',['nhap','cho_duyet','da_duyet','tu_choi'][$i%4],'2026-12-15 10:00:00']);
+$db->exec("UPDATE de_tai SET chuyen_nganh='Legacy major',cong_nghe='PHP, JS; SQL' WHERE id=56");

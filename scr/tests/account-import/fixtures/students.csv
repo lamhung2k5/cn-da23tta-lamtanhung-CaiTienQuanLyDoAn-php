@@ -1,0 +1,3 @@
+﻿email,ho_ten,mat_khau,ma_sinh_vien,lop
+import-sv1@example.test,Sinh viên nhập A,ImportFixture!234,001IMPORT,CNTT26
+import-sv2@example.test,Sinh viên nhập B,ImportFixture!456,002IMPORT,CNTT26

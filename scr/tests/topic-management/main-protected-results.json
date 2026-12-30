@@ -1,0 +1,5 @@
+{
+  "passed": true,
+  "checks": 8,
+  "scope": "Hashes unchanged for all eight main business tables before/after read-only review"
+}

@@ -1,0 +1,366 @@
+{
+  "passed": true,
+  "checks": 90,
+  "results": [
+    {
+      "passed": true,
+      "label": "Preserved models/BaseModel.php"
+    },
+    {
+      "passed": true,
+      "label": "Preserved models/CaiDatModel.php"
+    },
+    {
+      "passed": true,
+      "label": "Preserved models/DangKyDeTaiModel.php"
+    },
+    {
+      "passed": true,
+      "label": "Preserved models/DeTaiModel.php"
+    },
+    {
+      "passed": true,
+      "label": "Preserved models/DeTaiQuanTamModel.php"
+    },
+    {
+      "passed": true,
+      "label": "Preserved models/GiangVienModel.php"
+    },
+    {
+      "passed": true,
+      "label": "Preserved models/LanhDaoModel.php"
+    },
+    {
+      "passed": true,
+      "label": "Preserved models/NguoiDungModel.php"
+    },
+    {
+      "passed": true,
+      "label": "Preserved models/OTPModel.php"
+    },
+    {
+      "passed": true,
+      "label": "Preserved models/RegistrationWorkflow.php"
+    },
+    {
+      "passed": true,
+      "label": "Preserved models/SinhVienModel.php"
+    },
+    {
+      "passed": true,
+      "label": "Preserved models/ThongBaoDoAnModel.php"
+    },
+    {
+      "passed": true,
+      "label": "Preserved models/ThongBaoModel.php"
+    },
+    {
+      "passed": true,
+      "label": "Preserved models/VaiTroModel.php"
+    },
+    {
+      "passed": true,
+      "label": "Preserved helpers/account_import.php"
+    },
+    {
+      "passed": true,
+      "label": "Preserved helpers/DangKyThoiGian.php"
+    },
+    {
+      "passed": true,
+      "label": "Preserved helpers/DeTaiQuanTamService.php"
+    },
+    {
+      "passed": true,
+      "label": "Preserved helpers/email.php"
+    },
+    {
+      "passed": true,
+      "label": "Preserved helpers/functions.php"
+    },
+    {
+      "passed": true,
+      "label": "Preserved helpers/PasswordSupport.php"
+    },
+    {
+      "passed": true,
+      "label": "Preserved helpers/phpmailer.php"
+    },
+    {
+      "passed": true,
+      "label": "Preserved helpers/RegistrationPolicy.php"
+    },
+    {
+      "passed": true,
+      "label": "Preserved helpers/security.php"
+    },
+    {
+      "passed": true,
+      "label": "Preserved helpers/ThongBaoPolicy.php"
+    },
+    {
+      "passed": true,
+      "label": "Preserved sinh_vien/dang_ky_de_tai.php"
+    },
+    {
+      "passed": true,
+      "label": "Preserved sinh_vien/xoa_dang_ky.php"
+    },
+    {
+      "passed": true,
+      "label": "Preserved sinh_vien/xu_ly_quan_tam.php"
+    },
+    {
+      "passed": true,
+      "label": "Preserved sinh_vien/rut_yeu_cau.php"
+    },
+    {
+      "passed": true,
+      "label": "Preserved auth/logout.php"
+    },
+    {
+      "passed": true,
+      "label": "Guest denied sinh_vien/dashboard.php"
+    },
+    {
+      "passed": true,
+      "label": "Bad CSRF rejected sinh_vien/dashboard.php"
+    },
+    {
+      "passed": true,
+      "label": "Guest denied sinh_vien/danh_sach_de_tai.php"
+    },
+    {
+      "passed": true,
+      "label": "Bad CSRF rejected sinh_vien/danh_sach_de_tai.php"
+    },
+    {
+      "passed": true,
+      "label": "Mutation GET rejected sinh_vien/dang_ky_de_tai.php"
+    },
+    {
+      "passed": true,
+      "label": "Mutation invalid CSRF rejected sinh_vien/dang_ky_de_tai.php"
+    },
+    {
+      "passed": true,
+      "label": "Mutation GET rejected sinh_vien/xu_ly_quan_tam.php"
+    },
+    {
+      "passed": true,
+      "label": "Mutation invalid CSRF rejected sinh_vien/xu_ly_quan_tam.php"
+    },
+    {
+      "passed": true,
+      "label": "Mutation GET rejected sinh_vien/xoa_dang_ky.php"
+    },
+    {
+      "passed": true,
+      "label": "Mutation invalid CSRF rejected sinh_vien/xoa_dang_ky.php"
+    },
+    {
+      "passed": true,
+      "label": "Authenticated SSR after negative requests"
+    },
+    {
+      "passed": true,
+      "label": "Invalid delete ID refused without mutation"
+    },
+    {
+      "passed": true,
+      "label": "Manifest hash workspace.css"
+    },
+    {
+      "passed": true,
+      "label": "Manifest hash workspace-navigation.css"
+    },
+    {
+      "passed": true,
+      "label": "Manifest hash sidebar.css"
+    },
+    {
+      "passed": true,
+      "label": "Manifest hash sidebar.js"
+    },
+    {
+      "passed": true,
+      "label": "Manifest hash student-dashboard.css"
+    },
+    {
+      "passed": true,
+      "label": "Manifest hash student-dashboard-shared.css"
+    },
+    {
+      "passed": true,
+      "label": "Manifest hash student-catalog.css"
+    },
+    {
+      "passed": true,
+      "label": "Manifest hash internal-countdown.css"
+    },
+    {
+      "passed": true,
+      "label": "Manifest hash account.js"
+    },
+    {
+      "passed": true,
+      "label": "Manifest hash student-shell.js"
+    },
+    {
+      "passed": true,
+      "label": "Manifest hash student-page.js"
+    },
+    {
+      "passed": true,
+      "label": "Manifest hash student-production.css"
+    },
+    {
+      "passed": true,
+      "label": "Manifest hash tokens.css"
+    },
+    {
+      "passed": true,
+      "label": "Manifest hash landing.css"
+    },
+    {
+      "passed": true,
+      "label": "Manifest hash refinement.css"
+    },
+    {
+      "passed": true,
+      "label": "Manifest hash layout.css"
+    },
+    {
+      "passed": true,
+      "label": "Manifest hash header.js"
+    },
+    {
+      "passed": true,
+      "label": "Manifest hash theme.js"
+    },
+    {
+      "passed": true,
+      "label": "Manifest hash production.css"
+    },
+    {
+      "passed": true,
+      "label": "Manifest hash landing.js"
+    },
+    {
+      "passed": true,
+      "label": "Manifest hash topic-layers.css"
+    },
+    {
+      "passed": true,
+      "label": "Manifest hash academic-category.css"
+    },
+    {
+      "passed": true,
+      "label": "Manifest hash topics.css"
+    },
+    {
+      "passed": true,
+      "label": "Manifest hash filter-controls.css"
+    },
+    {
+      "passed": true,
+      "label": "Manifest hash contextual-drawer.css"
+    },
+    {
+      "passed": true,
+      "label": "Manifest hash topic-academic.css"
+    },
+    {
+      "passed": true,
+      "label": "Manifest hash topic-section-navigation.js"
+    },
+    {
+      "passed": true,
+      "label": "Manifest hash contextual-drawer.js"
+    },
+    {
+      "passed": true,
+      "label": "Manifest hash topics.js"
+    },
+    {
+      "passed": true,
+      "label": "Manifest hash lecturers.css"
+    },
+    {
+      "passed": true,
+      "label": "Manifest hash lecturer-feedback.css"
+    },
+    {
+      "passed": true,
+      "label": "Manifest hash lecturer-profile.css"
+    },
+    {
+      "passed": true,
+      "label": "Manifest hash lecturer-profile.js"
+    },
+    {
+      "passed": true,
+      "label": "Manifest hash lecturers.js"
+    },
+    {
+      "passed": true,
+      "label": "Manifest hash change-password.css"
+    },
+    {
+      "passed": true,
+      "label": "Manifest hash auth-theme.js"
+    },
+    {
+      "passed": true,
+      "label": "Manifest hash change-password.js"
+    },
+    {
+      "passed": true,
+      "label": "Manifest hash auth-controls.css"
+    },
+    {
+      "passed": true,
+      "label": "Manifest hash authentication.css"
+    },
+    {
+      "passed": true,
+      "label": "Manifest hash authentication.js"
+    },
+    {
+      "passed": true,
+      "label": "Manifest hash password-support.css"
+    },
+    {
+      "passed": true,
+      "label": "Manifest hash article.css"
+    },
+    {
+      "passed": true,
+      "label": "Manifest hash announcement-list.css"
+    },
+    {
+      "passed": true,
+      "label": "Manifest hash logo.png"
+    },
+    {
+      "passed": true,
+      "label": "Manifest hash campus.png"
+    },
+    {
+      "passed": true,
+      "label": "Manifest hash public.js"
+    },
+    {
+      "passed": true,
+      "label": "No fixture runtime account.js"
+    },
+    {
+      "passed": true,
+      "label": "No fixture runtime student-page.js"
+    },
+    {
+      "passed": true,
+      "label": "No fixture runtime student-shell.js"
+    }
+  ]
+}

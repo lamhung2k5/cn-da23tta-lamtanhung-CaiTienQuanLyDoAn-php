@@ -1,0 +1,3 @@
+﻿email,ho_ten,mat_khau,ma_sinh_vien,lop
+duplicate@example.test,=HYPERLINK(1),ImportFixture!234,DUP_IMPORT,CNTT26
+duplicate@example.test,Trùng email,x,DUP_IMPORT,CNTT26

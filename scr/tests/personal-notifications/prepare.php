@@ -1,0 +1,10 @@
+<?php
+if(PHP_SAPI!=='cli')exit(1);
+$db=null;for($attempt=0;$attempt<20;$attempt++){try{$db=new PDO('mysql:host=qldt-notice-db-test;charset=utf8mb4','root','',[PDO::ATTR_ERRMODE=>PDO::ERRMODE_EXCEPTION]);break;}catch(PDOException $e){usleep(500000);}}if(!$db)throw new RuntimeException('Isolated DB not ready');
+if($db->query("SELECT COUNT(*) FROM information_schema.SCHEMATA WHERE SCHEMA_NAME='qldt_notice_test'")->fetchColumn())throw new RuntimeException('Refuse overwrite');$db->exec('CREATE DATABASE qldt_notice_test CHARACTER SET utf8mb4');$db->exec('USE qldt_notice_test');$root=dirname(__DIR__,2);
+foreach(['schema.sql','seed.sql'] as $f)$db->exec(file_get_contents($root.'/database/'.$f));foreach(glob($root.'/database/migrations/*.sql') as $f)$db->exec(file_get_contents($f));
+$db->exec('DELETE FROM thong_bao');$stmt=$db->prepare('INSERT INTO thong_bao(id,nguoi_nhan_id,tieu_de,noi_dung,loai,link,da_doc,created_at) VALUES (?,?,?,?,?,?,?,?)');
+for($id=1;$id<=25;$id++){$link=$id===1?'sinh_vien/de_tai_cua_toi.php':($id===2?'https://external.test/x.php':null);$stmt->execute([$id,2,'Personal notice '.$id,$id===4?"<script>PRIVATE_XSS</script>\n".str_repeat('Long content ',80):'Personal content '.$id,['info','success','warning','danger'][$id%4],$link,$id>20?1:0,'2026-12-13 09:00:00']);}
+for($id=26;$id<=28;$id++)$stmt->execute([$id,1,'OTHER_PRIVATE_SECRET','Foreign content','info',null,0,'2026-12-13 09:00:00']);$stmt->execute([29,null,'PUBLIC_NOT_IN_INBOX','Public content','info',null,0,'2026-12-13 09:00:00']);
+$hashes=[];foreach(['nguoi_dung','sinh_vien','de_tai','dang_ky_de_tai','de_tai_quan_tam','cai_dat'] as $table)$hashes[$table]=hash('sha256',json_encode($db->query('SELECT * FROM '.$table.' ORDER BY id')->fetchAll(PDO::FETCH_ASSOC)));
+$rows=$db->query('SELECT * FROM thong_bao ORDER BY id')->fetchAll(PDO::FETCH_ASSOC);foreach($rows as &$row)if((int)$row['nguoi_nhan_id']===2)unset($row['da_doc']);unset($row);$hashes['notices']=hash('sha256',json_encode($rows));file_put_contents(__DIR__.'/protected-db.json',json_encode($hashes));echo "Isolated notification fixture ready\n";

@@ -1,0 +1,7 @@
+<?php
+if(PHP_SAPI!=='cli')exit(1);require dirname(__DIR__,2).'/bootstrap.php';if(DB_NAME!=='qldt_student_detail_test'||DB_HOST!=='qldt-student-detail-db-test')throw new RuntimeException('Wrong DB');
+function canonical(string $html): string{$dom=new DOMDocument();@$dom->loadHTML('<?xml encoding="UTF-8">'.$html);$walk=function($node)use(&$walk){if($node instanceof DOMText){$text=trim(preg_replace('/\s+/u',' ',$node->nodeValue));return $text===''?null:['text'=>$text];}$attrs=[];if($node->attributes)foreach($node->attributes as $a)$attrs[$a->nodeName]=$a->nodeValue;ksort($attrs);$children=[];foreach($node->childNodes as $c){$v=$walk($c);if($v!==null)$children[]=$v;}return [$node->nodeName,$attrs,$children];};return json_encode($walk($dom));}
+function original(array $vm): string{ob_start();require __DIR__.'/original-topic-card.php';return ob_get_clean();}
+$_SESSION=['user_id'=>1,'vai_tro'=>ROLE_SINH_VIEN];$checks=0;
+foreach([100,101,108] as $id)foreach(['catalog','saved'] as $page){$detail=(new App\Services\StudentTopicDetailService())->resolve($id);$t=$detail['topic'];if($page==='saved')$t['savedId']=12;$vm=['topic'=>$t,'filters'=>['loai'=>$t['category'],'search'=>'','sap_xep'=>'newest'],'page'=>$page,'mode'=>'direct'];if(canonical(original($vm))!==canonical(App\Core\View::render('students/partials/topic-card',$vm)))throw new RuntimeException('Topic card DOM changed');$checks++;}
+echo json_encode(['passed'=>true,'checks'=>$checks],JSON_PRETTY_PRINT);

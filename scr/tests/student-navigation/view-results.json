@@ -1,0 +1,238 @@
+{
+    "passed": true,
+    "checks": 58,
+    "results": [
+        {
+            "passed": true,
+            "label": "Student context "
+        },
+        {
+            "passed": true,
+            "label": "Contextual catalog "
+        },
+        {
+            "passed": true,
+            "label": "Contextual label "
+        },
+        {
+            "passed": true,
+            "label": "Calendar label "
+        },
+        {
+            "passed": true,
+            "label": "Role-appropriate forms "
+        },
+        {
+            "passed": true,
+            "label": "Form target "
+        },
+        {
+            "passed": true,
+            "label": "Results target "
+        },
+        {
+            "passed": true,
+            "label": "Countdown route \/co_so_nganh"
+        },
+        {
+            "passed": true,
+            "label": "Schedule shares navigation map \/co_so_nganh"
+        },
+        {
+            "passed": true,
+            "label": "Countdown route \/chuyen_nganh"
+        },
+        {
+            "passed": true,
+            "label": "Schedule shares navigation map \/chuyen_nganh"
+        },
+        {
+            "passed": true,
+            "label": "Header and Quick Services agree "
+        },
+        {
+            "passed": true,
+            "label": "Quick Services label "
+        },
+        {
+            "passed": true,
+            "label": "Other contexts preserve current calendar label "
+        },
+        {
+            "passed": true,
+            "label": "Student context sinh_vien"
+        },
+        {
+            "passed": true,
+            "label": "Contextual catalog sinh_vien"
+        },
+        {
+            "passed": true,
+            "label": "Contextual label sinh_vien"
+        },
+        {
+            "passed": true,
+            "label": "Calendar label sinh_vien"
+        },
+        {
+            "passed": true,
+            "label": "Role-appropriate forms sinh_vien"
+        },
+        {
+            "passed": true,
+            "label": "Form target sinh_vien"
+        },
+        {
+            "passed": true,
+            "label": "Results target sinh_vien"
+        },
+        {
+            "passed": true,
+            "label": "Countdown route sinh_vien\/co_so_nganh"
+        },
+        {
+            "passed": true,
+            "label": "Schedule shares navigation map sinh_vien\/co_so_nganh"
+        },
+        {
+            "passed": true,
+            "label": "Countdown route sinh_vien\/chuyen_nganh"
+        },
+        {
+            "passed": true,
+            "label": "Schedule shares navigation map sinh_vien\/chuyen_nganh"
+        },
+        {
+            "passed": true,
+            "label": "Header and Quick Services agree sinh_vien"
+        },
+        {
+            "passed": true,
+            "label": "Quick Services label sinh_vien"
+        },
+        {
+            "passed": true,
+            "label": "Student excludes lecturer forms"
+        },
+        {
+            "passed": true,
+            "label": "Safe external targets"
+        },
+        {
+            "passed": true,
+            "label": "Catalog active dropdown"
+        },
+        {
+            "passed": true,
+            "label": "Student context giang_vien"
+        },
+        {
+            "passed": true,
+            "label": "Contextual catalog giang_vien"
+        },
+        {
+            "passed": true,
+            "label": "Contextual label giang_vien"
+        },
+        {
+            "passed": true,
+            "label": "Calendar label giang_vien"
+        },
+        {
+            "passed": true,
+            "label": "Role-appropriate forms giang_vien"
+        },
+        {
+            "passed": true,
+            "label": "Form target giang_vien"
+        },
+        {
+            "passed": true,
+            "label": "Results target giang_vien"
+        },
+        {
+            "passed": true,
+            "label": "Countdown route giang_vien\/co_so_nganh"
+        },
+        {
+            "passed": true,
+            "label": "Schedule shares navigation map giang_vien\/co_so_nganh"
+        },
+        {
+            "passed": true,
+            "label": "Countdown route giang_vien\/chuyen_nganh"
+        },
+        {
+            "passed": true,
+            "label": "Schedule shares navigation map giang_vien\/chuyen_nganh"
+        },
+        {
+            "passed": true,
+            "label": "Header and Quick Services agree giang_vien"
+        },
+        {
+            "passed": true,
+            "label": "Quick Services label giang_vien"
+        },
+        {
+            "passed": true,
+            "label": "Other contexts preserve current calendar label giang_vien"
+        },
+        {
+            "passed": true,
+            "label": "Student context lanh_dao"
+        },
+        {
+            "passed": true,
+            "label": "Contextual catalog lanh_dao"
+        },
+        {
+            "passed": true,
+            "label": "Contextual label lanh_dao"
+        },
+        {
+            "passed": true,
+            "label": "Calendar label lanh_dao"
+        },
+        {
+            "passed": true,
+            "label": "Role-appropriate forms lanh_dao"
+        },
+        {
+            "passed": true,
+            "label": "Form target lanh_dao"
+        },
+        {
+            "passed": true,
+            "label": "Results target lanh_dao"
+        },
+        {
+            "passed": true,
+            "label": "Countdown route lanh_dao\/co_so_nganh"
+        },
+        {
+            "passed": true,
+            "label": "Schedule shares navigation map lanh_dao\/co_so_nganh"
+        },
+        {
+            "passed": true,
+            "label": "Countdown route lanh_dao\/chuyen_nganh"
+        },
+        {
+            "passed": true,
+            "label": "Schedule shares navigation map lanh_dao\/chuyen_nganh"
+        },
+        {
+            "passed": true,
+            "label": "Header and Quick Services agree lanh_dao"
+        },
+        {
+            "passed": true,
+            "label": "Quick Services label lanh_dao"
+        },
+        {
+            "passed": true,
+            "label": "Other contexts preserve current calendar label lanh_dao"
+        }
+    ]
+}

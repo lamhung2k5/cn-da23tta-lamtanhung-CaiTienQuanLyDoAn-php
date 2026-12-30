@@ -1,0 +1,2 @@
+# Built asset filenames and manifest hashes describe exact bytes across platforms.
+assets/tvu/** -text whitespace=cr-at-eol

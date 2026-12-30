@@ -1,0 +1,12 @@
+/* Production bindings for server-rendered anchors; component geometry stays native. */
+[hidden]{display:none!important}
+.dropdown a{display:block;text-align:left;padding:10px;width:100%;border-radius:5px}
+.dropdown a:hover{background:var(--tile)}
+.clockaction a{color:var(--action);font-weight:600;min-height:24px}
+.featured{color:white;display:flex;flex-direction:column;text-decoration:none;filter:none!important}
+.featured:hover .detail-link,.featured:focus-visible .detail-link{text-decoration:underline}
+.featured:focus-visible{outline:3px solid var(--action);outline-offset:3px}
+.newsfooter a{color:var(--action);font-weight:600}
+.service-card[aria-disabled=true]{cursor:default}
+.carousel:has(>img:only-child){min-height:180px}
+.carousel #banner{position:absolute;inset:0}

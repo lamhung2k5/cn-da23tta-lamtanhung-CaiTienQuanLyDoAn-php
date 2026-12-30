@@ -1,0 +1,30 @@
+{
+  "passed": true,
+  "checks": 6,
+  "results": [
+    {
+      "passed": true,
+      "label": "Guest Landing remains public"
+    },
+    {
+      "passed": true,
+      "label": "Default authenticated index redirect preserved"
+    },
+    {
+      "passed": true,
+      "label": "Explicit public Landing preserves account without iframe"
+    },
+    {
+      "passed": true,
+      "label": "Logout rejects invalid CSRF"
+    },
+    {
+      "passed": true,
+      "label": "Temporary review session logs out through original endpoint"
+    },
+    {
+      "passed": true,
+      "label": "Logged-out session cannot access student pages"
+    }
+  ]
+}
