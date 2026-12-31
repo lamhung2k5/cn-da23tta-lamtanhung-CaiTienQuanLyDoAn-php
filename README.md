@@ -11,8 +11,8 @@ Hệ thống web hỗ trợ đăng ký, duyệt, hướng dẫn và theo dõi đ
 | Mã số sinh viên | 110123015 |
 | Lớp | DA23TTA |
 | Giảng viên hướng dẫn | TS. Thạch Kọng Saoane |
-| Email liên hệ | [Email] |
-| Điện thoại | [Số điện thoại] |
+| Email liên hệ | lamh31387@gmail.com |
+| Điện thoại | 0961073614 |
 
 ## Chức năng chính
 
